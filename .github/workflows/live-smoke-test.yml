@@ -58,7 +58,8 @@ jobs:
               && grep -Fqi "confirm in writing the exact VAC/location" /tmp/country-rules-review.html \
               && grep -Fqi "the ordinary route is initially six months and may be extended once" /tmp/country-rules-review.html \
               && grep -Fqi "D-4-1 Korean-language trainees, the published table shows eligibility only after 6 months" /tmp/country-rules-review.html \
-              && grep -Fqi "exempt from fingerprint collection at the Embassy in Sri Lanka through" /tmp/country-rules-review.html; then
+              && grep -Fqi "exempt from fingerprint collection at the Embassy in Sri Lanka through" /tmp/country-rules-review.html \
+              && grep -Fqi "within 7 working days of arrival" /tmp/country-rules-review.html; then
               break
             fi
             echo "Waiting for latest static assets deployment ($attempt/18)"
@@ -93,6 +94,12 @@ jobs:
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: China student rule detail missing: $expected"; exit 1; }
           done
           grep -Fq "https://lk.china-embassy.gov.cn/eng/lsfw/202512/t20251223_11781810.htm" /tmp/country-rules-review.html || { echo "FAIL: China fingerprint notice link missing"; exit 1; }
+          # Guard Malaysia Student Pass, medical deadline, work limits and Graduate Pass nationality caveat.
+          for expected in "within 7 working days of arrival" "the Immigration Student Pass page states" "ONLY during semester breaks or holidays longer than 7 days" "prior Immigration approval" "Sri Lanka does NOT appear on the published eligible-nationality list" "The eVAL is valid for six months" "14 working days for a complete application" "18 months and above" "medical insurance is compulsory"; do
+            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Malaysia student guidance missing: $expected"; exit 1; }
+          done
+          grep -Fq "https://visa.educationmalaysia.gov.my/guidelines/medical-screening" /tmp/country-rules-review.html || { echo "FAIL: Malaysia EMGS medical screening source missing"; exit 1; }
+          grep -Fq "https://visa.educationmalaysia.gov.my/graduate-pass" /tmp/country-rules-review.html || { echo "FAIL: Malaysia Graduate Pass nationality source missing"; exit 1; }
           # Guard Japan student status, part-time permission and conditional graduate job-search route.
           for expected in "up to 28 hours per week" "up to 8 hours per day during long school holidays" "the ordinary route is initially six months and may be extended once, allowing up to one year in total" "no universal fixed monthly amount"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Japan student guidance missing: $expected"; exit 1; }
