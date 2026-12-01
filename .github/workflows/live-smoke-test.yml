@@ -218,7 +218,9 @@ jobs:
           for attempt in $(seq 1 18); do
             if curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/country-budget.html" -o /tmp/country-budget.html \
               && grep -Fq "https://www.cbsl.gov.lk/en/node/146" /tmp/country-budget.html \
-              && grep -Fq 'el("verified").addEventListener("change",calc)' /tmp/country-budget.html; then
+              && grep -Fq 'el("verified").addEventListener("change",calc)' /tmp/country-budget.html \
+              && grep -Fq "CAD 23,448" /tmp/country-budget.html \
+              && grep -Fq "AUD 29,710" /tmp/country-budget.html; then
               break
             fi
             if [ "$attempt" -eq 18 ]; then echo "FAIL: updated international budget calculator not live"; exit 1; fi
@@ -234,6 +236,11 @@ jobs:
           grep -Fqi "Exchange-rate date" /tmp/country-budget.html
           grep -Fqi "Funds accepted under this route" /tmp/country-budget.html
           grep -Fqi "source scope, family size, fees, holding period and accepted evidence" /tmp/country-budget.html
+          grep -Fq "CAD 23,448" /tmp/country-budget.html
+          grep -Fq "CAD 6,318" /tmp/country-budget.html
+          grep -Fq "AUD 29,710" /tmp/country-budget.html
+          grep -Fq "AUD 10,394" /tmp/country-budget.html
+          grep -Fq "AUD 4,449" /tmp/country-budget.html
           curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/data/sources.json" -o /tmp/sources.json
           curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/data/updates.json" -o /tmp/updates.json
           python - <<'PY'
