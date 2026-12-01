@@ -421,14 +421,14 @@
     },
     {
       "country": "Hungary",
-      "name": "National Directorate-General for Aliens Policing — Student residence",
-      "url": "https://www.oif.gov.hu/index.php/factsheets/residence-of-the-student-pupil",
-      "note": "Official government or EU country-guidance source. Automated monitoring checks availability and may compare visible page text; any alert is only a prompt for human review, not confirmation of a legal or policy change. Verify the current route, nationality, institution, course, funds, work conditions and application location with the competent national authority before counselling.",
-      "source_owner": "National Directorate-General for Aliens Policing (NDGAP)",
-      "jurisdiction": "National — Hungary",
-      "category": "Student residence permit",
+      "name": "European Commission — Student residence information for Hungary",
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en",
+      "note": "European Commission EU Immigration Portal country guidance for Hungary. This is a supplementary official EU source, not a substitute for the Hungarian National Directorate-General for Aliens Policing. Open the linked national authority guidance on the country rules page and verify the current application procedure manually before advising.",
+      "source_owner": "European Commission — Directorate-General for Migration and Home Affairs",
+      "jurisdiction": "EU portal — Hungary country guidance",
+      "category": "Student visa and residence permit country guidance",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual national-authority verification required"
     },
     {
       "country": "Croatia",
