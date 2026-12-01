@@ -198,7 +198,8 @@ jobs:
             if curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/dubai-budget.html" -o /tmp/dubai-budget.html \
               && grep -Fqi 'id="rateDate"' /tmp/dubai-budget.html \
               && grep -Fqi 'id="rateSource"' /tmp/dubai-budget.html \
-              && grep -Fq "https://www.cbsl.gov.lk/en/node/146" /tmp/dubai-budget.html; then
+              && grep -Fq "https://www.cbsl.gov.lk/en/node/146" /tmp/dubai-budget.html \
+              && grep -Fq 'el("verified").addEventListener("change",calc)' /tmp/dubai-budget.html; then
               break
             fi
             if [ "$attempt" -eq 18 ]; then echo "FAIL: updated Dubai budget calculator not live"; exit 1; fi
@@ -216,7 +217,8 @@ jobs:
           # Wait for the latest international calculator footer/source to reach the Worker.
           for attempt in $(seq 1 18); do
             if curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/country-budget.html" -o /tmp/country-budget.html \
-              && grep -Fq "https://www.cbsl.gov.lk/en/node/146" /tmp/country-budget.html; then
+              && grep -Fq "https://www.cbsl.gov.lk/en/node/146" /tmp/country-budget.html \
+              && grep -Fq 'el("verified").addEventListener("change",calc)' /tmp/country-budget.html; then
               break
             fi
             if [ "$attempt" -eq 18 ]; then echo "FAIL: updated international budget calculator not live"; exit 1; fi
