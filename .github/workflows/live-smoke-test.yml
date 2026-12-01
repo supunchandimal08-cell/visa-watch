@@ -56,7 +56,7 @@ jobs:
               && grep -Fqi "six months of original bank statements" /tmp/country-rules-review.html \
               && grep -Fqi "TIE) within one month of entry into Spain" /tmp/country-rules-review.html \
               && grep -Fqi "confirm in writing the exact VAC/location" /tmp/country-rules-review.html \
-              && grep -Fqi "Sri Lankan passport holders — visa before travel" /tmp/country-rules-review.html \\
+              && grep -Fqi "Sri Lankan passport holders — visa before travel" /tmp/country-rules-review.html \
               && grep -Fqi "the ordinary route is initially six months and may be extended once" /tmp/country-rules-review.html \
               && grep -Fqi "D-4-1 Korean-language trainees, the published table shows eligibility only after 6 months" /tmp/country-rules-review.html \
               && grep -Fqi "exempt from fingerprint collection at the Embassy in Sri Lanka through" /tmp/country-rules-review.html \
