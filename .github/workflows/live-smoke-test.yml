@@ -73,7 +73,7 @@ jobs:
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Spain 2026 consular checklist detail missing: $expected"; exit 1; }
           done
           # Guard the current Italy/Spain funds and Sri Lanka consular route.
-          for expected in "EUR 10,179.85 for the first academic year" "EUR 467.65/month figures" "12 months of bank statements" "EUR 600 (EUR 7,200 for 12 months)" "at least two months before studies start" "consular jurisdiction of the Embassy of Spain in New Delhi" "do not assume it accepts or decides national study-visa applications"; do
+          for expected in "EUR 10,179.85 for the first academic year" "EUR 467.65/month figures" "12 months of bank statements" "EUR 600/month for the student" "at least two months before studies start" "consular jurisdiction of the Embassy of Spain in New Delhi" "do not assume it accepts or decides national study-visa applications"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Italy/Spain rule detail missing: $expected"; exit 1; }
           done
           # Guard Italy 2026/27 university visa deadline and Colombo VFS process.
