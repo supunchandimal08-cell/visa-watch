@@ -223,7 +223,7 @@ jobs:
               && grep -Fq "AUD 29,710" /tmp/country-budget.html \
               && grep -Fq "GBP 1,570 per month in London" /tmp/country-budget.html \
               && grep -Fq "NZD 20,000 per year" /tmp/country-budget.html \
-              && grep -Fq "Funds Transfer Scheme (FTS)" /tmp/country-budget.html; then
+              && grep -Fq "The FTS may be requested by INZ" /tmp/country-budget.html; then
               break
             fi
             if [ "$attempt" -eq 18 ]; then echo "FAIL: updated international budget calculator not live"; exit 1; fi
@@ -250,7 +250,7 @@ jobs:
           grep -Fq "NZD 20,000 per year" /tmp/country-budget.html
           grep -Fq "NZD 1,667 per month" /tmp/country-budget.html
           grep -Fq "NZD 17,000 per year" /tmp/country-budget.html
-          grep -Fq "Funds Transfer Scheme (FTS)" /tmp/country-budget.html
+          grep -Fq "The FTS may be requested by INZ" /tmp/country-budget.html
           grep -Fq "GBP 845 per month in London" /tmp/country-budget.html
           grep -Fq "GBP 680 outside London" /tmp/country-budget.html
           grep -Fq "up to GBP 1,570" /tmp/country-budget.html
