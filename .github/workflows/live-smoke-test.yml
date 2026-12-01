@@ -55,7 +55,8 @@ jobs:
               && grep -Fqi "EUR 450/month for the first accompanying family member" /tmp/country-rules-review.html \
               && grep -Fqi "six months of original bank statements" /tmp/country-rules-review.html \
               && grep -Fqi "TIE) within one month of entry into Spain" /tmp/country-rules-review.html \
-              && grep -Fqi "confirm in writing the exact VAC/location" /tmp/country-rules-review.html; then
+              && grep -Fqi "confirm in writing the exact VAC/location" /tmp/country-rules-review.html \
+              && grep -Fqi "the ordinary route is initially six months and may be extended once" /tmp/country-rules-review.html; then
               break
             fi
             echo "Waiting for latest static assets deployment ($attempt/18)"
