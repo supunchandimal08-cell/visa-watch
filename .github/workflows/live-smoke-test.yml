@@ -83,7 +83,7 @@ jobs:
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Italy deadline or application route missing: $expected"; exit 1; }
           done
           # Guard South Korea D-2/D-4 Sri Lanka checklist and conditional part-time work rules.
-          for expected in "D-2 is the study status" "D-4 is for general training" "D-2 (Bachelor/Master/Doctor) checklist on 25 February 2026" "original personal bank statement for the last 3 months" "balance confirmation issued within 14 days" "TOPIK Level 3+" "D-4-1 Korean-language trainees, the published table shows eligibility only after 6 months" "20 weekday hours and 25 weekend/vacation hours" "This does not establish one universal KRW amount" "minimum of 15 working days" "Foreigner registration"; do
+          for expected in "D-2 is the study status" "D-4 is for general training" "D-2 (Bachelor/Master/Doctor) checklist on 25 February 2026" "original personal bank statement for the last 3 months" "balance confirmation issued within 14 days" "TOPIK Level 3+" "D-4-1 Korean-language trainees, the published table shows eligibility only after 6 months" "20 weekday hours and 25 weekend/vacation hours" "This does not establish one universal KRW amount" "minimum processing period of 15 working days" "Foreigner registration"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: South Korea student rule detail missing: $expected"; exit 1; }
           done
           grep -Fq "https://studyinkorea.go.kr/ko/work/aboutForeignerEmploymentSystem.do" /tmp/country-rules-review.html || { echo "FAIL: South Korea official part-time work source link missing"; exit 1; }
