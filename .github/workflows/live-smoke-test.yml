@@ -33,7 +33,7 @@ jobs:
           # Cloudflare's Git-connected static asset deployment can lag the GitHub push.
           # Wait for the latest country-rule additions before asserting page content.
           for attempt in $(seq 1 18); do
-            if curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/country-rules-review.html" -o /tmp/country-rules-review.html \
+            if curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/country-rules-review.html?rev=$GITHUB_SHA" -o /tmp/country-rules-review.html \
               && grep -Fqi "Liechtenstein — short-stay residence permit for study" /tmp/country-rules-review.html \
               && grep -Fqi "unlimited hours during scheduled breaks" /tmp/country-rules-review.html \
               && grep -Fqi "Short-Term Graduate Work Visa — new route from 16 November 2026" /tmp/country-rules-review.html \
@@ -55,6 +55,8 @@ jobs:
               && grep -Fqi "2026 national minimum wage at" /tmp/country-rules-review.html \
               && grep -Fqi "matters for Sri Lanka are handled by the Embassy of Portugal in New Delhi" /tmp/country-rules-review.html \
               && grep -Fqi "CAD 23,448" /tmp/country-rules-review.html \
+              && grep -Fqi "2026 PAL/TAL and post-graduation work permit checks" /tmp/country-rules-review.html \
+              && grep -Fqi "CLB 7 / NCLC 7" /tmp/country-rules-review.html \
               && grep -Fqi "up to 24 hours per week off campus during regular academic sessions" /tmp/country-rules-review.html \
               && grep -Fqi "From 1 January 2026" /tmp/country-rules-review.html \
               && grep -Fqi "AUD 29,710" /tmp/country-rules-review.html \
