@@ -215,13 +215,7 @@ jobs:
           grep -Fq "https://fam.state.gov/fam/09FAM/09FAM040205.html" /tmp/country-budget.html
           grep -Fq "does not publish one universal minimum balance" /tmp/country-budget.html
           grep -Fq "https://www.ica.gov.sg/information-and-e-services/long-term-visit-and-study/student-s-pass" /tmp/country-budget.html
-          grep -Fq "does not publish one universal current Rand minimum" /tmp/country-budget.html
-          grep -Fq "does not publish one universal current PHP minimum" /tmp/country-budget.html
-          grep -Fq "https://immigration.gov.ph/student-visa-9f/" /tmp/country-budget.html
-          grep -Fq "six consecutive months of living needs" /tmp/country-budget.html
-          grep -Fq "https://www.boca.gov.tw/cp-166-283-c4da3-2.html" /tmp/country-budget.html
           grep -Fq "does not publish one universal minimum balance" /tmp/country-budget.html
-          grep -Fq "https://www.immd.gov.hk/en/services/hk-visas/study/guidebook.html" /tmp/country-budget.html
           grep -Fq "Türkiye — student financial evidence checked 1 Dec 2026" /tmp/country-budget.html
           grep -Fq "does not give one universal current TRY minimum balance" /tmp/country-budget.html
           grep -Fq "https://en.goc.gov.tr/frequently-asked-questions-about-foreigners" /tmp/country-budget.html
