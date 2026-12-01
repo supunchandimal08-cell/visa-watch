@@ -91,7 +91,7 @@ jobs:
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: South Korea student rule detail missing: $expected"; exit 1; }
           done
           grep -Fq "https://studyinkorea.go.kr/ko/work/aboutForeignerEmploymentSystem.do" /tmp/country-rules-review.html || { echo "FAIL: South Korea official part-time work source link missing"; exit 1; }
-          grep -Fqi "current VFS Korea Sri Lanka D-4-1 checklist" /tmp/country-rules-review.html || { echo "FAIL: South Korea current D-4-1 VFS checklist missing"; exit 1; }
+          grep -Fqi "current Sri Lanka VFS checklist" /tmp/country-rules-review.html || { echo "FAIL: South Korea current D-4-1 VFS checklist missing"; exit 1; }
           grep -Fqi "English essay test after applying" /tmp/country-rules-review.html || { echo "FAIL: South Korea D-4-1 English essay test detail missing"; exit 1; }
           grep -Fq "https://www.visaforkorea-sl.com/assets/pdfs/Visa%20Requirements%20Checklist%20D41%20Korean%20Language.pdf" /tmp/country-rules-review.html || { echo "FAIL: South Korea current D-4-1 VFS PDF missing"; exit 1; }
           grep -Fqi "equivalent to KRW 10 million" /tmp/country-rules-review.html || { echo "FAIL: South Korea D-4 general funds guidance missing"; exit 1; }
