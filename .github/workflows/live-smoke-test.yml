@@ -94,7 +94,7 @@ jobs:
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Spain 2026 consular checklist detail missing: $expected"; exit 1; }
           done
           # Guard New Zealand 2026 student funds, work conditions and November graduate visa changes.
-          for expected in "NZD 20,000 for each year of study" "NZD 1,667 per month" "up to 25 hours per week" "from 27 October 2026" "NZQCF Level 5–7 qualification" "at least 24 weeks" "6-month Short-Term Graduate Work Visa" "NZD 5,000" "16 November 2026" "23 November 2026" "full duration required to obtain that qualification" "does not permit business ownership"; do
+          for expected in "NZD 20,000 for each year of study" "NZD 1,667 per month" "up to 25 hours per week" "from 27 October 2026" "NZQCF Level 5–7 qualification" "at least 24 weeks" "6-month Short-Term Graduate Work Visa" "NZD 5,000" "16 November 2026" "23 November 2026" "Credit transfer and recognition of prior learning do not count toward the required study duration." "does not permit business ownership" "Colombo F/M/J interview appointments as under half a month" "Checked 1 December 2026" "Global Visa Wait Times"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: New Zealand student / graduate rule detail missing: $expected"; exit 1; }
           done
           for url in "https://www.immigration.govt.nz/about-us/news-centre/post-study-work-visa-eligibility-extended-from-16-november-2026/" "https://www.immigration.govt.nz/about-us/news-centre/new-and-updated-post-study-work-visa-options/" "https://www.immigration.govt.nz/about-us/news-centre/post-study-and-short-term-graduate-work-visas-now-on-enhanced-immigration-online/"; do
