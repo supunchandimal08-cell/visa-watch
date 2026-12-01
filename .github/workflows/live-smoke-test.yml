@@ -261,15 +261,25 @@ jobs:
           grep -Fq "readily available funds for the first year" /tmp/country-budget.html
           grep -Fq "speculative CPT/OPT" /tmp/country-budget.html
           grep -Fq "https://fam.state.gov/fam/09FAM/09FAM040205.html" /tmp/country-budget.html
-          curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/data/sources.json" -o /tmp/sources.json
-          curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/data/updates.json" -o /tmp/updates.json
-          python - <<'PY'
+          # Wait for the JSON assets too: the Worker deployment and static-asset propagation
+          # can complete after the page HTML becomes available.
+          for attempt in $(seq 1 18); do
+            if curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/data/sources.json" -o /tmp/sources.json \
+              && curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/data/updates.json" -o /tmp/updates.json \
+              && python - <<'PY'
           import json
           from pathlib import Path
           sources = json.loads(Path("/tmp/sources.json").read_text(encoding="utf-8"))
           updates = json.loads(Path("/tmp/updates.json").read_text(encoding="utf-8"))
           assert len(sources.get("sources", [])) >= 8, "Official sources list is incomplete"
           assert updates.get("generated_at"), "Monitoring timestamp is missing"
-          assert isinstance(updates.get("items"), list), "Monitoring items must be a JSON list (an empty list is valid when there are no updates)"
-          print("PASS: live homepage, client guide, Dubai budget calculator, training, source registry and monitoring data.")
+          assert isinstance(updates.get("items"), list), "Monitoring items must be a JSON list"
+          print("PASS: source registry and monitoring JSON are valid.")
           PY
+            then
+              break
+            fi
+            if [ "$attempt" -eq 18 ]; then echo "FAIL: source registry or monitoring JSON assets did not become available"; exit 1; fi
+            sleep 10
+          done
+          echo "PASS: live homepage, client guide, budget calculators, training, source registry and monitoring data."
