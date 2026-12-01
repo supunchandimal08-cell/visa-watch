@@ -189,11 +189,11 @@ jobs:
           missing = [item for item in required if item.casefold() not in html.casefold()]
           if missing:
               raise SystemExit("International budget calculator is missing safeguards or destinations: " + ", ".join(missing))
-          if "United Arab Emirates / Dubai" not in html or "Other destination" not in html:
-              raise SystemExit("International budget calculator must support UAE / Dubai and a manual fallback for unlisted countries")
+          if "United Arab Emirates / Dubai" not in html or "Other destination" in html:
+              raise SystemExit("International budget calculator must support UAE / Dubai and stay within the approved destination scope")
           if "Asia & Middle East" in html or "South Africa" in html or "Philippines" in html or "Singapore" in html:
               raise SystemExit("International budget calculator still lists out-of-scope destinations")
-          for required in ['id="otherCountry"', 'id="otherCountryField"', 'Bulgaria:"EUR"']:
+          for required in ['value="Bulgaria"', 'Bulgaria:"EUR"']:
               if required not in html:
                   raise SystemExit("International budget calculator is missing verified country/currency handling: " + required)
           if "!country-budget.html" not in Path(".assetsignore").read_text(encoding="utf-8"):
