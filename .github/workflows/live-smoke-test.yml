@@ -49,7 +49,9 @@ jobs:
               && grep -Fqi "EUR 600 (EUR 7,200 for 12 months)" /tmp/country-rules-review.html \
               && grep -Fqi "consular jurisdiction of the Embassy of Spain in New Delhi" /tmp/country-rules-review.html \
               && grep -Fqi "2026 national minimum wage at" /tmp/country-rules-review.html \
-              && grep -Fqi "matters for Sri Lanka are handled by the Embassy of Portugal in New Delhi" /tmp/country-rules-review.html; then
+              && grep -Fqi "matters for Sri Lanka are handled by the Embassy of Portugal in New Delhi" /tmp/country-rules-review.html \
+              && grep -Fqi "from 30 November 2026" /tmp/country-rules-review.html \
+              && grep -Fqi "2026/27 Bachelor’s/Master’s university visa case as still open" /tmp/country-rules-review.html; then
               break
             fi
             echo "Waiting for latest static assets deployment ($attempt/18)"
@@ -65,6 +67,10 @@ jobs:
           # Guard the current Italy/Spain funds and Sri Lanka consular route.
           for expected in "EUR 10,179.85 for the first academic year" "EUR 467.65/month figures" "12 months of bank statements" "EUR 600 (EUR 7,200 for 12 months)" "at least two months before studies start" "consular jurisdiction of the Embassy of Spain in New Delhi" "do not assume it accepts or decides national study-visa applications"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Italy/Spain rule detail missing: $expected"; exit 1; }
+          done
+          # Guard Italy 2026/27 university visa deadline and Colombo VFS process.
+          for expected in "from 30 November 2026" "2026/27 Bachelor’s/Master’s university visa case as still open" "This deadline is not a blanket closure of every Italian study visa category" "prior appointment booked by the applicant through the official VFS portal" "PhD, Erasmus, individual courses and Foundation Courses"; do
+            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Italy deadline or application route missing: $expected"; exit 1; }
           done
           # Guard Portugal 2026 funds caveat and Sri Lanka consular route.
           for expected in "2026 national minimum wage at" "€920 from 1 January 2026" "do not present either €870 or €920 as a confirmed universal student visa threshold" "Article 91(5)" "matters for Sri Lanka are handled by the Embassy of Portugal in New Delhi" "do not assume a Colombo VAC accepts national residence-visa applications"; do
