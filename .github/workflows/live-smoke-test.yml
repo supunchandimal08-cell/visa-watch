@@ -95,6 +95,9 @@ jobs:
               && grep -Fq "https://www.wda.gov.tw/en/cp.aspx?n=261" /tmp/country-rules-review.html \
               && grep -Fqi "Taipei Economic and Cultural Center in Chennai" /tmp/country-rules-review.html \
               && grep -Fqi "BOCA's July 2026 notice suspends Sri Lankan tourist-visa applications" /tmp/country-rules-review.html \
+              && grep -Fqi "Hong Kong SAR — student visa / entry permit, funds and work rules" /tmp/country-rules-review.html \
+              && grep -Fqi "temporary exemption effective from 1 November 2024" /tmp/country-rules-review.html \
+              && grep -Fq "https://www.immd.gov.hk/eng/faq/imm-policy-study.html" /tmp/country-rules-review.html \
               && grep -Fq "https://www.mom.gov.sg/passes-and-permits/work-pass-exemption-for-foreign-students" /tmp/country-rules-review.html; then
               break
             fi
@@ -288,6 +291,9 @@ jobs:
           grep -Fq "Taiwan — student resident visa financial evidence checked 1 Dec 2026" /tmp/country-budget.html
           grep -Fq "six consecutive months of living needs" /tmp/country-budget.html
           grep -Fq "https://www.boca.gov.tw/cp-166-283-c4da3-2.html" /tmp/country-budget.html
+          grep -Fq "Hong Kong SAR — student visa financial evidence checked 1 Dec 2026" /tmp/country-budget.html
+          grep -Fq "does not publish one universal minimum balance" /tmp/country-budget.html
+          grep -Fq "https://www.immd.gov.hk/en/services/hk-visas/study/guidebook.html" /tmp/country-budget.html
           # Wait for the JSON assets too: the Worker deployment and static-asset propagation
           # can complete after the page HTML becomes available.
           for attempt in $(seq 1 18); do
