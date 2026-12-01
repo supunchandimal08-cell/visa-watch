@@ -349,3 +349,23 @@ jobs:
               raise SystemExit("Missing Netherlands/Ireland official monitoring sources: " + ", ".join(missing_urls))
           print("PASS: Netherlands and Ireland rules, key work/funds safeguards and official source records.")
           PY
+
+      - name: Validate expanded Asia student visa source registry
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json
+          sources = json.loads(Path("data/sources.json").read_text(encoding="utf-8")).get("sources", [])
+          required = {
+              "Philippines": "https://immigration.gov.ph/student-visa-9f/",
+              "Taiwan": "https://www.boca.gov.tw/cp-166-283-c4da3-2.html",
+              "Hong Kong SAR": "https://www.immd.gov.hk/eng/services/visas/immigration-entry-guideline.html",
+              "Türkiye": "https://en.goc.gov.tr/residence-permit-types",
+              "Singapore": "https://www.ica.gov.sg/information-and-e-services/long-term-visit-and-study/student-s-pass/student%27s-pass-application-renewal",
+          }
+          by_country = {item.get("country"): item.get("url") for item in sources}
+          missing = [country + " official source" for country, url in required.items() if by_country.get(country) != url]
+          if missing:
+              raise SystemExit("Missing Asia source registry entries: " + ", ".join(missing))
+          print("PASS: Philippines, Taiwan, Hong Kong SAR, Türkiye and Singapore official sources are registered.")
+          PY
