@@ -241,6 +241,13 @@ jobs:
           grep -Fq "AUD 29,710" /tmp/country-budget.html
           grep -Fq "AUD 10,394" /tmp/country-budget.html
           grep -Fq "AUD 4,449" /tmp/country-budget.html
+          grep -Fq "GBP 1,570 per month in London" /tmp/country-budget.html
+          grep -Fq "GBP 1,203 per month outside London" /tmp/country-budget.html
+          grep -Fq "28 consecutive days" /tmp/country-budget.html
+          grep -Fq "NZD 20,000 per year" /tmp/country-budget.html
+          grep -Fq "NZD 1,667 per month" /tmp/country-budget.html
+          grep -Fq "NZD 17,000 per year" /tmp/country-budget.html
+          grep -Fq "Funds Transfer Scheme (FTS)" /tmp/country-budget.html
           curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/data/sources.json" -o /tmp/sources.json
           curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/data/updates.json" -o /tmp/updates.json
           python - <<'PY'
