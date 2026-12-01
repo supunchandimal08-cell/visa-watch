@@ -270,6 +270,6 @@ jobs:
           updates = json.loads(Path("/tmp/updates.json").read_text(encoding="utf-8"))
           assert len(sources.get("sources", [])) >= 8, "Official sources list is incomplete"
           assert updates.get("generated_at"), "Monitoring timestamp is missing"
-          assert updates.get("items"), "Monitoring results are empty"
+          assert isinstance(updates.get("items"), list), "Monitoring items must be a JSON list (an empty list is valid when there are no updates)"
           print("PASS: live homepage, client guide, Dubai budget calculator, training, source registry and monitoring data.")
           PY
