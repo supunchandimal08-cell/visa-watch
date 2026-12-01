@@ -103,6 +103,7 @@ jobs:
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: China student rule detail missing: $expected"; exit 1; }
           done
           grep -Fq "https://lk.china-embassy.gov.cn/eng/lsfw/202512/t20251223_11781810.htm" /tmp/country-rules-review.html || { echo "FAIL: China fingerprint notice link missing"; exit 1; }
+          grep -Fq "https://en.nia.gov.cn/n147418/n147458/c155970/content.html" /tmp/country-rules-review.html || { echo "FAIL: China Article 22 legal source link missing"; exit 1; }
           # Guard Malaysia Student Pass, medical deadline, work limits and Graduate Pass nationality caveat.
           for expected in "within 7 working days of arrival" "The Malaysian Immigration Student Pass page states" "ONLY during semester breaks or holidays longer than 7 days" "prior Immigration approval" "Sri Lanka does NOT appear on the published eligible-nationality list" "The eVAL is valid for six months" "14-working-day client charter for complete applications" "passport validity of at least 18 months" "medical insurance is compulsory" "Sri Lanka among nationalities that require a visa to enter Malaysia" "student eVISA (VDR/SEV) route" "Do not apply for an ordinary tourist/social-visit eVISA as a substitute"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Malaysia student guidance missing: $expected"; exit 1; }
