@@ -43,7 +43,7 @@ jobs:
               && grep -Fqi "accompanying spouse/partner and dependent-child residence permits are generally no longer available" /tmp/country-rules-review.html \
               && grep -Fqi "PhD students are exempt" /tmp/country-rules-review.html \
               && grep -Fqi "from these changes" /tmp/country-rules-review.html \
-              && grep -Fqi "These are different official instructions for different stages" "official pages do not use identical thresholds" /tmp/country-rules-review.html; then
+              && grep -Fqi "official pages do not use identical thresholds" /tmp/country-rules-review.html; then
               break
             fi
             echo "Waiting for latest static assets deployment ($attempt/18)"
