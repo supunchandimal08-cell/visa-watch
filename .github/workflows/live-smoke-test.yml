@@ -84,6 +84,9 @@ jobs:
               && grep -Fqi "up to 16 hours per week" /tmp/country-rules-review.html \
               && grep -Fqi "The vacation list is different" /tmp/country-rules-review.html \
               && grep -Fqi "A local sponsor is required only for certain institution categories" /tmp/country-rules-review.html \
+              && grep -Fqi "South Africa — study visa, funds and student work" /tmp/country-rules-review.html \
+              && grep -Fqi "no more than 20 hours per week" /tmp/country-rules-review.html \
+              && grep -Fq "https://dirco1.azurewebsites.net/colombo/documents/study_permit.pdf" /tmp/country-rules-review.html \
               && grep -Fq "https://www.mom.gov.sg/passes-and-permits/work-pass-exemption-for-foreign-students" /tmp/country-rules-review.html; then
               break
             fi
@@ -268,6 +271,9 @@ jobs:
           grep -Fq "Singapore — Student's Pass financial evidence checked 1 Dec 2026" /tmp/country-budget.html
           grep -Fq "does not publish one universal minimum balance" /tmp/country-budget.html
           grep -Fq "https://www.ica.gov.sg/information-and-e-services/long-term-visit-and-study/student-s-pass" /tmp/country-budget.html
+          grep -Fq "South Africa — study visa financial evidence checked 1 Dec 2026" /tmp/country-budget.html
+          grep -Fq "does not publish one universal current Rand minimum" /tmp/country-budget.html
+          grep -Fq "https://dirco1.azurewebsites.net/colombo/documents/study_permit.pdf" /tmp/country-budget.html
           # Wait for the JSON assets too: the Worker deployment and static-asset propagation
           # can complete after the page HTML becomes available.
           for attempt in $(seq 1 18); do
