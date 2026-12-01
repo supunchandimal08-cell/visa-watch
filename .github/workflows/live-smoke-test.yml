@@ -44,7 +44,10 @@ jobs:
               && grep -Fqi "PhD students are exempt" /tmp/country-rules-review.html \
               && grep -Fqi "from these changes" /tmp/country-rules-review.html \
               && grep -Fqi "official pages do not use identical thresholds" /tmp/country-rules-review.html \
-              && grep -Fqi "EUR 891.80 per month" /tmp/country-rules-review.html; then
+              && grep -Fqi "EUR 891.80 per month" /tmp/country-rules-review.html \
+              && grep -Fqi "EUR 10,179.85 for the first academic year" /tmp/country-rules-review.html \
+              && grep -Fqi "EUR 600 (EUR 7,200 for 12 months)" /tmp/country-rules-review.html \
+              && grep -Fqi "consular jurisdiction of the Embassy of Spain in New Delhi" /tmp/country-rules-review.html; then
               break
             fi
             echo "Waiting for latest static assets deployment ($attempt/18)"
@@ -56,6 +59,10 @@ jobs:
           # Guard additional Europe country rules and their key dated thresholds.
           for expected in "Belgium — student D visa and A-card residence" "€1,062 net per month" "Denmark — state-approved higher-education student residence permit" "DKK 7,426 per month" "90 hours per month" "Major rule change from 1 October 2026" "accompanying spouse/partner and dependent-child residence permits are generally no longer available" "PhD students are exempt" "from these changes" "does not authorise employment in another Schengen country" "Netherlands — university / HBO student residence permit" "€1,130.77 per month" "up to 16 hours per week" "Norway — study residence permit" "NOK 170,368" "Hungary — student residence permit" "30 hours per week" "Malta — Student D-visa and study residence permit (third-country nationals)" "requires a Malta D-visa before travel" "official pages do not use identical thresholds" "75% of the national minimum wage" "60% of the annual national minimum wage or poverty-line benchmark" "60% of the national equivalised income threshold" "Liechtenstein — short-stay residence permit for study / training" "maximum of 12 months" "35% of the study workload" "CHF 3,000 deposit" "no later than 14 days" "Important procedure change from 1 October 2026" "old temporary-authorisation procedure applies only" "Austria — Student residence permit (2026)" "valid for four months" "90 days for a complete file" "ARCHIVED DUPLICATE · DO NOT USE FOR CLIENT ADVICE" "7 December 2026, 11:00–17:00 India time" "The 2027 annual cap is 360 applications"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Europe country audit detail missing: $expected"; exit 1; }
+          done
+          # Guard the current Italy/Spain funds and Sri Lanka consular route.
+          for expected in "EUR 10,179.85 for the first academic year" "EUR 467.65/month figures" "12 months of bank statements" "EUR 600 (EUR 7,200 for 12 months)" "at least two months before studies start" "consular jurisdiction of the Embassy of Spain in New Delhi" "do not assume it accepts or decides national study-visa applications"; do
+            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Italy/Spain rule detail missing: $expected"; exit 1; }
           done
           # Guard key Ireland/Cyprus counselling facts against accidental removal.
           for expected in "Cyprus is an EU member and participates in Schengen cooperation" "within 7 days" "38 hours per week" "Ireland is an EU member but does not participate in the Schengen Area" "€10,000" "€833 per month" "20 hours per week during term time" "40-hour periods" "Sri Lanka applications are submitted to the Irish Consulate"; do
