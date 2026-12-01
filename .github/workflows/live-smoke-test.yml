@@ -30,7 +30,18 @@ jobs:
           for expected in "VisaWatch" "Detection is not confirmation" "Client document checklist" "Next follow-up date" 'id="caRef"' 'id="caAge"'; do
             grep -Fqi "$expected" /tmp/home.html || { echo "FAIL: homepage missing $expected"; exit 1; }
           done
-          curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/country-rules-review.html" -o /tmp/country-rules-review.html
+          # Cloudflare's Git-connected static asset deployment can lag the GitHub push.
+          # Wait for the latest country-rule additions before asserting page content.
+          for attempt in $(seq 1 18); do
+            if curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/country-rules-review.html" -o /tmp/country-rules-review.html \
+              && grep -Fqi "Liechtenstein — short-stay residence permit for study" /tmp/country-rules-review.html \
+              && grep -Fqi "Belgium — student D visa and A-card residence" /tmp/country-rules-review.html; then
+              break
+            fi
+            echo "Waiting for latest static assets deployment ($attempt/18)"
+            sleep 10
+          done
+          grep -Fqi "Liechtenstein — short-stay residence permit for study" /tmp/country-rules-review.html || { echo "FAIL: latest country-rules page not deployed to Worker"; exit 1; }
           grep -Fqi "Country Rules Review" /tmp/country-rules-review.html
           grep -Fqi "HUMAN REVIEW REQUIRED" /tmp/country-rules-review.html
           # Guard additional Europe country rules and their key dated thresholds.
