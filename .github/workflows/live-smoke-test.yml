@@ -35,7 +35,8 @@ jobs:
           for attempt in $(seq 1 18); do
             if curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/country-rules-review.html" -o /tmp/country-rules-review.html \
               && grep -Fqi "Liechtenstein — short-stay residence permit for study" /tmp/country-rules-review.html \
-              && grep -Fqi "Belgium — student D visa and A-card residence" /tmp/country-rules-review.html; then
+              && grep -Fqi "Belgium — student D visa and A-card residence" /tmp/country-rules-review.html \
+              && grep -Fqi "Luxembourg — procedure update notice (1 October 2026)" /tmp/country-rules-review.html; then
               break
             fi
             echo "Waiting for latest static assets deployment ($attempt/18)"
