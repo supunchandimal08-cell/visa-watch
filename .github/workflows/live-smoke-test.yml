@@ -37,6 +37,9 @@ jobs:
               && grep -Fqi "Liechtenstein — short-stay residence permit for study" /tmp/country-rules-review.html \
               && grep -Fqi "unlimited hours off campus during a break that is formally scheduled by their DLI" /tmp/country-rules-review.html \
               && grep -Fqi "location and period annotated on the study residence permit" /tmp/country-rules-review.html \
+              && grep -Fqi "Short-Term Graduate Work Visa — new route from 16 November 2026" /tmp/country-rules-review.html \
+              && grep -Fqi "PSWV eligibility extended from 16 November 2026" /tmp/country-rules-review.html \
+              && grep -Fqi "enhanced Immigration Online system" /tmp/country-rules-review.html \
               && grep -Fqi "Belgium — student D visa and A-card residence" /tmp/country-rules-review.html \
               && grep -Fqi "Luxembourg — procedure update notice (1 October 2026)" /tmp/country-rules-review.html \
               && grep -Fqi "7 December 2026, 11:00–17:00 India time" /tmp/country-rules-review.html \
@@ -89,6 +92,13 @@ jobs:
           # Guard Spain New Delhi consular checklist details for Sri Lankan applicants.
           for expected in "EUR 450/month for the first accompanying family member" "EUR 300/month for each additional accompanying family member" "six months of original bank statements" "TIE) within one month of entry into Spain" "confirm in writing the exact VAC/location" "police clearance certificates for relevant countries of residence"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Spain 2026 consular checklist detail missing: $expected"; exit 1; }
+          done
+          # Guard New Zealand 2026 student funds, work conditions and November graduate visa changes.
+          for expected in "NZD 20,000 for each year of study" "NZD 1,667 per month" "up to 25 hours per week" "from 27 October 2026" "NZQCF Level 5–7 qualification" "at least 24 weeks" "6-month Short-Term Graduate Work Visa" "NZD 5,000" "16 November 2026" "23 November 2026" "full duration required to obtain that qualification" "does not permit business ownership"; do
+            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: New Zealand student / graduate rule detail missing: $expected"; exit 1; }
+          done
+          for url in "https://www.immigration.govt.nz/about-us/news-centre/post-study-work-visa-eligibility-extended-from-16-november-2026/" "https://www.immigration.govt.nz/about-us/news-centre/new-and-updated-post-study-work-visa-options/" "https://www.immigration.govt.nz/about-us/news-centre/post-study-and-short-term-graduate-work-visas-now-on-enhanced-immigration-online/"; do
+            grep -Fq "$url" /tmp/country-rules-review.html || { echo "FAIL: New Zealand official graduate visa source missing: $url"; exit 1; }
           done
           # Guard Canada 2026 living funds, PAL/TAL exemption, work conditions and PGWP.
           for expected in "CAD 23,448" "CAD 29,192" "1 September 2026" "up to 24 hours per week during regular academic sessions" "unlimited hours off campus during a break that is formally scheduled by their DLI" "degree-granting master's or doctoral programme at a public DLI" "CLB 7 / NCLC 7" "within 180 days"; do
