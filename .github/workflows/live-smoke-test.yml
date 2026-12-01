@@ -80,6 +80,10 @@ jobs:
           for expected in "from 30 November 2026" "2026/27 Bachelor’s/Master’s university visa case as still open" "This deadline is not a blanket closure of every Italian study visa category" "prior appointment booked by the applicant through the official VFS portal" "PhD, Erasmus, individual courses and Foundation Courses"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Italy deadline or application route missing: $expected"; exit 1; }
           done
+          # Guard Japan student status, part-time permission and conditional graduate job-search route.
+          for expected in "up to 28 hours per week" "up to 8 hours per day during long school holidays" "the ordinary route is initially six months and may be extended once, allowing up to one year in total" "no universal fixed monthly amount"; do
+            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Japan student guidance missing: $expected"; exit 1; }
+          done
           # Guard current Germany and Netherlands student routes.
           for expected in "EUR 11,904 per year / EUR 992 per month" "140 full days or 280 half days per year" "up to 18 months" "Netherlands — university / HBO student residence permit" "€1,130.77/month" "IND-recognised sponsor" "at least 50% of the credits in each study year" "€254" "60 days" "up to 16 hours/week"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Germany/Netherlands rule detail missing: $expected"; exit 1; }
