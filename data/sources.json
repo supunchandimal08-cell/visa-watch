@@ -451,6 +451,28 @@
       "category": "Student national visa and residence",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+    },
+    {
+      "country": "Türkiye",
+      "name": "Presidency of Migration Management — Student residence permit types",
+      "url": "https://en.goc.gov.tr/residence-permit-types",
+      "note": "Official national migration authority source for residence permit categories. Automated monitoring is a page-availability/text-change signal only; confirm the current student permit rules, nationality-specific visa requirement, work authorisation and provincial procedures manually before counselling.",
+      "source_owner": "Presidency of Migration Management, Republic of Türkiye",
+      "jurisdiction": "National — Türkiye",
+      "category": "Student residence permit",
+      "source_type": "Official government guidance",
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+    },
+    {
+      "country": "Türkiye",
+      "name": "Ministry of Foreign Affairs — Consular information",
+      "url": "https://www.mfa.gov.tr/consular-info.en.mfa",
+      "note": "Official Ministry of Foreign Affairs consular source. Use to cross-check study visa requirements and Sri Lankan applicant instructions; automated monitoring does not confirm individual eligibility or visa issuance.",
+      "source_owner": "Ministry of Foreign Affairs, Republic of Türkiye",
+      "jurisdiction": "National — Türkiye",
+      "category": "Study visa and consular requirements",
+      "source_type": "Official government guidance",
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
     }
   ]
 }
