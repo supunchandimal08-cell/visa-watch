@@ -251,6 +251,11 @@ jobs:
           grep -Fq "NZD 1,667 per month" /tmp/country-budget.html
           grep -Fq "NZD 17,000 per year" /tmp/country-budget.html
           grep -Fq "Funds Transfer Scheme (FTS)" /tmp/country-budget.html
+          grep -Fq "GBP 845 per month in London" /tmp/country-budget.html
+          grep -Fq "GBP 680 outside London" /tmp/country-budget.html
+          grep -Fq "up to GBP 1,570" /tmp/country-budget.html
+          grep -Fq "large deposits (over NZD 2,000)" /tmp/country-budget.html
+          grep -Fq "parents-in-law" /tmp/country-budget.html
           curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/data/sources.json" -o /tmp/sources.json
           curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/data/updates.json" -o /tmp/updates.json
           python - <<'PY'
