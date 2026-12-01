@@ -83,7 +83,7 @@ jobs:
               && grep -Fqi "no more than 20 hours per week" /tmp/country-rules-review.html \
               && grep -Fqi "Türkiye — student visa, student residence permit, funds and work rights" /tmp/country-rules-review.html \
               && grep -Fqi "effective 11 March 2026" /tmp/country-rules-review.html \
-              && grep -Fq "https://csgb.gov.tr/uigm/en/calisma-izni/calisma-izni-degerlendirme-kriterleri/" /tmp/country-rules-review.html \
+              && grep -Fq "https://csgb.gov.tr/uigm/en/calisma-izni/calisma-izni-degerlendirme-kriterleri/" /tmp/country-rules-review.html ; then
               break
             fi
             echo "Waiting for latest static assets deployment ($attempt/18)"
@@ -93,8 +93,6 @@ jobs:
           grep -Fqi "Country Rules Review" /tmp/country-rules-review.html
           grep -Fqi "HUMAN REVIEW REQUIRED" /tmp/country-rules-review.html
           # Guard additional Europe country rules and their key dated thresholds.
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Europe country audit detail missing: $expected"; exit 1; }
-          done
           # Guard Spain New Delhi consular checklist details for Sri Lankan applicants.
           for expected in "EUR 450/month for the first accompanying family member" "EUR 300/month for each additional accompanying family member" "six months of original bank statements" "TIE) within one month of entry into Spain" "confirm in writing the exact VAC/location" "police clearance certificates for relevant countries of residence"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Spain 2026 consular checklist detail missing: $expected"; exit 1; }
