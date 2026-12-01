@@ -50,7 +50,8 @@ jobs:
               && grep -Fqi "consular jurisdiction of the Embassy of Spain in New Delhi" /tmp/country-rules-review.html \
               && grep -Fqi "2026 national minimum wage at" /tmp/country-rules-review.html \
               && grep -Fqi "matters for Sri Lanka are handled by the Embassy of Portugal in New Delhi" /tmp/country-rules-review.html \
-              && grep -Fqi "from 30 November 2026" /tmp/country-rules-review.html \
+              && grep -Fqi "Current position (checked 1 December 2026)" /tmp/country-rules-review.html \
+              && grep -Fqi "£1,570 per month in London or £1,203 outside London" /tmp/country-rules-review.html \
               && grep -Fqi "2026/27 Bachelor’s/Master’s university visa case as still open" /tmp/country-rules-review.html \
               && grep -Fqi "EUR 450/month for the first accompanying family member" /tmp/country-rules-review.html \
               && grep -Fqi "six months of original bank statements" /tmp/country-rules-review.html \
@@ -81,6 +82,10 @@ jobs:
           # Guard Spain New Delhi consular checklist details for Sri Lankan applicants.
           for expected in "EUR 450/month for the first accompanying family member" "EUR 300/month for each additional accompanying family member" "six months of original bank statements" "TIE) within one month of entry into Spain" "confirm in writing the exact VAC/location" "police clearance certificates for relevant countries of residence"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Spain 2026 consular checklist detail missing: $expected"; exit 1; }
+          done
+          # Guard current UK Student route maintenance amounts and transitional application-date rule.
+          for expected in "Current position (checked 1 December 2026)" "£1,570 per month in London or £1,203 outside London" "£1,529 / £1,171 monthly figures" "before 30 November 2026" "28 consecutive days" "up to 20 hours per week during term-time"; do
+            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: UK student rule detail missing: $expected"; exit 1; }
           done
           # Guard the current Italy/Spain funds and Sri Lanka consular route.
           for expected in "EUR 10,179.85 for the first academic year" "EUR 467.65/month figures" "12 months of bank statements" "EUR 600/month for the student" "at least two months before the programme begins" "consular jurisdiction of the Embassy of Spain in New Delhi" "that honorary office is not identified as the national study-visa decision office"; do
