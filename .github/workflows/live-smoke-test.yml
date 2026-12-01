@@ -78,7 +78,9 @@ jobs:
               && grep -Fq "https://en.nia.gov.cn/n147418/n147458/c155970/content.html" /tmp/country-rules-review.html \
               && grep -Fq "https://cs.mfa.gov.cn/lh/flxy/202607/t20260716_11984071.html" /tmp/country-rules-review.html \
               && grep -Fqi "Credit transfer and recognition of prior learning do not count toward the required study duration" /tmp/country-rules-review.html \
-              && grep -Fqi "Colombo F/M/J interview appointments as under half a month" /tmp/country-rules-review.html; then
+              && grep -Fqi "Colombo F/M/J interview appointments as under half a month" /tmp/country-rules-review.html \
+              && grep -Fqi "ordinary MoHRE part-time permit" /tmp/country-rules-review.html \
+              && grep -Fqi "Student training/employment permit" /tmp/country-rules-review.html; then
               break
             fi
             echo "Waiting for latest static assets deployment ($attempt/18)"
@@ -102,6 +104,10 @@ jobs:
           # Guard the USA F-1/M-1 counselling audit and dated Colombo appointment snapshot.
           for expected in "F-1 / M-1 student visa" "Form I-20" "USD 350" "USD 185" "Colombo F/M/J interview appointments as under half a month" "Checked 1 December 2026" "Global Visa Wait Times"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: USA student visa audit detail missing: $expected"; exit 1; }
+          done
+          # Guard UAE student work-permit distinctions (student training 15+ vs part-time work 18+).
+          for expected in "ordinary MoHRE part-time permit" "aged 18 or older" "one-year duration" "Student training/employment permit" "aged 15+" "three months" "guardian consent applies at ages 15–17" "MoHRE — Part-time work permit (18+)" "MoHRE — Student training and work permit (15+)"; do
+            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: UAE student work-permit detail missing: $expected"; exit 1; }
           done
           for url in "https://www.immigration.govt.nz/about-us/news-centre/post-study-work-visa-eligibility-extended-from-16-november-2026/" "https://www.immigration.govt.nz/about-us/news-centre/new-and-updated-post-study-work-visa-options/" "https://www.immigration.govt.nz/about-us/news-centre/post-study-and-short-term-graduate-work-visas-now-on-enhanced-immigration-online/"; do
             grep -Fq "$url" /tmp/country-rules-review.html || { echo "FAIL: New Zealand official graduate visa source missing: $url"; exit 1; }
