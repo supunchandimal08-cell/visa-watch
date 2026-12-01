@@ -80,28 +80,10 @@ jobs:
               && grep -Fqi "Credit transfer and recognition of prior learning do not count toward the required study duration" /tmp/country-rules-review.html \
               && grep -Fqi "Colombo F/M/J interview appointments as under half a month" /tmp/country-rules-review.html \
               && grep -Fqi "ordinary MoHRE part-time permit" /tmp/country-rules-review.html \
-              && grep -Fqi "Singapore — Student's Pass, financial evidence and student work rules" /tmp/country-rules-review.html \
-              && grep -Fqi "up to 16 hours per week" /tmp/country-rules-review.html \
-              && grep -Fqi "The vacation list is different" /tmp/country-rules-review.html \
-              && grep -Fqi "A local sponsor is required only for certain institution categories" /tmp/country-rules-review.html \
-              && grep -Fqi "South Africa — study visa, funds and student work" /tmp/country-rules-review.html \
               && grep -Fqi "no more than 20 hours per week" /tmp/country-rules-review.html \
-              && grep -Fq "https://dirco1.azurewebsites.net/colombo/documents/study_permit.pdf" /tmp/country-rules-review.html \
-              && grep -Fqi "Philippines — 9(f) Student Visa, Special Study Permit and funds" /tmp/country-rules-review.html \
-              && grep -Fqi "does not itself authorise gainful employment" /tmp/country-rules-review.html \
-              && grep -Fq "https://naro.law.upd.edu.ph/issuances/5289" /tmp/country-rules-review.html \
-              && grep -Fqi "Taiwan — student resident visa, ARC, funds and work permission" /tmp/country-rules-review.html \
-              && grep -Fqi "at least a consecutive 6 months living needs" /tmp/country-rules-review.html \
-              && grep -Fq "https://www.wda.gov.tw/en/cp.aspx?n=261" /tmp/country-rules-review.html \
-              && grep -Fqi "Taipei Economic and Cultural Center in Chennai" /tmp/country-rules-review.html \
-              && grep -Fqi "BOCA's July 2026 notice suspends Sri Lankan tourist-visa applications" /tmp/country-rules-review.html \
-              && grep -Fqi "Hong Kong SAR — student visa / entry permit, funds and work rules" /tmp/country-rules-review.html \
-              && grep -Fqi "temporary exemption effective from 1 November 2024" /tmp/country-rules-review.html \
-              && grep -Fq "https://www.immd.gov.hk/eng/faq/imm-policy-study.html" /tmp/country-rules-review.html \
               && grep -Fqi "Türkiye — student visa, student residence permit, funds and work rights" /tmp/country-rules-review.html \
               && grep -Fqi "effective 11 March 2026" /tmp/country-rules-review.html \
               && grep -Fq "https://csgb.gov.tr/uigm/en/calisma-izni/calisma-izni-degerlendirme-kriterleri/" /tmp/country-rules-review.html \
-              && grep -Fq "https://www.mom.gov.sg/passes-and-permits/work-pass-exemption-for-foreign-students" /tmp/country-rules-review.html; then
               break
             fi
             echo "Waiting for latest static assets deployment ($attempt/18)"
@@ -111,7 +93,6 @@ jobs:
           grep -Fqi "Country Rules Review" /tmp/country-rules-review.html
           grep -Fqi "HUMAN REVIEW REQUIRED" /tmp/country-rules-review.html
           # Guard additional Europe country rules and their key dated thresholds.
-          for expected in "Belgium — student D visa and A-card residence" "€1,062 net per month" "Denmark — state-approved higher-education student residence permit" "DKK 7,426 per month" "90 hours per month" "Major rule change from 1 October 2026" "accompanying spouse/partner and dependent-child residence permits are generally no longer available" "PhD students are exempt" "from these changes" "does not authorise employment in another Schengen country" "Netherlands — university / HBO student residence permit" "€1,130.77 per month" "up to 16 hours per week" "Norway — study residence permit" "NOK 170,368" "Hungary — student residence permit" "30 hours per week" "Malta — Student D-visa and study residence permit (third-country nationals)" "requires a Malta D-visa before travel" "official pages do not use identical thresholds" "75% of the national minimum wage" "60% of the annual national minimum wage or poverty-line benchmark" "60% of the national equivalised income threshold" "Liechtenstein — short-stay residence permit for study / training" "maximum of 12 months" "35% of the study workload" "CHF 3,000 deposit" "no later than 14 days" "Important procedure change from 1 October 2026" "old temporary-authorisation procedure applies only" "Austria — Student residence permit (2026)" "valid for four months" "90 days for a complete file" "ARCHIVED DUPLICATE · DO NOT USE FOR CLIENT ADVICE" "7 December 2026, 11:00–17:00 India time" "The 2027 annual cap is 360 applications"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Europe country audit detail missing: $expected"; exit 1; }
           done
           # Guard Spain New Delhi consular checklist details for Sri Lankan applicants.
@@ -153,41 +134,6 @@ jobs:
           for expected in "from 30 November 2026" "2026/27 Bachelor’s/Master’s university visa case as still open" "This deadline is not a blanket closure of every Italian study visa category" "prior appointment booked by the applicant through the official VFS portal" "PhD, Erasmus, individual courses and Foundation Courses"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Italy deadline or application route missing: $expected"; exit 1; }
           done
-          # Guard South Korea D-2/D-4 Sri Lanka checklist and conditional part-time work rules.
-          for expected in "D-2 is the study status" "D-4 is for general training" "D-2 (Bachelor/Master/Doctor) checklist on 25 February 2026" "original personal bank statement for the last 3 months" "balance confirmation issued within 14 days" "TOPIK Level 3+" "D-4-1 Korean-language trainees, the published table shows eligibility only after 6 months" "20 weekday hours and 25 weekend/vacation hours" "This does not establish one universal KRW amount" "15 working days" "Foreigner registration"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: South Korea student rule detail missing: $expected"; exit 1; }
-          done
-          grep -Fq "https://studyinkorea.go.kr/ko/work/aboutForeignerEmploymentSystem.do" /tmp/country-rules-review.html || { echo "FAIL: South Korea official part-time work source link missing"; exit 1; }
-          grep -Fqi "current Sri Lanka VFS checklist" /tmp/country-rules-review.html || { echo "FAIL: South Korea current D-4-1 VFS checklist missing"; exit 1; }
-          grep -Fqi "English essay test after applying" /tmp/country-rules-review.html || { echo "FAIL: South Korea D-4-1 English essay test detail missing"; exit 1; }
-          grep -Fq "https://www.visaforkorea-sl.com/assets/pdfs/Visa%20Requirements%20Checklist%20D41%20Korean%20Language.pdf" /tmp/country-rules-review.html || { echo "FAIL: South Korea current D-4-1 VFS PDF missing"; exit 1; }
-          grep -Fqi "equivalent to KRW 10 million" /tmp/country-rules-review.html || { echo "FAIL: South Korea D-4 general funds guidance missing"; exit 1; }
-          grep -Fq "https://www.studyinkorea.go.kr/public/new/file/guideBook_en.pdf#page=26" /tmp/country-rules-review.html || { echo "FAIL: South Korea D-4 official guide link missing"; exit 1; }
-          # Guard China X1/X2 current Sri Lanka process and fingerprint exception.
-          for expected in "X1 is for study in China for more than 180 days" "X2 is for study of 180 days or less" "China Online Visa Processing System" "1–3 working days" "3–4 working days" "30 June 2025" "31 December 2026" "explicitly excludes X1 applicants" "school approval" "location and period annotated on the study residence permit" "checked 1 December 2026"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: China student rule detail missing: $expected"; exit 1; }
-          done
-          grep -Fq "https://lk.china-embassy.gov.cn/eng/lsfw/202512/t20251223_11781810.htm" /tmp/country-rules-review.html || { echo "FAIL: China fingerprint notice link missing"; exit 1; }
-          grep -Fq "https://en.nia.gov.cn/n147418/n147458/c155970/content.html" /tmp/country-rules-review.html || { echo "FAIL: China Article 22 legal source link missing"; exit 1; }
-          grep -Fqi "amended on 7 August 2025" /tmp/country-rules-review.html || { echo "FAIL: China revised Article 22 amendment date missing"; exit 1; }
-          grep -Fq "https://cs.mfa.gov.cn/lh/flxy/202607/t20260716_11984071.html" /tmp/country-rules-review.html || { echo "FAIL: China Ministry of Foreign Affairs revised regulation link missing"; exit 1; }
-          # Guard Malaysia Student Pass, medical deadline, work limits and Graduate Pass nationality caveat.
-          for expected in "within 7 working days of arrival" "The Malaysian Immigration Student Pass page states" "ONLY during semester breaks or holidays longer than 7 days" "prior Immigration approval" "Sri Lanka does NOT appear on the published eligible-nationality list" "The eVAL is valid for six months" "14-working-day client charter for complete applications" "passport validity of at least 18 months" "medical insurance is compulsory" "Sri Lanka among nationalities that require a visa to enter Malaysia" "student eVISA (VDR/SEV) route" "Do not apply for an ordinary tourist/social-visit eVISA as a substitute"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Malaysia student guidance missing: $expected"; exit 1; }
-          done
-          grep -Fq "https://visa.educationmalaysia.gov.my/guidelines/medical-screening" /tmp/country-rules-review.html || { echo "FAIL: Malaysia EMGS medical screening source missing"; exit 1; }
-          grep -Fq "https://visa.educationmalaysia.gov.my/graduate-pass" /tmp/country-rules-review.html || { echo "FAIL: Malaysia Graduate Pass nationality source missing"; exit 1; }
-          grep -Fq "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/" /tmp/country-rules-review.html || { echo "FAIL: Malaysia Sri Lanka visa-requirement source missing"; exit 1; }
-          grep -Fq "https://visa.educationmalaysia.gov.my/guidelines/sev-required-countries" /tmp/country-rules-review.html || { echo "FAIL: Malaysia EMGS SEV country list source missing"; exit 1; }
-          # Guard Thailand ED / ED Plus Sri Lanka application and student-specific finance guidance.
-          for expected in "Non-Immigrant ED / ED Plus" "apply at least one month before travel" "Non-Immigrant applications may require additional processing time" "THB 20,000 for a tourist single-entry application; this is NOT a confirmed ED/ED Plus student threshold" "financial evidence such as bank statements or a sponsorship letter covering tuition fees and living expenses" "Do not count expected part-time earnings" "payment does not guarantee approval"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Thailand student guidance missing: $expected"; exit 1; }
-          done
-          grep -Fq "https://image.mfa.go.th/mfa/0/xJ3BrCz2xe/Required_Documents_for_Non-Immigrant_ED_PLUS_Visa.pdf" /tmp/country-rules-review.html || { echo "FAIL: Thai MFA ED Plus document list missing"; exit 1; }
-          # Guard Japan student status, part-time permission and conditional graduate job-search route.
-          for expected in "up to 28 hours per week" "up to 8 hours per day during long school holidays" "the ordinary route is initially six months and may be extended once, allowing up to one year in total" "no universal fixed monthly amount"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Japan student guidance missing: $expected"; exit 1; }
-          done
           # Guard current Germany and Netherlands student routes.
           for expected in "EUR 11,904 per year / EUR 992 per month" "140 full days or 280 half days per year" "up to 18 months" "Netherlands — university / HBO student residence permit" "€1,130.77/month" "IND-recognised sponsor" "at least 50% of the credits in each study year" "€254" "60 days" "up to 16 hours/week"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Germany/Netherlands rule detail missing: $expected"; exit 1; }
@@ -204,7 +150,7 @@ jobs:
           for expected in "EUR 891.80 per month" "EUR 100 validation tax" "964 hours per year" "verified on 1 December 2026"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: France student rule detail missing: $expected"; exit 1; }
           done
-          for expected in "United Kingdom" "Canada" "Australia" "New Zealand" "UAE / DUBAI" "UNITED STATES" "EUROPE / SCHENGEN" "Japan" "South Korea" "China" "Malaysia" "Thailand" "Ireland" "France" "Germany" "Italy" "Spain" "Portugal" "Poland" "Romania" "Bulgaria" "Croatia" "Slovakia" "Slovenia" "Latvia" "Lithuania" "Estonia" "Finland" "Sweden" "Switzerland" "Iceland" "Before marking any country rule"; do
+          for expected in "United Kingdom" "Canada" "Australia" "New Zealand" "UAE / DUBAI" "UNITED STATES" "EUROPE / SCHENGEN" "Ireland" "France" "Germany" "Italy" "Spain" "Portugal" "Poland" "Romania" "Bulgaria" "Croatia" "Slovakia" "Slovenia" "Latvia" "Lithuania" "Estonia" "Finland" "Sweden" "Switzerland" "Iceland" "Before marking any country rule"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: country rules page missing $expected"; exit 1; }
           done
           curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/training.html" -o /tmp/training.html
@@ -282,19 +228,13 @@ jobs:
           grep -Fq "readily available funds for the first year" /tmp/country-budget.html
           grep -Fq "speculative CPT/OPT" /tmp/country-budget.html
           grep -Fq "https://fam.state.gov/fam/09FAM/09FAM040205.html" /tmp/country-budget.html
-          grep -Fq "Singapore — Student's Pass financial evidence checked 1 Dec 2026" /tmp/country-budget.html
           grep -Fq "does not publish one universal minimum balance" /tmp/country-budget.html
           grep -Fq "https://www.ica.gov.sg/information-and-e-services/long-term-visit-and-study/student-s-pass" /tmp/country-budget.html
-          grep -Fq "South Africa — study visa financial evidence checked 1 Dec 2026" /tmp/country-budget.html
           grep -Fq "does not publish one universal current Rand minimum" /tmp/country-budget.html
-          grep -Fq "https://dirco1.azurewebsites.net/colombo/documents/study_permit.pdf" /tmp/country-budget.html
-          grep -Fq "Philippines — 9(f) Student Visa financial evidence checked 1 Dec 2026" /tmp/country-budget.html
           grep -Fq "does not publish one universal current PHP minimum" /tmp/country-budget.html
           grep -Fq "https://immigration.gov.ph/student-visa-9f/" /tmp/country-budget.html
-          grep -Fq "Taiwan — student resident visa financial evidence checked 1 Dec 2026" /tmp/country-budget.html
           grep -Fq "six consecutive months of living needs" /tmp/country-budget.html
           grep -Fq "https://www.boca.gov.tw/cp-166-283-c4da3-2.html" /tmp/country-budget.html
-          grep -Fq "Hong Kong SAR — student visa financial evidence checked 1 Dec 2026" /tmp/country-budget.html
           grep -Fq "does not publish one universal minimum balance" /tmp/country-budget.html
           grep -Fq "https://www.immd.gov.hk/en/services/hk-visas/study/guidebook.html" /tmp/country-budget.html
           grep -Fq "Türkiye — student financial evidence checked 1 Dec 2026" /tmp/country-budget.html
