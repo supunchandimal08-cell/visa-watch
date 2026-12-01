@@ -60,7 +60,8 @@ jobs:
               && grep -Fqi "the ordinary route is initially six months and may be extended once" /tmp/country-rules-review.html \
               && grep -Fqi "D-4-1 Korean-language trainees, the published table shows eligibility only after 6 months" /tmp/country-rules-review.html \
               && grep -Fqi "exempt from fingerprint collection at the Embassy in Sri Lanka through" /tmp/country-rules-review.html \
-              && grep -Fqi "within 7 working days of arrival" /tmp/country-rules-review.html; then
+              && grep -Fqi "The Thai MFA’s published ED Plus document list asks for financial evidence" /tmp/country-rules-review.html \
+              && grep -Fqi "Sri Lanka or the Maldives throughout processing" /tmp/country-rules-review.html; then
               break
             fi
             echo "Waiting for latest static assets deployment ($attempt/18)"
@@ -103,6 +104,11 @@ jobs:
           grep -Fq "https://visa.educationmalaysia.gov.my/graduate-pass" /tmp/country-rules-review.html || { echo "FAIL: Malaysia Graduate Pass nationality source missing"; exit 1; }
           grep -Fq "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/" /tmp/country-rules-review.html || { echo "FAIL: Malaysia Sri Lanka visa-requirement source missing"; exit 1; }
           grep -Fq "https://visa.educationmalaysia.gov.my/guidelines/sev-required-countries" /tmp/country-rules-review.html || { echo "FAIL: Malaysia EMGS SEV country list source missing"; exit 1; }
+          # Guard Thailand ED / ED Plus Sri Lanka application and student-specific finance guidance.
+          for expected in "Non-Immigrant ED / ED Plus" "apply for all types of visas at least one month before" "Non-Immigrant applications may require additional processing time" "THB 20,000 for a tourist single-entry application; this is NOT a confirmed ED/ED Plus student threshold" "financial evidence such as bank statements or a sponsorship letter covering tuition fees and living expenses" "Do not count expected part-time earnings" "payment does not guarantee approval"; do
+            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Thailand student guidance missing: $expected"; exit 1; }
+          done
+          grep -Fq "https://image.mfa.go.th/mfa/0/xJ3BrCz2xe/Required_Documents_for_Non-Immigrant_ED_PLUS_Visa.pdf" /tmp/country-rules-review.html || { echo "FAIL: Thai MFA ED Plus document list missing"; exit 1; }
           # Guard Japan student status, part-time permission and conditional graduate job-search route.
           for expected in "up to 28 hours per week" "up to 8 hours per day during long school holidays" "the ordinary route is initially six months and may be extended once, allowing up to one year in total" "no universal fixed monthly amount"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Japan student guidance missing: $expected"; exit 1; }
