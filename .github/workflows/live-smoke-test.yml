@@ -33,6 +33,10 @@ jobs:
           curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/country-rules-review.html" -o /tmp/country-rules-review.html
           grep -Fqi "Country Rules Review" /tmp/country-rules-review.html
           grep -Fqi "HUMAN REVIEW REQUIRED" /tmp/country-rules-review.html
+          # Guard additional Europe country rules and their key dated thresholds.
+          for expected in "Belgium — student D visa and A-card residence" "€1,062 net per month" "Denmark — state-approved higher-education student residence permit" "DKK 7,426 per month" "90 hours per month" "Netherlands — university / HBO student residence permit" "€1,130.77 per month" "up to 16 hours per week" "Norway — study residence permit" "NOK 170,368" "Hungary — student residence permit" "30 hours per week" "Liechtenstein remains a separate non-EU Schengen destination"; do
+            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Europe country audit detail missing: $expected"; exit 1; }
+          done
           # Guard key Ireland/Cyprus counselling facts against accidental removal.
           for expected in "Cyprus is an EU member and participates in Schengen cooperation" "within 7 days" "38 hours per week" "Ireland is an EU member but does not participate in the Schengen Area" "€10,000" "€833 per month" "20 hours per week during term time" "40-hour periods" "Sri Lanka applications are submitted to the Irish Consulate"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Ireland/Cyprus rule detail missing: $expected"; exit 1; }
