@@ -76,7 +76,9 @@ jobs:
               && grep -Fqi "current Sri Lanka VFS checklist" /tmp/country-rules-review.html \
               && grep -Fq "https://www.visaforkorea-sl.com/assets/pdfs/Visa%20Requirements%20Checklist%20D41%20Korean%20Language.pdf" /tmp/country-rules-review.html \
               && grep -Fq "https://en.nia.gov.cn/n147418/n147458/c155970/content.html" /tmp/country-rules-review.html \
-              && grep -Fq "https://cs.mfa.gov.cn/lh/flxy/202607/t20260716_11984071.html" /tmp/country-rules-review.html; then
+              && grep -Fq "https://cs.mfa.gov.cn/lh/flxy/202607/t20260716_11984071.html" /tmp/country-rules-review.html \
+              && grep -Fqi "Credit transfer and recognition of prior learning do not count toward the required study duration" /tmp/country-rules-review.html \
+              && grep -Fqi "Colombo F/M/J interview appointments as under half a month" /tmp/country-rules-review.html; then
               break
             fi
             echo "Waiting for latest static assets deployment ($attempt/18)"
