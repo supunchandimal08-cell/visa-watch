@@ -64,7 +64,8 @@ jobs:
               && grep -Fqi "Sri Lanka or the Maldives throughout processing" /tmp/country-rules-review.html \
               && grep -Fqi "current Sri Lanka VFS checklist" /tmp/country-rules-review.html \
               && grep -Fq "https://www.visaforkorea-sl.com/assets/pdfs/Visa%20Requirements%20Checklist%20D41%20Korean%20Language.pdf" /tmp/country-rules-review.html \
-              && grep -Fq "https://en.nia.gov.cn/n147418/n147458/c155970/content.html" /tmp/country-rules-review.html; then
+              && grep -Fq "https://en.nia.gov.cn/n147418/n147458/c155970/content.html" /tmp/country-rules-review.html \
+              && grep -Fq "https://cs.mfa.gov.cn/lh/flxy/202607/t20260716_11984071.html" /tmp/country-rules-review.html; then
               break
             fi
             echo "Waiting for latest static assets deployment ($attempt/18)"
@@ -105,6 +106,8 @@ jobs:
           done
           grep -Fq "https://lk.china-embassy.gov.cn/eng/lsfw/202512/t20251223_11781810.htm" /tmp/country-rules-review.html || { echo "FAIL: China fingerprint notice link missing"; exit 1; }
           grep -Fq "https://en.nia.gov.cn/n147418/n147458/c155970/content.html" /tmp/country-rules-review.html || { echo "FAIL: China Article 22 legal source link missing"; exit 1; }
+          grep -Fqi "effective 1 October 2025" /tmp/country-rules-review.html || { echo "FAIL: China revised Article 22 effective date missing"; exit 1; }
+          grep -Fq "https://cs.mfa.gov.cn/lh/flxy/202607/t20260716_11984071.html" /tmp/country-rules-review.html || { echo "FAIL: China Ministry of Foreign Affairs revised regulation link missing"; exit 1; }
           # Guard Malaysia Student Pass, medical deadline, work limits and Graduate Pass nationality caveat.
           for expected in "within 7 working days of arrival" "The Malaysian Immigration Student Pass page states" "ONLY during semester breaks or holidays longer than 7 days" "prior Immigration approval" "Sri Lanka does NOT appear on the published eligible-nationality list" "The eVAL is valid for six months" "14-working-day client charter for complete applications" "passport validity of at least 18 months" "medical insurance is compulsory" "Sri Lanka among nationalities that require a visa to enter Malaysia" "student eVISA (VDR/SEV) route" "Do not apply for an ordinary tourist/social-visit eVISA as a substitute"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Malaysia student guidance missing: $expected"; exit 1; }
