@@ -40,7 +40,7 @@ jobs:
               && grep -Fqi "7 December 2026, 11:00–17:00 India time" /tmp/country-rules-review.html \
               && grep -Fqi "valid for four months" /tmp/country-rules-review.html \
               && grep -Fqi "Major rule change from 1 October 2026" /tmp/country-rules-review.html \
-              && grep -Fqi "spouse/cohabiting/registered partner and children generally cannot receive an accompanying-family permit" /tmp/country-rules-review.html \\
+              && grep -Fqi "spouse/cohabiting/registered partner and children generally cannot receive an accompanying-family permit" /tmp/country-rules-review.html \
               && grep -Fqi "PhD students are exempt from these changes" /tmp/country-rules-review.html; then
               break
             fi
