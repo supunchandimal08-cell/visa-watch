@@ -61,7 +61,9 @@ jobs:
               && grep -Fqi "D-4-1 Korean-language trainees, the published table shows eligibility only after 6 months" /tmp/country-rules-review.html \
               && grep -Fqi "exempt from fingerprint collection at the Embassy in Sri Lanka through" /tmp/country-rules-review.html \
               && grep -Fqi "The Thai MFA’s published ED Plus document list asks for financial evidence" /tmp/country-rules-review.html \
-              && grep -Fqi "Sri Lanka or the Maldives throughout processing" /tmp/country-rules-review.html; then
+              && grep -Fqi "Sri Lanka or the Maldives throughout processing" /tmp/country-rules-review.html \
+              && grep -Fqi "current Sri Lanka VFS checklist" /tmp/country-rules-review.html \
+              && grep -Fq "https://www.visaforkorea-sl.com/assets/pdfs/Visa%20Requirements%20Checklist%20D41%20Korean%20Language.pdf" /tmp/country-rules-review.html; then
               break
             fi
             echo "Waiting for latest static assets deployment ($attempt/18)"
