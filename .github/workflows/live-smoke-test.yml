@@ -56,6 +56,7 @@ jobs:
               && grep -Fqi "six months of original bank statements" /tmp/country-rules-review.html \
               && grep -Fqi "TIE) within one month of entry into Spain" /tmp/country-rules-review.html \
               && grep -Fqi "confirm in writing the exact VAC/location" /tmp/country-rules-review.html \
+              && grep -Fqi "Sri Lankan passport holders — visa before travel" /tmp/country-rules-review.html \\
               && grep -Fqi "the ordinary route is initially six months and may be extended once" /tmp/country-rules-review.html \
               && grep -Fqi "D-4-1 Korean-language trainees, the published table shows eligibility only after 6 months" /tmp/country-rules-review.html \
               && grep -Fqi "exempt from fingerprint collection at the Embassy in Sri Lanka through" /tmp/country-rules-review.html \
@@ -95,11 +96,13 @@ jobs:
           done
           grep -Fq "https://lk.china-embassy.gov.cn/eng/lsfw/202512/t20251223_11781810.htm" /tmp/country-rules-review.html || { echo "FAIL: China fingerprint notice link missing"; exit 1; }
           # Guard Malaysia Student Pass, medical deadline, work limits and Graduate Pass nationality caveat.
-          for expected in "within 7 working days of arrival" "The Malaysian Immigration Student Pass page states" "ONLY during semester breaks or holidays longer than 7 days" "prior Immigration approval" "Sri Lanka does NOT appear on the published eligible-nationality list" "The eVAL is valid for six months" "14-working-day client charter for complete applications" "passport validity of at least 18 months" "medical insurance is compulsory"; do
+          for expected in "within 7 working days of arrival" "The Malaysian Immigration Student Pass page states" "ONLY during semester breaks or holidays longer than 7 days" "prior Immigration approval" "Sri Lanka does NOT appear on the published eligible-nationality list" "The eVAL is valid for six months" "14-working-day client charter for complete applications" "passport validity of at least 18 months" "medical insurance is compulsory" "Sri Lanka among nationalities that require a visa to enter Malaysia" "student eVISA (VDR/SEV) route" "Do not apply for an ordinary tourist/social-visit eVISA as a substitute"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Malaysia student guidance missing: $expected"; exit 1; }
           done
           grep -Fq "https://visa.educationmalaysia.gov.my/guidelines/medical-screening" /tmp/country-rules-review.html || { echo "FAIL: Malaysia EMGS medical screening source missing"; exit 1; }
           grep -Fq "https://visa.educationmalaysia.gov.my/graduate-pass" /tmp/country-rules-review.html || { echo "FAIL: Malaysia Graduate Pass nationality source missing"; exit 1; }
+          grep -Fq "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/" /tmp/country-rules-review.html || { echo "FAIL: Malaysia Sri Lanka visa-requirement source missing"; exit 1; }
+          grep -Fq "https://visa.educationmalaysia.gov.my/guidelines/sev-required-countries" /tmp/country-rules-review.html || { echo "FAIL: Malaysia EMGS SEV country list source missing"; exit 1; }
           # Guard Japan student status, part-time permission and conditional graduate job-search route.
           for expected in "up to 28 hours per week" "up to 8 hours per day during long school holidays" "the ordinary route is initially six months and may be extended once, allowing up to one year in total" "no universal fixed monthly amount"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Japan student guidance missing: $expected"; exit 1; }
