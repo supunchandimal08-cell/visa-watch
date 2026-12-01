@@ -473,6 +473,17 @@
       "category": "Study visa and consular requirements",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+    },
+    {
+      "country": "Slovakia",
+      "name": "Ministry of Interior — Foreigners agenda and residence procedures",
+      "url": "https://www.minv.sk/?cudzinecka-agenda",
+      "note": "Official Ministry of Interior information on residence procedures for third-country nationals. Page content may be Slovak-language; use a qualified translation and confirm current student-residence requirements directly with the Foreign Police before advising.",
+      "source_owner": "Ministry of Interior of the Slovak Republic",
+      "jurisdiction": "National — Slovakia",
+      "category": "Third-country national residence procedures, including study",
+      "source_type": "Official government guidance",
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
     }
   ]
 }
