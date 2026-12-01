@@ -93,6 +93,8 @@ jobs:
               && grep -Fqi "Taiwan — student resident visa, ARC, funds and work permission" /tmp/country-rules-review.html \
               && grep -Fqi "at least a consecutive 6 months living needs" /tmp/country-rules-review.html \
               && grep -Fq "https://www.wda.gov.tw/en/cp.aspx?n=261" /tmp/country-rules-review.html \
+              && grep -Fqi "Taipei Economic and Cultural Center in Chennai" /tmp/country-rules-review.html \
+              && grep -Fqi "BOCA's July 2026 notice suspends Sri Lankan tourist-visa applications" /tmp/country-rules-review.html \
               && grep -Fq "https://www.mom.gov.sg/passes-and-permits/work-pass-exemption-for-foreign-students" /tmp/country-rules-review.html; then
               break
             fi
