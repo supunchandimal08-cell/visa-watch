@@ -82,6 +82,8 @@ jobs:
               && grep -Fqi "ordinary MoHRE part-time permit" /tmp/country-rules-review.html \
               && grep -Fqi "Singapore — Student's Pass, financial evidence and student work rules" /tmp/country-rules-review.html \
               && grep -Fqi "up to 16 hours per week" /tmp/country-rules-review.html \
+              && grep -Fqi "The vacation list is different" /tmp/country-rules-review.html \
+              && grep -Fqi "A local sponsor is required only for certain institution categories" /tmp/country-rules-review.html \
               && grep -Fq "https://www.mom.gov.sg/passes-and-permits/work-pass-exemption-for-foreign-students" /tmp/country-rules-review.html; then
               break
             fi
