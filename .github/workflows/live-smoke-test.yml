@@ -37,7 +37,8 @@ jobs:
               && grep -Fqi "Liechtenstein — short-stay residence permit for study" /tmp/country-rules-review.html \
               && grep -Fqi "Belgium — student D visa and A-card residence" /tmp/country-rules-review.html \
               && grep -Fqi "Luxembourg — procedure update notice (1 October 2026)" /tmp/country-rules-review.html \
-              && grep -Fqi "7 December 2026, 11:00–17:00 India time" /tmp/country-rules-review.html; then
+              && grep -Fqi "7 December 2026, 11:00–17:00 India time" /tmp/country-rules-review.html \
+              && grep -Fqi "valid for four months" /tmp/country-rules-review.html; then
               break
             fi
             echo "Waiting for latest static assets deployment ($attempt/18)"
