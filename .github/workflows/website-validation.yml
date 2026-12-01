@@ -177,13 +177,10 @@ jobs:
               "Australia",
               "New Zealand",
               "Germany",
+              "France",
+              "Italy",
               "United States",
               "United Arab Emirates",
-              "Japan",
-              "South Korea",
-              "Malaysia",
-              "South Africa",
-              "Türkiye",
               "LKR per 1 local currency unit",
               "Sponsor funds and supporting evidence have been checked",
               "Do not count expected part-time earnings",
@@ -192,8 +189,10 @@ jobs:
           missing = [item for item in required if item.casefold() not in html.casefold()]
           if missing:
               raise SystemExit("International budget calculator is missing safeguards or destinations: " + ", ".join(missing))
-          if "United Arab Emirates" not in html or "Other destination" not in html:
-              raise SystemExit("International budget calculator must support UAE and a manual fallback for unlisted countries")
+          if "United Arab Emirates / Dubai" not in html or "Other destination" not in html:
+              raise SystemExit("International budget calculator must support UAE / Dubai and a manual fallback for unlisted countries")
+          if "Asia & Middle East" in html or "South Africa" in html or "Philippines" in html or "Singapore" in html:
+              raise SystemExit("International budget calculator still lists out-of-scope destinations")
           for required in ['id="otherCountry"', 'id="otherCountryField"', 'Bulgaria:"EUR"']:
               if required not in html:
                   raise SystemExit("International budget calculator is missing verified country/currency handling: " + required)
