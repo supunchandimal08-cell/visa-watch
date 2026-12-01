@@ -50,6 +50,11 @@ jobs:
               && grep -Fqi "consular jurisdiction of the Embassy of Spain in New Delhi" /tmp/country-rules-review.html \
               && grep -Fqi "2026 national minimum wage at" /tmp/country-rules-review.html \
               && grep -Fqi "matters for Sri Lanka are handled by the Embassy of Portugal in New Delhi" /tmp/country-rules-review.html \
+              && grep -Fqi "CAD 23,448" /tmp/country-rules-review.html \
+              && grep -Fqi "up to 24 hours per week during regular academic sessions" /tmp/country-rules-review.html \
+              && grep -Fqi "From 1 January 2026" /tmp/country-rules-review.html \
+              && grep -Fqi "AUD 29,710" /tmp/country-rules-review.html \
+              && grep -Fqi "up to 48 hours per fortnight" /tmp/country-rules-review.html \
               && grep -Fqi "Current position (checked 1 December 2026)" /tmp/country-rules-review.html \
               && grep -Fqi "£1,570 per month in London or £1,203 outside London" /tmp/country-rules-review.html \
               && grep -Fqi "2026/27 Bachelor’s/Master’s university visa case as still open" /tmp/country-rules-review.html \
@@ -83,6 +88,14 @@ jobs:
           for expected in "EUR 450/month for the first accompanying family member" "EUR 300/month for each additional accompanying family member" "six months of original bank statements" "TIE) within one month of entry into Spain" "confirm in writing the exact VAC/location" "police clearance certificates for relevant countries of residence"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Spain 2026 consular checklist detail missing: $expected"; exit 1; }
           done
+          # Guard Canada 2026 living funds, PAL/TAL exemption, work conditions and PGWP.
+          for expected in "CAD 23,448" "CAD 29,192" "1 September 2026" "up to 24 hours per week during regular academic sessions" "unlimited hours off campus during a break that is formally scheduled by their DLI" "degree-granting master's or doctoral programme at a public DLI" "CLB 7 / NCLC 7" "within 180 days"; do
+            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Canada student rule detail missing: $expected"; exit 1; }
+          done
+          # Guard Australia 2026 subclass 500 funds, GS, CoE, OSHC and work rules.
+          for expected in "AUD 29,710" "AUD 10,394" "AUD 4,449" "Genuine Student (GS)" "valid Confirmation of Enrolment (CoE)" "Overseas Student Health Cover (OSHC)" "up to 48 hours per fortnight" "masters by research or doctoral degree"; do
+            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Australia student rule detail missing: $expected"; exit 1; }
+          done
           # Guard current UK Student route maintenance amounts and transitional application-date rule.
           for expected in "Current position (checked 1 December 2026)" "£1,570 per month in London or £1,203 outside London" "£1,529 / £1,171 monthly figures" "before 30 November 2026" "28 consecutive days" "up to 20 hours per week during term-time"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: UK student rule detail missing: $expected"; exit 1; }
@@ -106,7 +119,7 @@ jobs:
           grep -Fqi "equivalent to KRW 10 million" /tmp/country-rules-review.html || { echo "FAIL: South Korea D-4 general funds guidance missing"; exit 1; }
           grep -Fq "https://www.studyinkorea.go.kr/public/new/file/guideBook_en.pdf#page=26" /tmp/country-rules-review.html || { echo "FAIL: South Korea D-4 official guide link missing"; exit 1; }
           # Guard China X1/X2 current Sri Lanka process and fingerprint exception.
-          for expected in "X1 is for study in China for more than 180 days" "X2 is for study of 180 days or less" "China Online Visa Processing System" "1–3 working days" "3–4 working days" "30 June 2025" "31 December 2026" "explicitly excludes X1 applicants" "school approval" "residence-permit remark stating the work/internship location and duration" "checked 1 December 2026"; do
+          for expected in "X1 is for study in China for more than 180 days" "X2 is for study of 180 days or less" "China Online Visa Processing System" "1–3 working days" "3–4 working days" "30 June 2025" "31 December 2026" "explicitly excludes X1 applicants" "school approval" "location and period annotated on the study residence permit" "checked 1 December 2026"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: China student rule detail missing: $expected"; exit 1; }
           done
           grep -Fq "https://lk.china-embassy.gov.cn/eng/lsfw/202512/t20251223_11781810.htm" /tmp/country-rules-review.html || { echo "FAIL: China fingerprint notice link missing"; exit 1; }
