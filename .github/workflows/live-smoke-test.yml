@@ -201,6 +201,13 @@ jobs:
           grep -Fqi "International Student Budget Calculator" /tmp/country-budget.html
           grep -Fqi "Do not count expected part-time earnings" /tmp/country-budget.html
           grep -Fqi "visa financial-evidence check" /tmp/country-budget.html
+          grep -Fqi "Verified sponsor funds counted" /tmp/country-budget.html
+          grep -Fqi "Approx. LKR" /tmp/country-budget.html
+          grep -Fqi "Do not count expected part-time earnings" /tmp/country-budget.html
+          grep -Fqi "Exchange-rate date" /tmp/country-budget.html
+          grep -Fqi "Funds accepted under this route" /tmp/country-budget.html
+          grep -Fqi "source scope, family size, fees, holding period and accepted evidence" /tmp/country-budget.html
+          ! grep -Fq \\\\n<div class="field"><label for="currency"> /tmp/country-budget.html
           curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/data/sources.json" -o /tmp/sources.json
           curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/data/updates.json" -o /tmp/updates.json
           python - <<'PY'
