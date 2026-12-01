@@ -51,7 +51,11 @@ jobs:
               && grep -Fqi "2026 national minimum wage at" /tmp/country-rules-review.html \
               && grep -Fqi "matters for Sri Lanka are handled by the Embassy of Portugal in New Delhi" /tmp/country-rules-review.html \
               && grep -Fqi "from 30 November 2026" /tmp/country-rules-review.html \
-              && grep -Fqi "2026/27 Bachelor’s/Master’s university visa case as still open" /tmp/country-rules-review.html; then
+              && grep -Fqi "2026/27 Bachelor’s/Master’s university visa case as still open" /tmp/country-rules-review.html \
+              && grep -Fqi "EUR 450/month for the first accompanying family member" /tmp/country-rules-review.html \
+              && grep -Fqi "six months of original bank statements" /tmp/country-rules-review.html \
+              && grep -Fqi "TIE) within one month of entry into Spain" /tmp/country-rules-review.html \
+              && grep -Fqi "confirm in writing the exact VAC/location" /tmp/country-rules-review.html; then
               break
             fi
             echo "Waiting for latest static assets deployment ($attempt/18)"
@@ -63,6 +67,10 @@ jobs:
           # Guard additional Europe country rules and their key dated thresholds.
           for expected in "Belgium — student D visa and A-card residence" "€1,062 net per month" "Denmark — state-approved higher-education student residence permit" "DKK 7,426 per month" "90 hours per month" "Major rule change from 1 October 2026" "accompanying spouse/partner and dependent-child residence permits are generally no longer available" "PhD students are exempt" "from these changes" "does not authorise employment in another Schengen country" "Netherlands — university / HBO student residence permit" "€1,130.77 per month" "up to 16 hours per week" "Norway — study residence permit" "NOK 170,368" "Hungary — student residence permit" "30 hours per week" "Malta — Student D-visa and study residence permit (third-country nationals)" "requires a Malta D-visa before travel" "official pages do not use identical thresholds" "75% of the national minimum wage" "60% of the annual national minimum wage or poverty-line benchmark" "60% of the national equivalised income threshold" "Liechtenstein — short-stay residence permit for study / training" "maximum of 12 months" "35% of the study workload" "CHF 3,000 deposit" "no later than 14 days" "Important procedure change from 1 October 2026" "old temporary-authorisation procedure applies only" "Austria — Student residence permit (2026)" "valid for four months" "90 days for a complete file" "ARCHIVED DUPLICATE · DO NOT USE FOR CLIENT ADVICE" "7 December 2026, 11:00–17:00 India time" "The 2027 annual cap is 360 applications"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Europe country audit detail missing: $expected"; exit 1; }
+          done
+          # Guard Spain New Delhi consular checklist details for Sri Lankan applicants.
+          for expected in "EUR 450/month for the first accompanying family member" "EUR 300/month for each additional accompanying family member" "six months of original bank statements" "TIE) within one month of entry into Spain" "confirm in writing the exact VAC/location" "police clearance certificates for relevant countries of residence"; do
+            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Spain 2026 consular checklist detail missing: $expected"; exit 1; }
           done
           # Guard the current Italy/Spain funds and Sri Lanka consular route.
           for expected in "EUR 10,179.85 for the first academic year" "EUR 467.65/month figures" "12 months of bank statements" "EUR 600 (EUR 7,200 for 12 months)" "at least two months before studies start" "consular jurisdiction of the Embassy of Spain in New Delhi" "do not assume it accepts or decides national study-visa applications"; do
