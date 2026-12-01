@@ -90,7 +90,7 @@ jobs:
           done
           grep -Fq "https://studyinkorea.go.kr/ko/work/aboutForeignerEmploymentSystem.do" /tmp/country-rules-review.html || { echo "FAIL: South Korea official part-time work source link missing"; exit 1; }
           # Guard China X1/X2 current Sri Lanka process and fingerprint exception.
-          for expected in "X1 is for study in China for more than 180 days" "X2 is for study for 180 days or less" "China Online Visa Processing System" "1–3 working days" "3–4 working days" "30 June 2025" "31 December 2026" "explicitly excludes X1 applicants" "school/university approval" "residence-permit remark stating the work/internship location and duration" "checked 1 December 2026"; do
+          for expected in "X1 is for study in China for more than 180 days" "X2 is for study of 180 days or less" "China Online Visa Processing System" "1–3 working days" "3–4 working days" "30 June 2025" "31 December 2026" "explicitly excludes X1 applicants" "school/university approval" "residence-permit remark stating the work/internship location and duration" "checked 1 December 2026"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: China student rule detail missing: $expected"; exit 1; }
           done
           grep -Fq "https://lk.china-embassy.gov.cn/eng/lsfw/202512/t20251223_11781810.htm" /tmp/country-rules-review.html || { echo "FAIL: China fingerprint notice link missing"; exit 1; }
