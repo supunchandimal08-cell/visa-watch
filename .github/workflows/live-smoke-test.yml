@@ -45,7 +45,7 @@ jobs:
           grep -Fqi "Country Rules Review" /tmp/country-rules-review.html
           grep -Fqi "HUMAN REVIEW REQUIRED" /tmp/country-rules-review.html
           # Guard additional Europe country rules and their key dated thresholds.
-          for expected in "Belgium — student D visa and A-card residence" "€1,062 net per month" "Denmark — state-approved higher-education student residence permit" "DKK 7,426 per month" "90 hours per month" "Netherlands — university / HBO student residence permit" "€1,130.77 per month" "up to 16 hours per week" "Norway — study residence permit" "NOK 170,368" "Hungary — student residence permit" "30 hours per week" "Liechtenstein — short-stay residence permit for study / training" "maximum of 12 months" "35% of the study workload" "CHF 3,000 deposit" "no later than 14 days"; do
+          for expected in "Belgium — student D visa and A-card residence" "€1,062 net per month" "Denmark — state-approved higher-education student residence permit" "DKK 7,426 per month" "90 hours per month" "Netherlands — university / HBO student residence permit" "€1,130.77 per month" "up to 16 hours per week" "Norway — study residence permit" "NOK 170,368" "Hungary — student residence permit" "30 hours per week" "Liechtenstein — short-stay residence permit for study / training" "maximum of 12 months" "35% of the study workload" "CHF 3,000 deposit" "no later than 14 days" "Important procedure change from 1 October 2026" "old temporary-authorisation procedure applies only"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Europe country audit detail missing: $expected"; exit 1; }
           done
           # Guard key Ireland/Cyprus counselling facts against accidental removal.
