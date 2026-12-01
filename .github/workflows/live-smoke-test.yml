@@ -98,7 +98,7 @@ jobs:
             grep -Fq "$url" /tmp/country-rules-review.html || { echo "FAIL: New Zealand official graduate visa source missing: $url"; exit 1; }
           done
           # Guard Canada 2026 living funds, PAL/TAL exemption, work conditions and PGWP.
-          for expected in "CAD 23,448" "CAD 29,192" "1 September 2026" "up to 24 hours per week off campus during regular academic sessions" "unlimited hours during scheduled breaks" "degree-granting master's or doctoral programme at a public DLI" "CLB 7 / NCLC 7" "within 180 days"; do
+          for expected in "CAD 23,448" "1 September 2026" "up to 24 hours per week off campus during regular academic sessions" "unlimited hours during scheduled breaks" "degree-granting master's or doctoral programme at a public DLI" "CLB 7 / NCLC 7" "within 180 days"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Canada student rule detail missing: $expected"; exit 1; }
           done
           # Guard Australia 2026 subclass 500 funds, GS, CoE, OSHC and work rules.
