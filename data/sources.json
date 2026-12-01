@@ -154,66 +154,6 @@
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; manual review required",
       "last_verified": "2026-11-25"
-    },
-    {
-      "country": "Philippines",
-      "name": "Bureau of Immigration — Student Visa (9F)",
-      "url": "https://immigration.gov.ph/student-visa-9f/",
-      "source_owner": "Philippines Bureau of Immigration",
-      "jurisdiction": "National — Philippines",
-      "category": "9(f) student visa",
-      "source_type": "Official government guidance",
-      "verification_mode": "Page-text monitoring; manual review required",
-      "last_verified": "2026-12-01",
-      "note": "Official 9(f) student visa service page. Eligibility is generally for foreign nationals aged 18+ studying higher than high school at an accredited institution. The page's fee table explicitly says fees were updated 6 March 2014; do not quote PHP 9,720 as a current fee. Check the latest BI Citizen's Charter and current checklist. Student Visa and Special Study Permit are different routes. Detection is not legal interpretation."
-    },
-    {
-      "country": "Taiwan",
-      "name": "BOCA — Resident Visas for Foreign Students",
-      "url": "https://www.boca.gov.tw/cp-166-283-c4da3-2.html",
-      "source_owner": "Taiwan Ministry of Foreign Affairs — Bureau of Consular Affairs",
-      "jurisdiction": "National — Taiwan",
-      "category": "Student resident visa",
-      "source_type": "Official government guidance",
-      "verification_mode": "Page-text monitoring; manual review required",
-      "last_verified": "2026-12-01",
-      "note": "Official resident visa requirements for full-time foreign students. Check current admission category, passport, health certificate, financial evidence, scholarship and mission-specific document authentication. Successful admission does not guarantee visa issuance. Eligible resident-visa holders must apply for an Alien Resident Certificate within 30 days from the day after arrival. Confirm Sri Lanka's competent overseas mission separately. Detection is not legal interpretation."
-    },
-    {
-      "country": "Hong Kong SAR",
-      "name": "Immigration Department — Immigration entry guidelines (study)",
-      "url": "https://www.immd.gov.hk/eng/services/visas/immigration-entry-guideline.html",
-      "source_owner": "Hong Kong Immigration Department",
-      "jurisdiction": "Hong Kong Special Administrative Region",
-      "category": "Student visa / entry permit",
-      "source_type": "Official government guidance",
-      "verification_mode": "Page-text monitoring; manual review required",
-      "last_verified": "2026-12-01",
-      "note": "Official entry guideline including study entry under paragraph 50. Check the exact school/course eligibility, local sponsor, financial evidence, application route and current work conditions for the student's category. Do not treat temporary work exemptions as universal. Processing estimates are not guarantees. Detection is not legal interpretation."
-    },
-    {
-      "country": "Türkiye",
-      "name": "Presidency of Migration Management — Student residence permit types",
-      "url": "https://en.goc.gov.tr/residence-permit-types",
-      "source_owner": "Republic of Türkiye Ministry of Interior — Presidency of Migration Management",
-      "jurisdiction": "National — Türkiye",
-      "category": "Student residence permit",
-      "source_type": "Official government guidance",
-      "verification_mode": "Page-text monitoring; manual review required",
-      "last_verified": "2026-12-01",
-      "note": "Official student residence permit categories, duration, health insurance and work-permit overview. Associate/undergraduate students' work eligibility begins after the first year and requires a work permit; graduate/postgraduate students also need the appropriate work permit. Confirm current labour rules and Sri Lankan visa/consular process separately. Detection is not legal interpretation."
-    },
-    {
-      "country": "Singapore",
-      "name": "ICA — Student's Pass application and renewal",
-      "url": "https://www.ica.gov.sg/information-and-e-services/long-term-visit-and-study/student-s-pass/student%27s-pass-application-renewal",
-      "source_owner": "Singapore Immigration & Checkpoints Authority (ICA)",
-      "jurisdiction": "National — Singapore",
-      "category": "Student's Pass",
-      "source_type": "Official government guidance",
-      "verification_mode": "Page-text monitoring; manual review required",
-      "last_verified": "2026-12-01",
-      "note": "Official Student's Pass route. Foreign students generally need a Student's Pass for approved full-time courses; part-time, evening and weekend courses do not qualify under the general route. Application procedures vary by institution type. Check the current institution-specific requirements, local sponsor if applicable, fees and work eligibility. Detection is not legal interpretation."
     }
   ]
 }
