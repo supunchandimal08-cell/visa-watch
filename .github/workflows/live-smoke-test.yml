@@ -211,6 +211,7 @@ jobs:
           grep -Fqi 'id="rateDate"' /tmp/dubai-budget.html
           grep -Fqi 'id="rateSource"' /tmp/dubai-budget.html
           grep -Fqi "Exclude rent if it is already included in accommodation" /tmp/dubai-budget.html
+          grep -Fq 'el("verified").addEventListener("change",calc)' /tmp/dubai-budget.html
           grep -Fq "https://www.cbsl.gov.lk/en/node/146" /tmp/dubai-budget.html
           # Wait for the latest international calculator footer/source to reach the Worker.
           for attempt in $(seq 1 18); do
@@ -225,6 +226,7 @@ jobs:
           grep -Fqi "International Student Budget Calculator" /tmp/country-budget.html
           grep -Fqi "visa financial-evidence check" /tmp/country-budget.html
           grep -Fqi "Verified sponsor funds counted" /tmp/country-budget.html
+          grep -Fq 'el("verified").addEventListener("change",calc)' /tmp/country-budget.html
           grep -Fqi "Approx. LKR" /tmp/country-budget.html
           grep -Fqi "Do not count expected part-time earnings" /tmp/country-budget.html
           grep -Fqi "Exchange-rate date" /tmp/country-budget.html
