@@ -87,9 +87,24 @@ begin
     end if;
   end if;
 
+  -- Verification must be attributed to the signed-in reviewer and timestamped
+  -- by the database whenever an item becomes Verified or its verification is changed.
+  if new.item_status = 'Verified' then
+    if tg_op = 'INSERT'
+       or old.item_status is distinct from new.item_status
+       or new.checked_at is distinct from old.checked_at
+       or new.checked_by is distinct from old.checked_by then
+      new.checked_by := auth.uid();
+      new.checked_at := now();
+    end if;
+  else
+    new.checked_by := null;
+    new.checked_at := null;
+  end if;
+
   return new;
 end;
-$$;
+$;
 
 revoke all on function public.vw_guard_client_checklist_changes() from public;
 
@@ -100,3 +115,22 @@ for each row execute function public.vw_guard_client_checklist_changes();
 
 comment on function public.vw_guard_client_checklist_changes() is
   'Protects checklist creator, parent case linkage and reviewer identity.';
+
+
+-- Ensure update provenance is assigned by the database on both insert and update.
+create or replace function public.vw_set_client_updated_at()
+returns trigger
+language plpgsql
+set search_path = ''
+as $$
+begin
+  new.updated_at := now();
+  new.updated_by := auth.uid();
+  return new;
+end;
+$$;
+
+drop trigger if exists set_client_record_updated_at on public.client_records;
+create trigger set_client_record_updated_at
+before insert or update on public.client_records
+for each row execute function public.vw_set_client_updated_at();
