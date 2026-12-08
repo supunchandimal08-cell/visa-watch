@@ -14,6 +14,17 @@
 - Website validation checks JSON structure, required source entries, Python syntax, data paths and required safety labels.
 - Live smoke test checks that the deployed dashboard, `/data/sources.json` and `/data/updates.json` respond and have the expected structure.
 
+## Client records — pre-deployment only
+
+The current client assessment and document tracker are demonstration/intake aids stored in the open browser page; they are **not** a shared company client database. Do not enter real client personal or financial information into the demo.
+
+A proposed Supabase database foundation and security setup guide are in:
+- `database/client-records-schema.sql`
+- `database/client-records-hardening.sql`
+- `database/client-records-setup.md`
+
+These files are not a live database connection. Before using real client data, the company must approve and create its own Supabase project, complete privacy/security review, configure staff accounts and MFA, apply the SQL migrations, and pass signed-out/admin/two-counsellor RLS tests. The static website must use only the public publishable key; never place a service-role/secret key in browser code. Actual client-record UI integration is still pending.
+
 ## Important accuracy limits
 - A page-text change is a detection signal, **not** proof that immigration law or policy changed. Layout, menus, timestamps and unrelated text may trigger it.
 - A successful HTTP response only means the page was reachable; it does not mean every rule was reviewed.
