@@ -46,6 +46,11 @@ jobs:
           assert isinstance(sources.get("sources"), list), "data/sources.json must contain a sources list"
           assert len(sources["sources"]) >= 8, f"Expected at least 8 official monitoring sources, got {len(sources['sources'])}"
           assert all(s.get("country") and s.get("name") and s.get("url", "").startswith("https://") for s in sources["sources"]), "Each source needs a country, name, and HTTPS URL"
+          metadata_fields = ("source_owner", "jurisdiction", "category", "source_type", "verification_mode")
+          incomplete = [s.get("name", "(unnamed)") for s in sources["sources"] if any(not s.get(field) for field in metadata_fields)]
+          assert not incomplete, "Official sources missing ownership/review metadata: " + ", ".join(incomplete)
+          source_urls = [s["url"] for s in sources["sources"]]
+          assert len(source_urls) == len(set(source_urls)), "Duplicate official source URLs found"
           assert updates.get("generated_at"), "data/updates.json is missing generated_at"
           assert isinstance(updates.get("items"), list) and 0 < len(updates["items"]) <= len(sources["sources"]), "Monitor results must be a non-empty list no larger than the configured source list"
           assert all(i.get("country") and i.get("status") and i.get("url", "").startswith("https://") for i in updates["items"]), "Each monitor result needs a country, status, and HTTPS URL"
