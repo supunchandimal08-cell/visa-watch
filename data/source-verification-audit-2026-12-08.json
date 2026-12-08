@@ -1,0 +1,298 @@
+{
+  "audit_date": "2026-12-08",
+  "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
+  "total_sources": 66,
+  "sources_with_recorded_last_verified": 18,
+  "sources_pending_individual_recheck": 48,
+  "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
+  "pending_sources": [
+    {
+      "country": "Europe / Schengen",
+      "name": "European Commission — Who does what in EU immigration",
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/who-does-what_en",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "UAE / Dubai",
+      "name": "Federal ICP — Renewal of residence permits (includes student and sponsor/host grace-period categories)",
+      "url": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e66",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Australia",
+      "name": "Department of Home Affairs — Student visa work condition 8105",
+      "url": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?cno=8105",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Germany",
+      "name": "Make it in Germany — Visa for studying",
+      "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Netherlands",
+      "name": "IND — Required amounts and income requirements",
+      "url": "https://ind.nl/en/required-amounts-income-requirements",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Netherlands",
+      "name": "IND — Student residence permit for university or higher professional education",
+      "url": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Ireland",
+      "name": "Irish Immigration Service — Planning to study in Ireland",
+      "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/planning-to-study-in-ireland/",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Ireland",
+      "name": "Irish Immigration Service — Information on student finances",
+      "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-fee-paying-private-primary-or-secondary-school/information-on-student-finances/",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Ireland",
+      "name": "Irish Immigration Service — Immigration permission stamps",
+      "url": "https://www.irishimmigration.ie/registering-your-immigration-permission/information-on-registering/immigration-permission-stamps/",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "France",
+      "name": "France-Visas — Student visa",
+      "url": "https://france-visas.gouv.fr/en/etudiant",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Spain",
+      "name": "Ministry of Inclusion — Stay for studies",
+      "url": "https://www.inclusion.gob.es/web/migraciones/w/estancia-por-estudios",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Italy",
+      "name": "Universitaly — International students",
+      "url": "https://www.universitaly.it/it/studenti-stranieri",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Portugal",
+      "name": "AIMA — Higher-education student residence permit",
+      "url": "https://aima.gov.pt/en/estudar/autorizacao-de-residencia-emitida-a-estudantes-do-ensino-superior-art-o-91",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Belgium",
+      "name": "Immigration Office — Sufficient means of subsistence for students",
+      "url": "https://dofi.ibz.be/en/themes/ressortissants-dun-pays-tiers/etudes/favoris/sufficient-means-subsistence",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Denmark",
+      "name": "SIRI — Higher-education study residence permit",
+      "url": "https://www.nyidanmark.dk/en-GB/Applying/Study/Higher%20education",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Finland",
+      "name": "Finnish Immigration Service — Residence permit for studies",
+      "url": "https://migri.fi/en/residence-permit-application-for-studies",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Sweden",
+      "name": "Swedish Migration Agency — Higher-education studies",
+      "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Austria",
+      "name": "Migration.gv.at — Study in Austria",
+      "url": "https://www.migration.gv.at/en/living-and-working-in-austria/study-in-austria/",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Poland",
+      "name": "MOS — Temporary residence permit for studies",
+      "url": "https://mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Norway",
+      "name": "UDI — Study permit (Sri Lankan applicants)",
+      "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/?c=lka",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Switzerland",
+      "name": "Swiss representation — National visa documents for Sri Lanka",
+      "url": "https://www.schweiz-srilanka.eda.admin.ch/en/documents-national-visa",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Malta",
+      "name": "Identità — Study, research, trainees and volunteers",
+      "url": "https://identita.gov.mt/expatriates-unit-main-page/noneu-nationals/non-employment-permits/study-research-trainees-volunteers-interns/",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Cyprus",
+      "name": "Migration Department — Students",
+      "url": "https://www.gov.cy/mip-md/en/documents/students/",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Czechia",
+      "name": "Information Portal for Foreigners — Long-term residence for studies",
+      "url": "https://ipc.gov.cz/en/visa-and-residence-permit-types/third-country-nationals/long-term-residence-permits/long-term-residence-permit-in-the-czech-republic-for-the-purpose-of-studies/",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Slovenia",
+      "name": "InfoTujci — Temporary residence based on studies",
+      "url": "https://infotujci.si/en/vsebina/drzavljani-izven-eu/temporary-residence-permit/based-on-studies/dovoljenje-za-zacasno-prebivanje-zaradi-studija/",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Romania",
+      "name": "General Inspectorate for Immigration — Studies",
+      "url": "https://igi.mai.gov.ro/en/studies/",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Bulgaria",
+      "name": "Ministry of Foreign Affairs — Visa for Bulgaria",
+      "url": "https://www.mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-bulgaria",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Luxembourg",
+      "name": "Guichet.lu — Third-country national student",
+      "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/etudiant/etudiant-pays-tiers.html",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Iceland",
+      "name": "Island.is — Residence permit for students",
+      "url": "https://island.is/en/residence-permit-students",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Liechtenstein",
+      "name": "Migration and Passport Office — Short-stay permit for study",
+      "url": "https://www.llv.li/en/national-administration/migration-and-passport-office/residence-in-liechtenstein-without-employment/short-stay-permit-for-study-education-l-",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Latvia",
+      "name": "Office of Citizenship and Migration Affairs — Residence permits",
+      "url": "https://www.pmlp.gov.lv/en/residence-permits",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Lithuania",
+      "name": "Migration Department — Official information",
+      "url": "https://migracija.lrv.lt/en/",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Estonia",
+      "name": "Ministry of Foreign Affairs — Long-stay D visa",
+      "url": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-long-stay-d-visa",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Hungary",
+      "name": "European Commission — Student residence information for Hungary",
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Croatia",
+      "name": "Ministry of the Interior — Temporary stay of third-country nationals",
+      "url": "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-third-countrynationals/281661",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Greece",
+      "name": "European Commission — Student residence information for Greece",
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-greece_en",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Türkiye",
+      "name": "Presidency of Migration Management — Student residence permit types",
+      "url": "https://en.goc.gov.tr/residence-permit-types",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Türkiye",
+      "name": "Ministry of Foreign Affairs — Consular information",
+      "url": "https://www.mfa.gov.tr/consular-info.en.mfa",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Slovakia",
+      "name": "Ministry of Interior — Foreigners agenda and residence procedures",
+      "url": "https://www.minv.sk/?cudzinecka-agenda",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Cyprus",
+      "name": "Department of Labour — Employment of third-country students (2026 decree)",
+      "url": "https://www.gov.cy/mlsi-dl/documents/apascholisi-foititon-triton-choron/",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Malta",
+      "name": "Identità — Study FAQ: residence funds, insurance and eligibility",
+      "url": "https://identita.gov.mt/frequently-asked-questions/expatriates/non-eu-non-employment/study/",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Malta",
+      "name": "Identità — Central Visa Unit student employment",
+      "url": "https://identita.gov.mt/central-visa-unit-student-visa-employment/",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Malta",
+      "name": "Identità — Student National D-visa document checklist",
+      "url": "https://identita.gov.mt/wp-content/uploads/2025/08/03a.-List-of-Required-Documents-Student_National_Visa.pdf",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Malta",
+      "name": "Identità — Form N.01 study residence application checklist",
+      "url": "https://identita.gov.mt/wp-content/uploads/2025/09/FORM-N.01.pdf",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Austria",
+      "name": "OeAD — Residence Permit Student (2026 funds and documents)",
+      "url": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme/",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Czechia",
+      "name": "Ministry of Interior — Proof of funds for residence",
+      "url": "https://ipc.gov.cz/en/forms-and-documents/documents/proof-of-funds-for-the-residence-finances/",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Czechia",
+      "name": "Ministry of Interior — Long-term visa for studies",
+      "url": "https://ipc.gov.cz/en/visa-and-residence-permit-types/third-country-nationals/long-term-visa/long-term-visa-for-the-purpose-of-studies/",
+      "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Czechia",
+      "name": "Ministry of Labour and Social Affairs — Living and Subsistence Minimum",
+      "url": "https://mpsv.gov.cz/en/living-and-subsistence-minimum",
+      "verification_status": "pending_individual_recheck"
+    }
+  ]
+}
