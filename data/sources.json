@@ -694,6 +694,54 @@
       "note": "Explains F-1 on-campus and authorised off-campus work, CPT, OPT and M-1 practical training. Check DSO recommendation, USCIS authorisation/EAD and current rule changes before employment begins.",
       "verification_mode": "Availability/page-text monitoring; manual work-authorisation review required",
       "last_verified": "2026-12-08"
+    },
+    {
+      "country": "Latvia",
+      "name": "OCMA — Necessary subsistence (effective 1 April 2026)",
+      "url": "https://www.pmlp.gov.lv/en/necessary-subsistence-0",
+      "source_owner": "Office of Citizenship and Migration Affairs (PMLP / OCMA)",
+      "jurisdiction": "National — Latvia",
+      "category": "Residence permit financial means",
+      "source_type": "Official government subsistence table",
+      "verification_mode": "Availability monitoring plus manual review of category and student-specific calculation",
+      "last_verified": "2026-12-08",
+      "note": "Current general subsistence table; €780/month is the default category from 1 April 2026. Do not assume it is a confirmed universal student threshold; compare with the older student checklist and obtain current student-specific written confirmation."
+    },
+    {
+      "country": "Latvia",
+      "name": "Integration and Inclusion Agency — Work opportunities for international students",
+      "url": "https://livelatvia.lv/living-in-latvia/work/job-opportunities-for-international-students/",
+      "source_owner": "Integration and Inclusion Agency of Latvia",
+      "jurisdiction": "National — Latvia",
+      "category": "Student employment rights",
+      "source_type": "Official national student guidance",
+      "verification_mode": "Availability monitoring plus manual review of study-level and permit conditions",
+      "last_verified": "2026-12-08",
+      "note": "Current guidance distinguishes full-time undergraduate work (up to 20 hours/week during studies) from full-time master's and PhD students (unrestricted hours); verify the student's actual residence permit and employment formalities before work."
+    },
+    {
+      "country": "Switzerland",
+      "name": "SEM — FAQ Working: student supplementary employment",
+      "url": "https://www.sem.admin.ch/en/faq-working",
+      "source_owner": "State Secretariat for Migration (SEM)",
+      "jurisdiction": "Federal — Switzerland",
+      "category": "Student employment authorisation",
+      "source_type": "Official federal immigration guidance",
+      "verification_mode": "Availability monitoring plus manual review of cantonal approval and case conditions",
+      "last_verified": "2026-12-08",
+      "note": "SEM states that eligible foreign students at universities/universities of applied sciences may work only after at least six months, with cantonal approval, normally up to 15 hours/week outside holidays; canton and institution conditions apply."
+    },
+    {
+      "country": "Switzerland",
+      "name": "Geneva Canton — Student permit for non-EU nationals",
+      "url": "https://www.ge.ch/en/ask-student-permit/student-permit-nationals-non-eu-country",
+      "source_owner": "Canton of Geneva — Office cantonal de la population et des migrations",
+      "jurisdiction": "Cantonal — Geneva, Switzerland",
+      "category": "Student residence permit and funds",
+      "source_type": "Official cantonal government guidance",
+      "verification_mode": "Availability monitoring plus manual review; not transferable to other cantons",
+      "last_verified": "2026-12-08",
+      "note": "Geneva page updated 2 December 2026. Use only as a Geneva example; the competent canton determines funds, documents, residence and work authorisation."
     }
   ]
 }
