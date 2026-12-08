@@ -241,7 +241,8 @@
       "jurisdiction": "National — France",
       "category": "Student long-stay visa",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-08"
     },
     {
       "country": "Spain",
@@ -263,7 +264,8 @@
       "jurisdiction": "National — Italy",
       "category": "Pre-enrolment and study visa",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-08"
     },
     {
       "country": "Portugal",
@@ -274,7 +276,8 @@
       "jurisdiction": "National — Portugal",
       "category": "Student residence permit",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-08"
     },
     {
       "country": "Belgium",
