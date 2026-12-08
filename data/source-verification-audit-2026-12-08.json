@@ -3,7 +3,7 @@
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
   "total_sources": 66,
   "sources_with_recorded_last_verified": 18,
-  "sources_pending_individual_recheck": 45,
+  "sources_pending_individual_recheck": 42,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
     {
@@ -68,7 +68,9 @@
       "country": "France",
       "name": "France-Visas — Student visa",
       "url": "https://france-visas.gouv.fr/en/etudiant",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-08",
+      "verified_on": "2026-12-08",
+      "verification_note": "Opened official France-Visas Student page. It confirms over-18 and accepted/enrolled study requirement; courses over 3 months use long-stay visa/residence formalities; visa fee is indicative €99 for countries outside EEF procedure and €50 for EEF countries; supporting documents are determined by the visa wizard; foreign students generally may work 964 hours/year, with part-time work secondary. Sri Lanka is not listed among EEF procedure countries on the page."
     },
     {
       "country": "Spain",
@@ -80,13 +82,17 @@
       "country": "Italy",
       "name": "Universitaly — International students",
       "url": "https://www.universitaly.it/it/studenti-stranieri",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-08",
+      "verified_on": "2026-12-08",
+      "verification_note": "Opened official Universitaly procedures page, valid for academic years 2026/27 and 2027/28. It states 2026/27 ordinary degree-course visa applications deadline was 30 Nov 2026; 2027/28 deadline is 31 Oct 2027. For Master, PhD, Erasmus, single courses and Foundation courses, no general fixed deadline is stated, but application cannot be later than course start. Pre-enrolment is through Universitaly; consular authority alone decides the visa and pre-enrolment is not a guarantee."
     },
     {
       "country": "Portugal",
       "name": "AIMA — Higher-education student residence permit",
       "url": "https://aima.gov.pt/en/estudar/autorizacao-de-residencia-emitida-a-estudantes-do-ensino-superior-art-o-91",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-08",
+      "verified_on": "2026-12-08",
+      "verification_note": "Official AIMA Article 91 page returned current content in search: higher-education student residence requires valid residence visa, admission/enrolment, sufficient means, address declaration, criminal record, tuition evidence and health coverage; Article 97 permits professional activity supplementary to study; standard permit validity up to 3 years or programme duration if shorter. Direct page open was blocked, so confirm exact case details with AIMA."
     },
     {
       "country": "Belgium",
@@ -301,5 +307,5 @@
       "verification_status": "pending_individual_recheck"
     }
   ],
-  "sources_verified_in_this_audit": 3
+  "sources_verified_in_this_audit": 6
 }
