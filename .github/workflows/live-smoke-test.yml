@@ -63,7 +63,7 @@ jobs:
               && grep -Fqi "up to 48 hours per fortnight" /tmp/country-rules-review.html \
               && grep -Fqi "Current position (checked 1 December 2026)" /tmp/country-rules-review.html \
               && grep -Fqi "£1,570 per month in London or £1,203 outside London" /tmp/country-rules-review.html \
-              && grep -Fqi "2026/27 Bachelor’s/Master’s university visa case as still open" /tmp/country-rules-review.html \
+              && grep -Fqi "are no longer accepted worldwide" /tmp/country-rules-review.html \
               && grep -Fqi "EUR 450/month for the first accompanying family member" /tmp/country-rules-review.html \
               && grep -Fqi "six months of original bank statements" /tmp/country-rules-review.html \
               && grep -Fqi "TIE) within one month of entry into Spain" /tmp/country-rules-review.html \
