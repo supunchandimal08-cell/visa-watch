@@ -128,7 +128,7 @@ jobs:
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Portugal rule detail missing: $expected"; exit 1; }
           done
           # Guard key Ireland/Cyprus counselling facts against accidental removal.
-          for expected in "Cyprus is an EU member and participates in Schengen cooperation" "within 7 days" "38 hours per week" "Ireland is an EU member but does not participate in the Schengen Area" "€10,000" "€833 per month" "20 hours per week during term time" "40-hour periods" "Sri Lanka applications are submitted to the Irish Consulate"; do
+          for expected in "Cyprus is an EU member and participates in Schengen cooperation" "7 days of arrival" "38 hours per week" "Ireland is an EU member but does not participate in the Schengen Area" "€10,000" "€833 per month" "20 hours per week during term time" "40-hour periods" "Sri Lanka applications are submitted to the Irish Consulate"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Ireland/Cyprus rule detail missing: $expected"; exit 1; }
           done
           # France current student residence funds and validation fee.
