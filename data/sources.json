@@ -57,7 +57,7 @@
       "category": "F-1/M-1 student visa",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; manual legal review required",
-      "last_verified": "2026-11-25"
+      "last_verified": "2026-12-08"
     },
     {
       "country": "UAE / Dubai",
@@ -68,7 +68,8 @@
       "jurisdiction": "Emirate — Dubai, United Arab Emirates",
       "category": "Student residence permit issuance",
       "source_type": "Official government service page",
-      "verification_mode": "Service page availability only; verify permit category and current fees manually"
+      "verification_mode": "Service page availability only; verify permit category and current fees manually",
+      "last_verified": "2026-12-08"
     },
     {
       "country": "Europe / Schengen",
@@ -223,7 +224,7 @@
       "category": "SEVIS fee",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; manual review required",
-      "last_verified": "2026-11-25"
+      "last_verified": "2026-12-08"
     },
     {
       "country": "France",
@@ -653,6 +654,42 @@
       "source_type": "Official government statutory threshold guidance",
       "note": "Updated 1 October 2026; lists subsistence minimum CZK 3,130/month. Pair with Ministry of Interior study-funds formula; calculate using intended stay dates and verify current law at filing.",
       "verification_mode": "Availability/page-text monitoring; manual statutory and case-specific verification required"
+    },
+    {
+      "country": "UAE / Dubai",
+      "name": "MoHRE — Training and Work Permit for Students",
+      "url": "https://www.mohre.gov.ae/en/services/training-and-work-permit-for-students-2022",
+      "source_owner": "UAE Ministry of Human Resources and Emiratisation (MoHRE)",
+      "jurisdiction": "Federal — United Arab Emirates",
+      "category": "Student training and employment permit",
+      "source_type": "Official federal government service guidance",
+      "note": "Employer-applied student training/employment permit for eligible students aged 15+, including three-month permit duration, proof of student status, valid residence visa for non-national students, guardian consent for minors, and institution NOC for training. Check exact category, employer jurisdiction and current terms before work starts.",
+      "verification_mode": "Availability/page-text monitoring; manual permit and case-specific verification required",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "country": "USA",
+      "name": "Federal Register — Fixed admission period final rule for F/J/I classifications (91 FR 44976)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-17/pdf/2026-14439.pdf",
+      "source_owner": "U.S. Department of Homeland Security / U.S. Immigration and Customs Enforcement",
+      "jurisdiction": "Federal — United States",
+      "category": "F-1 admission period, transition, departure and OPT filing deadlines",
+      "source_type": "Final rule published in the Federal Register",
+      "note": "Final rule published 17 July 2026, effective 15 September 2026 subject to congressional review. Covers fixed admission periods, 30-day F-1 departure period, OPT timing and transition treatment including 18 March 2027 deadline. Read full rule and verify current implementation notices and individual transition facts.",
+      "verification_mode": "Availability/page-text monitoring; mandatory legal review for transition cases",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "country": "USA",
+      "name": "USCIS — Students and Employment",
+      "url": "https://www.uscis.gov/working-united-states/students-and-exchange-visitors/students-and-employment",
+      "source_owner": "U.S. Citizenship and Immigration Services (USCIS)",
+      "jurisdiction": "Federal — United States",
+      "category": "F-1 and M-1 student employment, CPT and OPT",
+      "source_type": "Official federal immigration guidance",
+      "note": "Explains F-1 on-campus and authorised off-campus work, CPT, OPT and M-1 practical training. Check DSO recommendation, USCIS authorisation/EAD and current rule changes before employment begins.",
+      "verification_mode": "Availability/page-text monitoring; manual work-authorisation review required",
+      "last_verified": "2026-12-08"
     }
   ]
 }
