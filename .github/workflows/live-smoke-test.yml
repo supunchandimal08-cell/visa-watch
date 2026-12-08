@@ -61,7 +61,7 @@ jobs:
               && grep -Fqi "From 1 January 2026" /tmp/country-rules-review.html \
               && grep -Fqi "AUD 29,710" /tmp/country-rules-review.html \
               && grep -Fqi "up to 48 hours per fortnight" /tmp/country-rules-review.html \
-              && grep -Fqi "Current position (checked 1 December 2026)" /tmp/country-rules-review.html \
+              && grep -Fqi "Current position (rechecked against GOV.UK on 8 December 2026)" /tmp/country-rules-review.html \
               && grep -Fqi "£1,570 per month in London or £1,203 outside London" /tmp/country-rules-review.html \
               && grep -Fqi "are no longer accepted worldwide" /tmp/country-rules-review.html \
               && grep -Fqi "EUR 450/month for the first accompanying family member" /tmp/country-rules-review.html \
@@ -108,7 +108,7 @@ jobs:
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Australia student rule detail missing: $expected"; exit 1; }
           done
           # Guard current UK Student route maintenance amounts and transitional application-date rule.
-          for expected in "Current position (checked 1 December 2026)" "£1,570 per month in London or £1,203 outside London" "£1,529 / £1,171 monthly figures" "before 30 November 2026" "28 consecutive days" "up to 20 hours per week during term-time"; do
+          for expected in "Current position (rechecked against GOV.UK on 8 December 2026)" "£1,570 per month in London or £1,203 outside London" "£1,529 / £1,171 monthly figures" "before 30 November 2026" "28 consecutive days" "up to 20 hours per week during term-time"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: UK student rule detail missing: $expected"; exit 1; }
           done
           # Guard the current Italy/Spain funds and Sri Lanka consular route.
