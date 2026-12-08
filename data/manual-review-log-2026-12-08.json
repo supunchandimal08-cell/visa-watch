@@ -1,0 +1,88 @@
+{
+  "reviewed_at": "2026-12-08",
+  "purpose": "Human review log for automated page-text change candidates. A candidate is not proof of a legal or policy change.",
+  "items": [
+    {
+      "country": "New Zealand",
+      "source": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+      "result": "reviewed_no_material_change_to_recorded_core_requirements",
+      "verified_facts": [
+        "Fee Paying Student Visa page currently states living funds of NZD 20,000 per year for tertiary, English-language and other non-compulsory study, or NZD 1,667 per month for shorter study.",
+        "The page currently states eligible students may work up to 25 hours per week and full-time during scheduled holidays, subject to visa conditions."
+      ],
+      "counsellor_action": "Check course eligibility and the applicant's individual eVisa conditions. Do not promise work rights for every course or visa."
+    },
+    {
+      "country": "New Zealand",
+      "source": "https://www.immigration.govt.nz/study/once-you-have-a-student-visa/working-on-a-student-visa/",
+      "result": "reviewed_no_material_change_to_recorded_core_requirements",
+      "verified_facts": [
+        "The official work-rights page currently describes up to 25 hours per week for eligible students, with holiday work depending on visa conditions.",
+        "A visa with a 20-hour condition does not automatically become a 25-hour visa; the holder may need a variation of conditions or a new visa."
+      ],
+      "counsellor_action": "Read the visa letter/eVisa before advising on employment."
+    },
+    {
+      "country": "UAE / Dubai",
+      "source": "https://gdrfad.gov.ae/en/services/f52024e0-b812-11ed-5210-4cd98f768936",
+      "result": "reviewed_no_material_change_to_recorded_core_requirements",
+      "verified_facts": [
+        "GDRFA states the educational institution acts as host and guarantor for an eligible student residence permit.",
+        "The service page lists photo, passport copy, approved medical examination, Emirates ID application receipt and health insurance.",
+        "The page displays AED 200 residence permit fee, AED 10 knowledge fee, AED 10 innovation fee, AED 500 inside-country fee where applicable and AED 20 delivery; an additional AED 100 per year is stated for residency exceeding two years."
+      ],
+      "counsellor_action": "Confirm current charges, eligibility and application steps with the sponsoring institution/GDRFA at filing; do not treat the listed service fees as the student's full study budget."
+    },
+    {
+      "country": "Germany",
+      "source": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying",
+      "result": "reviewed_no_material_change_to_recorded_2026_figures",
+      "verified_facts": [
+        "The official federal study guidance currently states at least EUR 11,904 in a blocked account for 2026, with scholarship or declaration of commitment alternatives.",
+        "The page states student work up to 140 full days or 280 half days per year, or up to 20 hours per week."
+      ],
+      "counsellor_action": "Re-check the amount for the application year and confirm the Colombo Embassy checklist and accepted proof of funds."
+    },
+    {
+      "country": "Belgium",
+      "source": "https://www.studyinflanders.be/practical-information/visa-requirements",
+      "result": "reviewed_no_material_change_to_2026_2027_funds_figure",
+      "verified_facts": [
+        "Study in Flanders currently states the 2026-2027 minimum financial means figure is EUR 1,062 per month.",
+        "It lists blocked university account, bank guarantee deposit, scholarship and Annex 32 sponsorship as evidence routes."
+      ],
+      "counsellor_action": "Confirm the competent Belgian authority's current requirements and sponsor eligibility for the applicant's specific institution and region."
+    },
+    {
+      "country": "Romania",
+      "source": "https://eviza.mae.ro/SupportingDocuments",
+      "result": "reviewed_rule_formula_not_a_fixed_euro_threshold",
+      "verified_facts": [
+        "The Romanian MFA e-VISA supporting-documents page requires study applicants to show means of support at least at the guaranteed gross national minimum basic salary level, monthly, for the entire visa period.",
+        "The same page requires Ministry of Education acceptance for full-time study and proof of tuition payment for at least one academic year."
+      ],
+      "counsellor_action": "Calculate using the gross minimum salary legally in force for the application period and confirm the competent Romanian mission's checklist."
+    },
+    {
+      "country": "Bulgaria",
+      "source": "https://www.mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-bulgaria",
+      "result": "candidate_not_student_rule_confirmation",
+      "verified_facts": [
+        "The monitored MFA page is a general visa information page covering visa categories and general visa procedures; its page-text change alone does not establish a change to student residence rules.",
+        "The existing country section appropriately keeps the student financial amount tied to the applicable Bulgarian minimum-wage or scholarship rule rather than hard-coding an unverified euro figure."
+      ],
+      "counsellor_action": "Obtain current written confirmation from the competent Bulgarian mission/Migration Directorate for student D-visa filing and the exact financial evidence before advising a client."
+    },
+    {
+      "country": "Slovakia",
+      "source": "https://www.minv.sk/?cudzinecka-agenda",
+      "result": "candidate_not_student_rule_confirmation",
+      "verified_facts": [
+        "The monitored Ministry of Interior foreigners-agenda page is a general information source; a text change there does not by itself establish a change to the student temporary-residence route.",
+        "No numerical funds or work-right change is inferred from this monitor candidate."
+      ],
+      "counsellor_action": "Re-check the current study-residence checklist and Sri Lanka-specific New Delhi Embassy/RegVIS instructions before lodging."
+    }
+  ],
+  "disclaimer": "This is a dated counsellor review aid, not legal advice or a guarantee of visa approval. Re-check official sources at the time of each application."
+}
