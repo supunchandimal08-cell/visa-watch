@@ -116,7 +116,7 @@ jobs:
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Italy/Spain rule detail missing: $expected"; exit 1; }
           done
           # Guard Italy 2026/27 university visa deadline and Colombo VFS process.
-          for expected in "from 30 November 2026" "2026/27 Bachelor’s and Master’s degree programmes for the 2026/27 academic year are no longer accepted worldwide" "This deadline is not a blanket closure of every Italian study visa category" "prior appointment booked by the applicant through the official VFS portal" "PhD, Erasmus, individual courses and Foundation Courses"; do
+          for expected in "from 30 November 2026" "national visa applications for enrolment in Italian university Bachelor’s and Master’s degree programmes for the 2026/27 academic year are no longer accepted worldwide" "This deadline is not a blanket closure of every Italian study visa category" "prior appointment booked by the applicant through the official VFS portal" "PhD, Erasmus, individual courses and Foundation Courses"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Italy deadline or application route missing: $expected"; exit 1; }
           done
           # Guard current Germany and Netherlands student routes.
