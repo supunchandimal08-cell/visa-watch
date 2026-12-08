@@ -82,8 +82,7 @@
         "No numerical funds or work-right change is inferred from this monitor candidate."
       ],
       "counsellor_action": "Re-check the current study-residence checklist and Sri Lanka-specific New Delhi Embassy/RegVIS instructions before lodging."
-    }
-    ,
+    },
     {
       "country": "Germany",
       "source": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying",
@@ -116,6 +115,50 @@
         "The 27 November 2026 notice states that applications for 2026/27 regular university enrolment degree programmes could no longer be submitted from 30 November 2026; specified other study categories may continue under separate procedures."
       ],
       "counsellor_action": "Do not sell or accept a new 2026/27 regular university-enrolment degree visa case after the deadline. Check the exact study category and current Colombo appointment availability; apply the separate financial calculation to non-university study categories."
+    },
+    {
+      "country": "Netherlands",
+      "source": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education/",
+      "result": "reviewed_no_material_change_to_2026_university_hbo_core_requirements",
+      "verified_facts": [
+        "IND page last updated 21 September 2026 confirms the institution must be an IND-recognised sponsor, the programme must be full-time and accredited, and students must normally complete at least 50% of annual credits.",
+        "The 2026 university/HBO study norm recorded in VisaWatch is EUR 1,130.77 per month, excluding tuition; IND requires 12 months of funds and the amount changes each 1 January.",
+        "Employee work requires the employer to obtain a TWV; the student chooses up to 16 hours per week or full-time work in June, July and August. Self-employment has different conditions."
+      ],
+      "counsellor_action": "Verify the sponsor in the live IND register, exact programme accreditation, 2027 study norm for applications in 2027, accessible funds and employer TWV. Do not present the 2026 amount as a 2027 threshold."
+    },
+    {
+      "country": "Ireland",
+      "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-fee-paying-private-primary-or-secondary-school/information-on-student-finances/",
+      "result": "reviewed_no_material_change_to_published_student_finance_and_work_rules",
+      "verified_facts": [
+        "Irish Immigration Service guidance requires visa-required students on academic courses beginning after 1 July 2023 to show immediate access to at least EUR 10,000 for one academic year, in addition to course fees; shorter courses have a monthly calculation.",
+        "The official student FAQ states eligible students may work up to 20 hours per week in term time and 40 hours during June to September and 15 December to 15 January, subject to Stamp 2 eligibility and conditions.",
+        "Non-EEA students generally need a full-time eligible programme, immigration registration for stays over 90 days and private medical insurance; Ireland is not in the Schengen Area."
+      ],
+      "counsellor_action": "Check the live ILEP/eligible programme status, visa-required applicant checklist, six-month bank history and sponsor evidence, insurance, registration and Stamp 2 conditions. Do not count expected casual work as proof of funds."
+    },
+    {
+      "country": "Austria",
+      "source": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme/",
+      "result": "reviewed_no_material_change_to_2026_student_funds_and_work_rules",
+      "verified_facts": [
+        "OeAD 2026 checklist states EUR 722.58 per month for students under 24 and EUR 1,308.39 per month for students aged 24 or over, evidenced for 12 months in advance in an account accessible from Austria.",
+        "For 2026, accommodation costs above EUR 386.43 per month require additional funds; health insurance and regular expenses must also be considered.",
+        "Third-country students need an employer-applied AMS employment permit for work up to 20 hours per week; the permit is not an automatic unrestricted work right."
+      ],
+      "counsellor_action": "Recalculate using the applicant's age, accommodation cost, regular expenses and current-year OeAD checklist; confirm the Sri Lanka competent mission and employer permit before advising on work."
+    },
+    {
+      "country": "Switzerland",
+      "source": "https://www.sem.admin.ch/en/faq-working",
+      "result": "reviewed_cantonal_authorisation_and_no_national_fixed_funds_amount",
+      "verified_facts": [
+        "SEM confirms that student residence decisions and financial evidence are handled by the competent cantonal authority; VisaWatch appropriately avoids presenting one nationwide fixed CHF student balance.",
+        "For third-country students, supplementary work may be authorised no earlier than six months after course start, generally up to 15 hours per week outside holidays, with university confirmation and an employer application.",
+        "The cantonal authority decides the applicable residence, financial, accommodation and work conditions; the Sri Lankan long-stay study route is a national D visa following cantonal authorisation."
+      ],
+      "counsellor_action": "Obtain the destination canton’s current written funds checklist and confirm university recognition, D-visa steps through the Swiss Embassy in Colombo, work authorisation and any canton-specific limits before accepting a case."
     }
   ],
   "disclaimer": "This is a dated counsellor review aid, not legal advice or a guarantee of visa approval. Re-check official sources at the time of each application."
