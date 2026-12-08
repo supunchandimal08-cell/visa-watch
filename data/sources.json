@@ -8,7 +8,8 @@
       "jurisdiction": "National — United Kingdom",
       "category": "Student immigration rules",
       "source_type": "Official immigration rules",
-      "verification_mode": "Rules text and effective dates require manual review"
+      "verification_mode": "Rules text and effective dates require manual review",
+      "last_verified": "2026-12-08"
     },
     {
       "country": "Canada",
@@ -21,7 +22,7 @@
       "category": "Study permit eligibility",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; manual legal review required",
-      "last_verified": "2026-11-25"
+      "last_verified": "2026-12-08"
     },
     {
       "country": "Australia",
@@ -33,7 +34,7 @@
       "category": "Student visa subclass 500 — eligibility and evidence",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; manual legal review required",
-      "last_verified": "2026-11-25"
+      "last_verified": "2026-12-08"
     },
     {
       "country": "New Zealand",
@@ -45,7 +46,7 @@
       "category": "Fee Paying Student Visa — eligibility",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Availability-only automated check; manual legal review required",
-      "last_verified": "2026-11-25"
+      "last_verified": "2026-12-08"
     },
     {
       "country": "USA",
@@ -112,7 +113,8 @@
       "jurisdiction": "Federal — Canada",
       "category": "Study permit work rights",
       "source_type": "Official government guidance",
-      "verification_mode": "Availability-only automated check; verify current permit conditions and term/scheduled-break status"
+      "verification_mode": "Availability-only automated check; verify current permit conditions and term/scheduled-break status",
+      "last_verified": "2026-12-08"
     },
     {
       "country": "Canada",
@@ -123,7 +125,8 @@
       "jurisdiction": "Federal — Canada",
       "category": "Study permit financial evidence",
       "source_type": "Official government guidance",
-      "verification_mode": "Availability-only automated check; verify current amounts, family size and application date"
+      "verification_mode": "Availability-only automated check; verify current amounts, family size and application date",
+      "last_verified": "2026-12-08"
     },
     {
       "country": "New Zealand",
@@ -134,7 +137,8 @@
       "jurisdiction": "National — New Zealand",
       "category": "Student visa work rights",
       "source_type": "Official government guidance",
-      "verification_mode": "Availability-only automated check; verify exact eVisa conditions, eligible course and commencement date"
+      "verification_mode": "Availability-only automated check; verify exact eVisa conditions, eligible course and commencement date",
+      "last_verified": "2026-12-08"
     },
     {
       "country": "Germany",
