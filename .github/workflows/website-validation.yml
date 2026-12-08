@@ -140,6 +140,10 @@ jobs:
               "new.created_by is distinct from old.created_by",
               "new.client_record_id is distinct from old.client_record_id",
               "new.checked_by is distinct from auth.uid()",
+              "new.checked_by := auth.uid()",
+              "new.checked_at := now()",
+              "new.updated_by := auth.uid()",
+              "before insert or update on public.client_records",
           ]
           for item in required_schema:
               if item.lower() not in schema.lower():
