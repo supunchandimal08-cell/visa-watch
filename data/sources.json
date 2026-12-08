@@ -149,7 +149,8 @@
       "jurisdiction": "Federal — Germany",
       "category": "Study visa and residence pathway",
       "source_type": "Official federal government information portal",
-      "verification_mode": "Availability-only automated check; verify statutory amounts and permit-specific conditions"
+      "verification_mode": "Availability-only automated check; verify statutory amounts and permit-specific conditions",
+      "last_verified": "2026-12-08"
     },
     {
       "country": "Netherlands",
@@ -160,7 +161,8 @@
       "jurisdiction": "National — Netherlands",
       "category": "Student residence financial requirements",
       "source_type": "Official immigration authority guidance",
-      "verification_mode": "Availability-only automated check; verify academic-year amount and application date"
+      "verification_mode": "Availability-only automated check; verify academic-year amount and application date",
+      "last_verified": "2026-12-08"
     },
     {
       "country": "Netherlands",
@@ -294,7 +296,8 @@
       "jurisdiction": "National — Denmark",
       "category": "Study residence permit",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-08"
     },
     {
       "country": "Finland",
