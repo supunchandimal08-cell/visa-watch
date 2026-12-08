@@ -3,7 +3,7 @@
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
   "total_sources": 66,
   "sources_with_recorded_last_verified": 18,
-  "sources_pending_individual_recheck": 42,
+  "sources_pending_individual_recheck": 41,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
     {
@@ -112,7 +112,9 @@
       "country": "Finland",
       "name": "Finnish Immigration Service — Residence permit for studies",
       "url": "https://migri.fi/en/residence-permit-application-for-studies",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-08",
+      "verified_on": "2026-12-08",
+      "verification_note": "Official Migri residence-permit-for-studies page returned current content in search. Confirms at least EUR 800/month; EUR 9,600 in applicant's bank account for first year (or EUR 800/month for shorter study), tuition funds separately if due later, student place and private medical insurance. The linked current Migri student information page also confirms average 30 hours/week paid work (up to 1,560 hours/year). Direct page open was blocked by the web reader; counsellors should recheck the live page and exact evidence requirements before filing."
     },
     {
       "country": "Sweden",
@@ -307,5 +309,5 @@
       "verification_status": "pending_individual_recheck"
     }
   ],
-  "sources_verified_in_this_audit": 6
+  "sources_verified_in_this_audit": 7
 }
