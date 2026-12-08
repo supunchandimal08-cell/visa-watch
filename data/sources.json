@@ -565,6 +565,50 @@
       "category": "Student employment authorisation",
       "source_type": "Official government labour guidance",
       "verification_mode": "Automated availability/page-text detection; manual decree and occupation-list verification required"
+    },
+    {
+      "country": "Malta",
+      "name": "Identità — Study FAQ: residence funds, insurance and eligibility",
+      "url": "https://identita.gov.mt/frequently-asked-questions/expatriates/non-eu-non-employment/study/",
+      "source_owner": "Identità — Expatriates Unit",
+      "jurisdiction": "National — Malta",
+      "category": "Student residence eligibility and financial evidence",
+      "source_type": "Official government immigration guidance",
+      "note": "Official FAQ on eligible course level, study residence applications, 60% national equivalised income threshold, insurance and post-study route. Confirm case-specific amounts and current checklist.",
+      "verification_mode": "Availability/page-text monitoring; manual legal and case-specific verification required"
+    },
+    {
+      "country": "Malta",
+      "name": "Identità — Central Visa Unit student employment",
+      "url": "https://identita.gov.mt/central-visa-unit-student-visa-employment/",
+      "source_owner": "Identità — Central Visa Unit",
+      "jurisdiction": "National — Malta",
+      "category": "Student employment and work authorisation",
+      "source_type": "Official government immigration guidance",
+      "note": "Official guidance on Jobsplus employment licence and student work limits. Compare with the current Form N.01 checklist because published official materials show differing 15/20-hour limits.",
+      "verification_mode": "Availability/page-text monitoring; manual confirmation of permit condition and Jobsplus licence required"
+    },
+    {
+      "country": "Malta",
+      "name": "Identità — Student National D-visa document checklist",
+      "url": "https://identita.gov.mt/wp-content/uploads/2025/08/03a.-List-of-Required-Documents-Student_National_Visa.pdf",
+      "source_owner": "Identità — Central Visa Unit",
+      "jurisdiction": "National — Malta",
+      "category": "Student national visa documents and financial evidence",
+      "source_type": "Official government checklist (PDF)",
+      "note": "Checklist for student national visas, including passport validity, course details, bank evidence, 75% national minimum wage per study month and insurance. Verify the latest version before application.",
+      "verification_mode": "Availability-only automated check; manual PDF version and checklist verification required"
+    },
+    {
+      "country": "Malta",
+      "name": "Identità — Form N.01 study residence application checklist",
+      "url": "https://identita.gov.mt/wp-content/uploads/2025/09/FORM-N.01.pdf",
+      "source_owner": "Identità — Expatriates Unit",
+      "jurisdiction": "National — Malta",
+      "category": "Study residence permit documents and work conditions",
+      "source_type": "Official government checklist (PDF)",
+      "note": "Official residence-permit checklist including financial evidence based on 60% of national equivalised income threshold, insurance and printed student work condition. Published checklist states 15 hours/week; compare with current FAQ and written permit/licence.",
+      "verification_mode": "Availability-only automated check; manual PDF version and condition verification required"
     }
   ]
 }
