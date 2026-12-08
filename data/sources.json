@@ -3,7 +3,12 @@
     {
       "country": "UK",
       "name": "GOV.UK Immigration Rules — Appendix Student",
-      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student"
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student",
+      "source_owner": "UK Visas and Immigration (Home Office)",
+      "jurisdiction": "National — United Kingdom",
+      "category": "Student immigration rules",
+      "source_type": "Official immigration rules",
+      "verification_mode": "Rules text and effective dates require manual review"
     },
     {
       "country": "Canada",
@@ -58,78 +63,143 @@
       "country": "UAE / Dubai",
       "name": "GDRFA Dubai — Issuing a residency permit to a student",
       "url": "https://gdrfad.gov.ae/en/services/f52024e0-b812-11ed-5210-4cd98f768936",
-      "note": "Primary Dubai operational source. The educational institution is the student's host/guarantor for this non-working student residence route. GDRFA published core documents: recent colour photo with white background, passport copy, approved medical examination, Emirates ID application receipt and health insurance. Institution must be licensed and have Ministry of Education or relevant emirate education-authority approval. Published service page currently lists AED 200 residence permit fee plus AED 10 Knowledge Dirham, AED 10 Innovation Dirham, AED 500 inside-country fee (if applicable), AED 20 delivery; fees may change and are not an all-in student budget. Expected completion is listed as 48 hours, not a guarantee. Page states 60 days after expiry/cancellation. Confirm sponsor, fees, documents, timing and grace-period category directly with GDRFA/institution for each case. Detection is not legal interpretation."
+      "note": "Primary Dubai operational source. The educational institution is the student's host/guarantor for this non-working student residence route. GDRFA published core documents: recent colour photo with white background, passport copy, approved medical examination, Emirates ID application receipt and health insurance. Institution must be licensed and have Ministry of Education or relevant emirate education-authority approval. Published service page currently lists AED 200 residence permit fee plus AED 10 Knowledge Dirham, AED 10 Innovation Dirham, AED 500 inside-country fee (if applicable), AED 20 delivery; fees may change and are not an all-in student budget. Expected completion is listed as 48 hours, not a guarantee. Page states 60 days after expiry/cancellation. Confirm sponsor, fees, documents, timing and grace-period category directly with GDRFA/institution for each case. Detection is not legal interpretation.",
+      "source_owner": "General Directorate of Residency and Foreigners Affairs — Dubai",
+      "jurisdiction": "Emirate — Dubai, United Arab Emirates",
+      "category": "Student residence permit issuance",
+      "source_type": "Official government service page",
+      "verification_mode": "Service page availability only; verify permit category and current fees manually"
     },
     {
       "country": "Europe / Schengen",
       "name": "European Commission — Who does what in EU immigration",
-      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/who-does-what_en"
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/who-does-what_en",
+      "source_owner": "European Commission — Directorate-General for Migration and Home Affairs",
+      "jurisdiction": "EU-level overview; national immigration law remains with member states",
+      "category": "EU and national immigration responsibilities",
+      "source_type": "Official EU institutional guidance",
+      "verification_mode": "Overview only; each national student route requires separate official-source review"
     },
     {
       "country": "UAE / Dubai",
       "name": "Federal ICP — Renewal of residence permits (includes student and sponsor/host grace-period categories)",
       "url": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e66",
-      "note": "Official ICP renewal service page. It lists a 180-day grace period for students after completing their studies and a 60-day grace period for residence permits issued with a guarantor or host. The page displays a last-updated date of 11 December 2024. GDRFA Dubai's student-residence service page separately states 60 days after expiry/cancellation, while ICP's student-specific issuance page states 180 days after study completion. This is an apparent official-source discrepancy: do not quote a grace period to a client until GDRFA/ICP confirms the exact permit category, emirate and circumstances in writing. Detection is not legal interpretation."
+      "note": "Official ICP renewal service page. It lists a 180-day grace period for students after completing their studies and a 60-day grace period for residence permits issued with a guarantor or host. The page displays a last-updated date of 11 December 2024. GDRFA Dubai's student-residence service page separately states 60 days after expiry/cancellation, while ICP's student-specific issuance page states 180 days after study completion. This is an apparent official-source discrepancy: do not quote a grace period to a client until GDRFA/ICP confirms the exact permit category, emirate and circumstances in writing. Detection is not legal interpretation.",
+      "source_owner": "Federal Authority for Identity, Citizenship, Customs and Port Security (ICP)",
+      "jurisdiction": "Federal — United Arab Emirates",
+      "category": "Residence renewal and grace periods",
+      "source_type": "Official federal government service page",
+      "verification_mode": "Service page availability only; reconcile with emirate-specific rules and permit category"
     },
     {
       "country": "Australia",
       "name": "Department of Home Affairs — Student visa work condition 8105",
       "url": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?cno=8105",
-      "note": "Official condition 8105 source for student visa work limits. Automated check detects page availability only; counsellor must verify current legal instrument, individual visa grant/VEVO conditions and exemptions. Detection is not legal interpretation."
+      "note": "Official condition 8105 source for student visa work limits. Automated check detects page availability only; counsellor must verify current legal instrument, individual visa grant/VEVO conditions and exemptions. Detection is not legal interpretation.",
+      "source_owner": "Australian Department of Home Affairs",
+      "jurisdiction": "Federal — Australia",
+      "category": "Student visa condition 8105 — work limitation",
+      "source_type": "Official government visa-condition guidance",
+      "verification_mode": "Availability-only automated check; verify current law and individual VEVO/grant conditions"
     },
     {
       "country": "Canada",
       "name": "IRCC — Work off campus as an international student",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html",
-      "note": "Official IRCC guidance on eligibility and off-campus work-hour limits. Automated monitoring checks page availability/text only; counsellor must verify current study-permit conditions and term/scheduled-break status."
+      "note": "Official IRCC guidance on eligibility and off-campus work-hour limits. Automated monitoring checks page availability/text only; counsellor must verify current study-permit conditions and term/scheduled-break status.",
+      "source_owner": "Immigration, Refugees and Citizenship Canada (IRCC)",
+      "jurisdiction": "Federal — Canada",
+      "category": "Study permit work rights",
+      "source_type": "Official government guidance",
+      "verification_mode": "Availability-only automated check; verify current permit conditions and term/scheduled-break status"
     },
     {
       "country": "Canada",
       "name": "IRCC — Proof of financial support for study permit",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
-      "note": "Official IRCC financial-support evidence and amounts. Check current annual living-cost amount, tuition, travel costs, family size and application date; detection is not legal interpretation."
+      "note": "Official IRCC financial-support evidence and amounts. Check current annual living-cost amount, tuition, travel costs, family size and application date; detection is not legal interpretation.",
+      "source_owner": "Immigration, Refugees and Citizenship Canada (IRCC)",
+      "jurisdiction": "Federal — Canada",
+      "category": "Study permit financial evidence",
+      "source_type": "Official government guidance",
+      "verification_mode": "Availability-only automated check; verify current amounts, family size and application date"
     },
     {
       "country": "New Zealand",
       "name": "Immigration New Zealand — Working on a student visa",
       "url": "https://www.immigration.govt.nz/study/once-you-have-a-student-visa/working-on-a-student-visa/",
-      "note": "Official INZ student work-rights guidance. Verify the exact eVisa conditions, eligible course and commencement date; monitoring detects changes only."
+      "note": "Official INZ student work-rights guidance. Verify the exact eVisa conditions, eligible course and commencement date; monitoring detects changes only.",
+      "source_owner": "Immigration New Zealand (INZ)",
+      "jurisdiction": "National — New Zealand",
+      "category": "Student visa work rights",
+      "source_type": "Official government guidance",
+      "verification_mode": "Availability-only automated check; verify exact eVisa conditions, eligible course and commencement date"
     },
     {
       "country": "Germany",
       "name": "Make it in Germany — Visa for studying",
       "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying",
-      "note": "Official German government portal study visa/residence information, financial proof and student employment. Verify current statutory amounts and permit-specific conditions; detection is not legal interpretation."
+      "note": "Official German government portal study visa/residence information, financial proof and student employment. Verify current statutory amounts and permit-specific conditions; detection is not legal interpretation.",
+      "source_owner": "Federal Government of Germany — Make it in Germany portal",
+      "jurisdiction": "Federal — Germany",
+      "category": "Study visa and residence pathway",
+      "source_type": "Official federal government information portal",
+      "verification_mode": "Availability-only automated check; verify statutory amounts and permit-specific conditions"
     },
     {
       "country": "Netherlands",
       "name": "IND — Required amounts and income requirements",
       "url": "https://ind.nl/en/required-amounts-income-requirements",
-      "note": "Official Dutch Immigration and Naturalisation Service income and study funds amounts. Check current academic-year figure and application date; automated detection is not legal interpretation."
+      "note": "Official Dutch Immigration and Naturalisation Service income and study funds amounts. Check current academic-year figure and application date; automated detection is not legal interpretation.",
+      "source_owner": "Immigration and Naturalisation Service (IND)",
+      "jurisdiction": "National — Netherlands",
+      "category": "Student residence financial requirements",
+      "source_type": "Official immigration authority guidance",
+      "verification_mode": "Availability-only automated check; verify academic-year amount and application date"
     },
     {
       "country": "Netherlands",
       "name": "IND — Student residence permit for university or higher professional education",
       "url": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
-      "note": "Official IND student residence permit conditions, sponsor and study progress requirements. Confirm current conditions for each institution and applicant."
+      "note": "Official IND student residence permit conditions, sponsor and study progress requirements. Confirm current conditions for each institution and applicant.",
+      "source_owner": "Immigration and Naturalisation Service (IND)",
+      "jurisdiction": "National — Netherlands",
+      "category": "Higher-education student residence permit",
+      "source_type": "Official immigration authority guidance",
+      "verification_mode": "Availability-only automated check; verify sponsor recognition and study progress requirements"
     },
     {
       "country": "Ireland",
       "name": "Irish Immigration Service — Planning to study in Ireland",
       "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/planning-to-study-in-ireland/",
-      "note": "Official Irish immigration study options and course eligibility guidance. Check current ILEP/TrustEd Ireland status and programme duration."
+      "note": "Official Irish immigration study options and course eligibility guidance. Check current ILEP/TrustEd Ireland status and programme duration.",
+      "source_owner": "Irish Immigration Service Delivery — Department of Justice",
+      "jurisdiction": "National — Ireland",
+      "category": "Study options and eligible programmes",
+      "source_type": "Official government immigration guidance",
+      "verification_mode": "Availability-only automated check; verify current ILEP/TrustEd Ireland eligibility and programme duration"
     },
     {
       "country": "Ireland",
       "name": "Irish Immigration Service — Information on student finances",
       "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-fee-paying-private-primary-or-secondary-school/information-on-student-finances/",
-      "note": "Official student financial evidence guidance. Verify current amount, access to funds, tuition payment and exemptions before advising."
+      "note": "Official student financial evidence guidance. Verify current amount, access to funds, tuition payment and exemptions before advising.",
+      "source_owner": "Irish Immigration Service Delivery — Department of Justice",
+      "jurisdiction": "National — Ireland",
+      "category": "Student financial evidence",
+      "source_type": "Official government immigration guidance",
+      "verification_mode": "Availability-only automated check; verify current amount, access to funds and tuition evidence"
     },
     {
       "country": "Ireland",
       "name": "Irish Immigration Service — Immigration permission stamps",
       "url": "https://www.irishimmigration.ie/registering-your-immigration-permission/information-on-registering/immigration-permission-stamps/",
-      "note": "Official immigration permission stamp conditions, including student permission work restrictions. Verify stamp type and current conditions."
+      "note": "Official immigration permission stamp conditions, including student permission work restrictions. Verify stamp type and current conditions.",
+      "source_owner": "Irish Immigration Service Delivery — Department of Justice",
+      "jurisdiction": "National — Ireland",
+      "category": "Immigration permission and student work conditions",
+      "source_type": "Official government immigration guidance",
+      "verification_mode": "Availability-only automated check; verify actual stamp and current conditions"
     },
     {
       "country": "USA",
