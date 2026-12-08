@@ -609,6 +609,39 @@
       "source_type": "Official government checklist (PDF)",
       "note": "Official residence-permit checklist including financial evidence based on 60% of national equivalised income threshold, insurance and printed student work condition. Published checklist states 15 hours/week; compare with current FAQ and written permit/licence.",
       "verification_mode": "Availability-only automated check; manual PDF version and condition verification required"
+    },
+    {
+      "country": "Austria",
+      "name": "OeAD — Residence Permit Student (2026 funds and documents)",
+      "url": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme/",
+      "source_owner": "OeAD — Austrian Agency for Education and Internationalisation",
+      "jurisdiction": "National — Austria",
+      "category": "Student residence permit and financial means",
+      "source_type": "Official national education/internationalisation agency guidance",
+      "note": "Official 2026 student living-funds amounts by age, 12-month advance proof, accommodation supplement, health insurance and source-of-funds evidence. Recheck each filing year.",
+      "verification_mode": "Availability/page-text monitoring; manual threshold and applicant-specific verification required"
+    },
+    {
+      "country": "Czechia",
+      "name": "Ministry of Interior — Proof of funds for residence",
+      "url": "https://ipc.gov.cz/en/forms-and-documents/documents/proof-of-funds-for-the-residence-finances/",
+      "source_owner": "Czech Ministry of the Interior — Information Portal for Foreigners",
+      "jurisdiction": "National — Czechia",
+      "category": "Student visa/residence financial evidence",
+      "source_type": "Official government immigration guidance",
+      "note": "Official formula for long-term visa and residence proof of funds; public page still references subsistence minimum effective 1 January 2023, so verify current statutory amount before calculating 2026/27 evidence.",
+      "verification_mode": "Availability/page-text monitoring; manual statutory threshold verification required"
+    },
+    {
+      "country": "Czechia",
+      "name": "Ministry of Interior — Long-term visa for studies",
+      "url": "https://ipc.gov.cz/en/visa-and-residence-permit-types/third-country-nationals/long-term-visa/long-term-visa-for-the-purpose-of-studies/",
+      "source_owner": "Czech Ministry of the Interior — Information Portal for Foreigners",
+      "jurisdiction": "National — Czechia",
+      "category": "Long-term study visa",
+      "source_type": "Official government immigration guidance",
+      "note": "Official study long-term visa process, documents, fee and processing time. Confirm Sri Lanka territorial mission instructions and current fee before booking.",
+      "verification_mode": "Availability/page-text monitoring; manual case-specific verification required"
     }
   ]
 }
