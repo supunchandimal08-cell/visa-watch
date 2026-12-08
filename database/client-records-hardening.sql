@@ -49,3 +49,54 @@ for each row execute function public.vw_guard_client_record_changes();
 
 comment on function public.vw_guard_client_record_changes() is
   'Validates active team assignment and protects client-record creator and assignment provenance.';
+
+-- Protect checklist item provenance as well as the parent client record.
+-- A checklist item cannot be moved to another case or have its creator rewritten.
+-- The checked_by field can only identify the currently authenticated staff member.
+create or replace function public.vw_guard_client_checklist_changes()
+returns trigger
+language plpgsql
+security definer
+set search_path = ''
+as $$
+begin
+  if not public.vw_is_active_member() then
+    raise exception 'An active VisaWatch team account is required';
+  end if;
+
+  if tg_op = 'INSERT' then
+    if new.created_by is distinct from auth.uid() then
+      raise exception 'Checklist created_by must match the signed-in user';
+    end if;
+    if new.checked_by is not null and new.checked_by is distinct from auth.uid() then
+      raise exception 'checked_by must match the signed-in user';
+    end if;
+  else
+    if new.id is distinct from old.id then
+      raise exception 'Checklist item id cannot be changed';
+    end if;
+    if new.created_by is distinct from old.created_by then
+      raise exception 'Checklist created_by cannot be changed';
+    end if;
+    if new.client_record_id is distinct from old.client_record_id then
+      raise exception 'A checklist item cannot be moved to another client record';
+    end if;
+    if new.checked_by is distinct from old.checked_by
+       and new.checked_by is distinct from auth.uid() then
+      raise exception 'checked_by must identify the signed-in reviewer';
+    end if;
+  end if;
+
+  return new;
+end;
+$$;
+
+revoke all on function public.vw_guard_client_checklist_changes() from public;
+
+drop trigger if exists guard_client_checklist_changes on public.client_checklist_items;
+create trigger guard_client_checklist_changes
+before insert or update on public.client_checklist_items
+for each row execute function public.vw_guard_client_checklist_changes();
+
+comment on function public.vw_guard_client_checklist_changes() is
+  'Protects checklist creator, parent case linkage and reviewer identity.';
