@@ -554,6 +554,17 @@
       "category": "Third-country national residence procedures, including study",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+    },
+    {
+      "country": "Cyprus",
+      "name": "Department of Labour — Employment of third-country students (2026 decree)",
+      "url": "https://www.gov.cy/mlsi-dl/documents/apascholisi-foititon-triton-choron/",
+      "note": "Official Department of Labour notice dated 17 November 2026 describing Decree K.D.P.126/2026, eligible sectors/occupations, first-semester eligibility condition and employment-contract submission. Automated monitoring is a change-detection signal only; manually verify the current decree and occupation list.",
+      "source_owner": "Cyprus Ministry of Labour and Social Insurance — Department of Labour",
+      "jurisdiction": "National — Cyprus",
+      "category": "Student employment authorisation",
+      "source_type": "Official government labour guidance",
+      "verification_mode": "Automated availability/page-text detection; manual decree and occupation-list verification required"
     }
   ]
 }
