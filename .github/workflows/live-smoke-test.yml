@@ -48,7 +48,7 @@ jobs:
               && grep -Fqi "PhD students are exempt" /tmp/country-rules-review.html \
               && grep -Fqi "from these changes" /tmp/country-rules-review.html \
               && grep -Fqi "official pages do not use identical thresholds" /tmp/country-rules-review.html \
-              && grep -Fqi "EUR 891.80 per month" /tmp/country-rules-review.html \
+              && grep -Fqi "EUR 877.50/month" /tmp/country-rules-review.html \
               && grep -Fqi "EUR 10,179.85 for the first academic year" /tmp/country-rules-review.html \
               && grep -Fqi "EUR 600/month for the student" /tmp/country-rules-review.html \
               && grep -Fqi "consular jurisdiction of the Embassy of Spain in New Delhi" /tmp/country-rules-review.html \
@@ -132,7 +132,7 @@ jobs:
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Ireland/Cyprus rule detail missing: $expected"; exit 1; }
           done
           # France current student residence funds and validation fee.
-          for expected in "EUR 891.80 per month" "EUR 100 validation tax" "964 hours per year" "verified on 1 December 2026"; do
+          for expected in "EUR 877.50/month" "EUR 891.80/month shown" "central-page conflict" "EUR 100 validation tax" "964 hours per year" "verified on 1 December 2026"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: France student rule detail missing: $expected"; exit 1; }
           done
           for expected in "United Kingdom" "Canada" "Australia" "New Zealand" "UAE / DUBAI" "UNITED STATES" "EUROPE / SCHENGEN" "Ireland" "France" "Germany" "Italy" "Spain" "Portugal" "Poland" "Romania" "Bulgaria" "Croatia" "Slovakia" "Slovenia" "Latvia" "Lithuania" "Estonia" "Finland" "Sweden" "Switzerland" "Iceland" "Before marking any country rule"; do
