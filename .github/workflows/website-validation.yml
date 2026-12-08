@@ -119,6 +119,39 @@ jobs:
           print("PASS: client reference, age range, document checklist, follow-up fields and privacy notice are present.")
           PY
 
+      - name: Validate client-record security foundation
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          schema = Path("database/client-records-schema.sql").read_text(encoding="utf-8")
+          hardening = Path("database/client-records-hardening.sql").read_text(encoding="utf-8")
+          setup = Path("database/client-records-setup.md").read_text(encoding="utf-8")
+          required_schema = [
+              "alter table public.team_members enable row level security",
+              "alter table public.client_records enable row level security",
+              "alter table public.client_checklist_items enable row level security",
+              "alter table public.client_record_audit enable row level security",
+              "Only admins read client audit",
+          ]
+          required_hardening = [
+              "vw_guard_client_record_changes",
+              "vw_guard_client_checklist_changes",
+              "new.created_by is distinct from old.created_by",
+              "new.client_record_id is distinct from old.client_record_id",
+              "new.checked_by is distinct from auth.uid()",
+          ]
+          for item in required_schema:
+              if item.lower() not in schema.lower():
+                  raise SystemExit(f"Client-record schema security check missing: {item}")
+          for item in required_hardening:
+              if item.lower() not in hardening.lower():
+                  raise SystemExit(f"Client-record hardening check missing: {item}")
+          if "not connected to the live VisaWatch website" not in setup:
+              raise SystemExit("Client-record setup must clearly state it is not live/connected.")
+          print("PASS: client-record RLS, audit, provenance hardening and pre-deployment warning are present.")
+          PY
+
       - name: Validate course records integration JavaScript
         run: node --check supabase-course-records.js
 
