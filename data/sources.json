@@ -80,7 +80,8 @@
       "jurisdiction": "EU-level overview; national immigration law remains with member states",
       "category": "EU and national immigration responsibilities",
       "source_type": "Official EU institutional guidance",
-      "verification_mode": "Overview only; each national student route requires separate official-source review"
+      "verification_mode": "Overview only; each national student route requires separate official-source review",
+      "last_verified": "2026-12-09"
     },
     {
       "country": "UAE / Dubai",
@@ -102,7 +103,8 @@
       "jurisdiction": "Federal — Australia",
       "category": "Student visa condition 8105 — work limitation",
       "source_type": "Official government visa-condition guidance",
-      "verification_mode": "Availability-only automated check; verify current law and individual VEVO/grant conditions"
+      "verification_mode": "Availability-only automated check; verify current law and individual VEVO/grant conditions",
+      "last_verified": "2026-12-09"
     },
     {
       "country": "Canada",
@@ -173,7 +175,8 @@
       "jurisdiction": "National — Netherlands",
       "category": "Higher-education student residence permit",
       "source_type": "Official immigration authority guidance",
-      "verification_mode": "Availability-only automated check; verify sponsor recognition and study progress requirements"
+      "verification_mode": "Availability-only automated check; verify sponsor recognition and study progress requirements",
+      "last_verified": "2026-12-09"
     },
     {
       "country": "Ireland",
@@ -583,7 +586,8 @@
       "jurisdiction": "National — Cyprus",
       "category": "Student employment authorisation",
       "source_type": "Official government labour guidance",
-      "verification_mode": "Automated availability/page-text detection; manual decree and occupation-list verification required"
+      "verification_mode": "Automated availability/page-text detection; manual decree and occupation-list verification required",
+      "last_verified": "2026-12-09"
     },
     {
       "country": "Malta",
@@ -594,7 +598,8 @@
       "category": "Student residence eligibility and financial evidence",
       "source_type": "Official government immigration guidance",
       "note": "Official FAQ on eligible course level, study residence applications, 60% national equivalised income threshold, insurance and post-study route. Confirm case-specific amounts and current checklist.",
-      "verification_mode": "Availability/page-text monitoring; manual legal and case-specific verification required"
+      "verification_mode": "Availability/page-text monitoring; manual legal and case-specific verification required",
+      "last_verified": "2026-12-09"
     },
     {
       "country": "Malta",
@@ -605,7 +610,8 @@
       "category": "Student employment and work authorisation",
       "source_type": "Official government immigration guidance",
       "note": "Official guidance on Jobsplus employment licence and student work limits. Compare with the current Form N.01 checklist because published official materials show differing 15/20-hour limits.",
-      "verification_mode": "Availability/page-text monitoring; manual confirmation of permit condition and Jobsplus licence required"
+      "verification_mode": "Availability/page-text monitoring; manual confirmation of permit condition and Jobsplus licence required",
+      "last_verified": "2026-12-09"
     },
     {
       "country": "Malta",
