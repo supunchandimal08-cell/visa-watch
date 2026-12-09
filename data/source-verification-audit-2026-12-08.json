@@ -3,14 +3,16 @@
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
   "total_sources": 66,
   "sources_with_recorded_last_verified": 18,
-  "sources_pending_individual_recheck": 33,
+  "sources_pending_individual_recheck": 27,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
     {
       "country": "Europe / Schengen",
       "name": "European Commission — Who does what in EU immigration",
       "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/who-does-what_en",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-09",
+      "verified_on": "2026-12-09",
+      "verification_note": "European Commission page confirms EU/member-state shared competence; national residence-permit decisions and procedures remain with each destination state. Denmark does not participate in EU immigration measures; Ireland opts in case-by-case."
     },
     {
       "country": "UAE / Dubai",
@@ -22,7 +24,9 @@
       "country": "Australia",
       "name": "Department of Home Affairs — Student visa work condition 8105",
       "url": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?cno=8105",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-09",
+      "verified_on": "2026-12-09",
+      "verification_note": "Home Affairs condition 8105 page checked. Work cannot start before course commencement (unless qualifying prior work-authorised visa exception); generally max 48 hours per fortnight while course is in session. Unlimited hours may apply to commenced research master's/doctorate and registered mandatory course components. Work experience normally counts toward the cap unless a CRICOS-registered mandatory placement exception applies."
     },
     {
       "country": "Germany",
@@ -44,7 +48,9 @@
       "country": "Netherlands",
       "name": "IND — Student residence permit for university or higher professional education",
       "url": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-09",
+      "verified_on": "2026-12-09",
+      "verification_note": "IND page last updated 21 September 2026. Only IND-recognised sponsor institution applies; full-time accredited university/HBO course; student must meet income requirement and make at least 50% annual credit progress. Application fee EUR 254; decision period 60 days. Employee work requires employer TWV and is either up to 16 hours/week or full-time June-August; self-employment has separate conditions."
     },
     {
       "country": "Ireland",
@@ -273,19 +279,25 @@
       "country": "Cyprus",
       "name": "Department of Labour — Employment of third-country students (2026 decree)",
       "url": "https://www.gov.cy/mlsi-dl/documents/apascholisi-foititon-triton-choron/",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-09",
+      "verified_on": "2026-12-09",
+      "verification_note": "Cyprus Department of Labour page published 17 November 2026, implementing K.D.P.126/2026. Eligible third-country students must complete first academic semester and be registered for second (Foundation and High School excluded); limited occupations/sectors only; separate winter and spring contracts up to 20h/week, summer contract up to 38h/week; contract and documents submitted electronically and Labour Department approval required before work. Page lists 2026 minimum pay EUR 489.50 at 20h/week and EUR 930.05 at 38h/week, except hotel collective agreement."
     },
     {
       "country": "Malta",
       "name": "Identità — Study FAQ: residence funds, insurance and eligibility",
       "url": "https://identita.gov.mt/frequently-asked-questions/expatriates/non-eu-non-employment/study/",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-09",
+      "verified_on": "2026-12-09",
+      "verification_note": "Identità study FAQ page checked. Standard study residence generally requires full-time MFHEA-licensed and MQRIC-recognised course, generally MQF Level 5+; national D visa before travel for visa-required applicants; residence financial test described as 60% of national equivalised income threshold pro-rated by household/course duration. FAQ states 20 hours/week only under specified student work rules, while published Form N.01 checklist and other Identità pages have differing wording; retain Needs review and follow actual permit/Jobsplus authorisation."
     },
     {
       "country": "Malta",
       "name": "Identità — Central Visa Unit student employment",
       "url": "https://identita.gov.mt/central-visa-unit-student-visa-employment/",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-09",
+      "verified_on": "2026-12-09",
+      "verification_note": "Identità Central Visa Unit page checked. TCNs outside S.L.217.22 may work up to 20 hours/week after first three months for eligible sectors/Jobsplus conditions; full-time higher-education courses leading to MQRIC-recognised qualification may be eligible for up to 20 hours/week from first year after residence permit and work permit. This does not resolve discrepancy with Form N.01 checklist; preserve conflict warning."
     },
     {
       "country": "Malta",
@@ -326,6 +338,6 @@
       "verification_status": "pending_individual_recheck"
     }
   ],
-  "sources_verified_in_this_audit": 15,
+  "sources_verified_in_this_audit": 21,
   "last_audit_update": "2026-12-09"
 }
