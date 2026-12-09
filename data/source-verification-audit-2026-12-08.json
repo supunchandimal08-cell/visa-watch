@@ -3,7 +3,7 @@
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
   "total_sources": 66,
   "sources_with_recorded_last_verified": 18,
-  "sources_pending_individual_recheck": 41,
+  "sources_pending_individual_recheck": 33,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
     {
@@ -50,19 +50,25 @@
       "country": "Ireland",
       "name": "Irish Immigration Service — Planning to study in Ireland",
       "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/planning-to-study-in-ireland/",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-09",
+      "verified_on": "2026-12-09",
+      "verification_note": "Official ISD page checked. Non-EEA/non-Swiss students must choose an ILEP-listed programme; English-language programme route specifies at least 25 weeks, 15 classroom hours/week and 85% attendance; valid Stamp 2 generally permits 20 hours/week in term and 40 hours in designated holiday periods. Foundation routes are conditional on linked higher-education progression."
     },
     {
       "country": "Ireland",
       "name": "Irish Immigration Service — Information on student finances",
       "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-fee-paying-private-primary-or-secondary-school/information-on-student-finances/",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-09",
+      "verified_on": "2026-12-09",
+      "verification_note": "Official ISD finance page checked. Visa-required academic students must show immediate access to at least EUR 10,000 for a one-year course plus tuition and funds for later years; shorter than 8 months: EUR 833/month or EUR 6,665 whichever is lower. Six months bank statements; credit cards not accepted; degree students may use approved EUR 10,000 education bond pilot subject to conditions."
     },
     {
       "country": "Ireland",
       "name": "Irish Immigration Service — Immigration permission stamps",
       "url": "https://www.irishimmigration.ie/registering-your-immigration-permission/information-on-registering/immigration-permission-stamps/",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-09",
+      "verified_on": "2026-12-09",
+      "verification_note": "Official ISD permission-stamps page checked. Stamp 2 is tied to a full-time ILEP course; general conditions include up to 20 hours/week during term and 40 hours/week in designated holiday periods. Register permission within 90 days; exact permission and additional conditions on IRP/letter govern."
     },
     {
       "country": "France",
@@ -76,7 +82,9 @@
       "country": "Spain",
       "name": "Ministry of Inclusion — Stay for studies",
       "url": "https://www.inclusion.gob.es/web/migraciones/w/estancia-por-estudios",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-09",
+      "verified_on": "2026-12-09",
+      "verification_note": "Official Spanish Ministry study-stay guidance checked through its English-language equivalent. It requires sufficient funds at 100% monthly IPREM for the student, 75% for first accompanying family member and 50% for each additional family member; prepaid full-duration accommodation may affect calculation. Apply at least two months before studies start where applicable. The 2026 100% IPREM amount is EUR 600/month; verify the filing-date IPREM."
     },
     {
       "country": "Italy",
@@ -98,7 +106,8 @@
       "country": "Belgium",
       "name": "Immigration Office — Sufficient means of subsistence for students",
       "url": "https://dofi.ibz.be/en/themes/ressortissants-dun-pays-tiers/etudes/favoris/sufficient-means-subsistence",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "pending_individual_recheck",
+      "verification_note": "Primary Immigration Office page could not be independently retrieved in this check. The 2026/27 EUR 1,062/month figure is corroborated by official Study in Flanders guidance and university pages, but this exact Immigration Office source remains pending individual recheck; do not mark this source verified solely on the basis of corroboration."
     },
     {
       "country": "Denmark",
@@ -120,13 +129,17 @@
       "country": "Sweden",
       "name": "Swedish Migration Agency — Higher-education studies",
       "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-09",
+      "verified_on": "2026-12-09",
+      "verification_note": "Official Swedish Migration Agency higher-education page checked. 2026 maintenance SEK 10,656/month; family add-ons SEK 4,440/month partner and SEK 2,664/month per child. For bachelor's/master's permits granted on or after 11 June 2026, general work limit 15 hours/week with listed exceptions; own funds, scholarship or qualifying sponsor evidence conditions apply."
     },
     {
       "country": "Austria",
       "name": "Migration.gv.at — Study in Austria",
       "url": "https://www.migration.gv.at/en/living-and-working-in-austria/study-in-austria/",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-09",
+      "verified_on": "2026-12-09",
+      "verification_note": "Official Austrian government Study in Austria page checked. Third-country students need an employment permit; up to 20 hours/week may be permitted without labour market test, employer applies to AMS. Admission prerequisites include qualifying school-leaving credential and university admission; successful graduates may renew student permit once for 12 months to seek work/start business."
     },
     {
       "country": "Poland",
@@ -138,7 +151,9 @@
       "country": "Norway",
       "name": "UDI — Study permit (Sri Lankan applicants)",
       "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/?c=lka",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-09",
+      "verified_on": "2026-12-09",
+      "verification_note": "Official UDI study permit page checked (canonical page content). For university/vocational students, 2026/27 living funds NOK 15,488/month or NOK 170,368/year; tuition is additional if payable. Granted student permit generally includes work permission up to 20 hours/week and full-time during holidays; self-employment/business not permitted. Confirm Sri Lanka case routing and current fee separately."
     },
     {
       "country": "Switzerland",
@@ -288,7 +303,9 @@
       "country": "Austria",
       "name": "OeAD — Residence Permit Student (2026 funds and documents)",
       "url": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme/",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-09",
+      "verified_on": "2026-12-09",
+      "verification_note": "Official OeAD 2026 checklist checked. Monthly maintenance: EUR 722.58 under age 24; EUR 1,308.39 age 24+; couples EUR 2,064.12; each child EUR 201.88. Funds generally need to be evidenced 12 months ahead; additional funds may be needed where accommodation exceeds EUR 386.43/month and for health insurance."
     },
     {
       "country": "Czechia",
@@ -309,5 +326,6 @@
       "verification_status": "pending_individual_recheck"
     }
   ],
-  "sources_verified_in_this_audit": 7
+  "sources_verified_in_this_audit": 15,
+  "last_audit_update": "2026-12-09"
 }
