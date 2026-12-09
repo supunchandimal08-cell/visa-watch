@@ -184,7 +184,8 @@
       "jurisdiction": "National — Ireland",
       "category": "Study options and eligible programmes",
       "source_type": "Official government immigration guidance",
-      "verification_mode": "Availability-only automated check; verify current ILEP/TrustEd Ireland eligibility and programme duration"
+      "verification_mode": "Availability-only automated check; verify current ILEP/TrustEd Ireland eligibility and programme duration",
+      "last_verified": "2026-12-09"
     },
     {
       "country": "Ireland",
@@ -195,7 +196,8 @@
       "jurisdiction": "National — Ireland",
       "category": "Student financial evidence",
       "source_type": "Official government immigration guidance",
-      "verification_mode": "Availability-only automated check; verify current amount, access to funds and tuition evidence"
+      "verification_mode": "Availability-only automated check; verify current amount, access to funds and tuition evidence",
+      "last_verified": "2026-12-09"
     },
     {
       "country": "Ireland",
@@ -206,7 +208,8 @@
       "jurisdiction": "National — Ireland",
       "category": "Immigration permission and student work conditions",
       "source_type": "Official government immigration guidance",
-      "verification_mode": "Availability-only automated check; verify actual stamp and current conditions"
+      "verification_mode": "Availability-only automated check; verify actual stamp and current conditions",
+      "last_verified": "2026-12-09"
     },
     {
       "country": "USA",
@@ -253,7 +256,8 @@
       "jurisdiction": "National — Spain",
       "category": "Study stay authorisation",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-09"
     },
     {
       "country": "Italy",
@@ -323,7 +327,8 @@
       "jurisdiction": "National — Sweden",
       "category": "Student residence permit",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-09"
     },
     {
       "country": "Austria",
@@ -334,7 +339,8 @@
       "jurisdiction": "National — Austria",
       "category": "Student residence pathway",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-09"
     },
     {
       "country": "Poland",
@@ -356,7 +362,8 @@
       "jurisdiction": "National — Norway",
       "category": "Study permit",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-09"
     },
     {
       "country": "Switzerland",
@@ -631,7 +638,8 @@
       "category": "Student residence permit and financial means",
       "source_type": "Official national education/internationalisation agency guidance",
       "note": "Official 2026 student living-funds amounts by age, 12-month advance proof, accommodation supplement, health insurance and source-of-funds evidence. Recheck each filing year.",
-      "verification_mode": "Availability/page-text monitoring; manual threshold and applicant-specific verification required"
+      "verification_mode": "Availability/page-text monitoring; manual threshold and applicant-specific verification required",
+      "last_verified": "2026-12-09"
     },
     {
       "country": "Czechia",
