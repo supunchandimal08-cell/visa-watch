@@ -877,6 +877,18 @@
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
       "last_verified": "2026-12-10",
       "note": "Official Ísland.is rights page opened and checked 10 Dec 2026. Confirms permit up to one year and renewable, 60% employee work limit, full-time work during scheduled academic breaks, combined cap across employers, work reporting at renewal, family reunification limited to full-time university degree students, and employment-seeking route after degree."
+    },
+    {
+      "country": "Poland",
+      "name": "Office for Foreigners — Basic information about MOS 2.0",
+      "url": "https://www.gov.pl/web/udsc-en/basic-information-about-the-mos-system",
+      "source_owner": "Office for Foreigners, Ministry of Interior and Administration",
+      "jurisdiction": "National — Poland",
+      "category": "Electronic residence permit applications",
+      "source_type": "Official government guidance",
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10",
+      "note": "Official gov.pl Office for Foreigners page opened and checked 10 Dec 2026. MOS 2.0 launched 27 Apr 2026; temporary, permanent and EU long-term residence applications are submitted exclusively electronically, subject to listed exceptions. New account required; university must complete and sign student annex; applicant signs electronically and receives UPO; later fingerprint/original-passport appointment. Do not rely on posted paper application after transition date."
     }
   ]
 }
