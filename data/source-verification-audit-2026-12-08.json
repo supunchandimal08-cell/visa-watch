@@ -2,8 +2,8 @@
   "audit_date": "2026-12-08",
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
   "total_sources": 79,
-  "sources_with_recorded_last_verified": 68,
-  "sources_pending_individual_recheck": 10,
+  "sources_with_recorded_last_verified": 70,
+  "sources_pending_individual_recheck": 8,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
     {
@@ -261,7 +261,9 @@
       "country": "Estonia",
       "name": "Ministry of Foreign Affairs — Long-stay D visa",
       "url": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-long-stay-d-visa",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Estonian MFA D-visa page checked 10 Dec 2026. D visa is national, up to 365 days within 12 consecutive months; apply in person at competent Estonian representation or PPA service point. Study funds table states €880/month for student and €2,100/month for spouse; evidence includes prior three months income, travel medical insurance, purpose-of-stay/study documents, travel booking and legalised/apostilled foreign public documents translated into Estonian or English. Embassy route for Sri Lanka must be confirmed with accredited representation before appointment."
     },
     {
       "country": "Hungary",
@@ -273,7 +275,9 @@
       "country": "Croatia",
       "name": "Ministry of the Interior — Temporary stay of third-country nationals",
       "url": "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-third-countrynationals/281661",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Croatian Ministry of Interior temporary-stay page checked 10 Dec 2026. Study is an eligible temporary-stay purpose. Standard application is through Croatian diplomatic/consular mission; visa-required third-country nationals arriving for undergraduate, graduate or postgraduate university study are an exception and may apply at the competent police administration/station in Croatia. General requirements include purpose, valid passport, sufficient funds, health insurance and security/admissibility checks. Do not assume the in-country exception applies to secondary school or non-university courses."
     },
     {
       "country": "Greece",
