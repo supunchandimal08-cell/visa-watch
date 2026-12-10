@@ -1,8 +1,8 @@
 {
   "audit_date": "2026-12-08",
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
-  "total_sources": 69,
-  "sources_with_recorded_last_verified": 44,
+  "total_sources": 70,
+  "sources_with_recorded_last_verified": 45,
   "sources_pending_individual_recheck": 25,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
@@ -364,6 +364,14 @@
       "verification_status": "verified_2026-12-10",
       "verified_on": "2026-12-10",
       "verification_note": "Official OCMA student page opened 10 Dec 2026; last updated 22 Apr 2022, still states €500/month. Conflicts with updated general table; flag as stale and require written confirmation."
+    },
+    {
+      "country": "Switzerland",
+      "name": "SEM — FAQ: student work alongside university studies",
+      "url": "https://www.sem.admin.ch/en/faq-working",
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official federal SEM FAQ opened and checked 10 Dec 2026. Third-country university/UAS students may be approved by canton to work only after six months, max 15h/week outside holidays, with university confirmation and employer application; not automatic."
     }
   ],
   "sources_verified_in_this_audit": 21,
