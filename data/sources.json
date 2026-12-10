@@ -408,12 +408,13 @@
       "country": "Czechia",
       "name": "Information Portal for Foreigners — Long-term residence for studies",
       "url": "https://ipc.gov.cz/en/visa-and-residence-permit-types/third-country-nationals/long-term-residence-permits/long-term-residence-permit-in-the-czech-republic-for-the-purpose-of-studies/",
-      "note": "Official government or EU country-guidance source. Automated monitoring checks availability and may compare visible page text; any alert is only a prompt for human review, not confirmation of a legal or policy change. Verify the current route, nationality, institution, course, funds, work conditions and application location with the competent national authority before counselling.",
+      "note": "Official Czech IPC study residence page opened 10 Dec 2026. Section 64 eligible study residence categories include accredited university study and specified qualifying preparation/exchange routes; permit generally up to one year and renewable, in certain cases up to two years; valid study residence permits for qualifying full-time accredited study provide free access to labour market. Verify course legal classification.",
       "source_owner": "Czech Ministry of the Interior",
       "jurisdiction": "National — Czechia",
       "category": "Student long-term residence",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Slovenia",
@@ -665,8 +666,9 @@
       "jurisdiction": "National — Czechia",
       "category": "Student visa/residence financial evidence",
       "source_type": "Official government immigration guidance",
-      "note": "Official formula for long-term visa and residence proof of funds; public page still references subsistence minimum effective 1 January 2023, so verify current statutory amount before calculating 2026/27 evidence.",
-      "verification_mode": "Availability/page-text monitoring; manual statutory threshold verification required"
+      "note": "Official Czech IPC proof-of-funds page opened 10 Dec 2026. For long-term visa/residence, formula is 15 × subsistence minimum plus 2 × for every full month after first; current statutory subsistence minimum remains CZK 3,130/month. Qualifying Section 64 study cases may use eligible public-authority/legal-entity undertaking, school coverage of all study costs, or qualifying international grant; any shortfall may need own funds. Calculate exact duration; page's historical effective-date note is old, so cross-check MPSV current table.",
+      "verification_mode": "Availability/page-text monitoring; manual statutory threshold verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Czechia",
@@ -676,8 +678,9 @@
       "jurisdiction": "National — Czechia",
       "category": "Long-term study visa",
       "source_type": "Official government immigration guidance",
-      "note": "Official study long-term visa process, documents, fee and processing time. Confirm Sri Lanka territorial mission instructions and current fee before booking.",
-      "verification_mode": "Availability/page-text monitoring; manual case-specific verification required"
+      "note": "Official Czech IPC long-term study visa page opened 10 Dec 2026. Long-term study visa covers stays over 90 days, valid up to one year; fee CZK 2,500 and normal processing 60 days, subject to suspension/additional-document requests. Check exact Section 64 eligibility and consular appointment before lodging.",
+      "verification_mode": "Availability/page-text monitoring; manual case-specific verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Czechia",
@@ -687,8 +690,9 @@
       "jurisdiction": "National — Czechia",
       "category": "Statutory subsistence minimum used in student financial evidence formula",
       "source_type": "Official government statutory threshold guidance",
-      "note": "Updated 1 October 2026; lists subsistence minimum CZK 3,130/month. Pair with Ministry of Interior study-funds formula; calculate using intended stay dates and verify current law at filing.",
-      "verification_mode": "Availability/page-text monitoring; manual statutory and case-specific verification required"
+      "note": "Official Czech Ministry of Labour and Social Affairs page opened 10 Dec 2026; last updated 1 Oct 2026. From 1 Oct 2026 the existential/subsistence minimum remains CZK 3,130/month; living minimum is separate and not interchangeable. This supports the CZK 3,130 value used in the IPC immigration funds formula.",
+      "verification_mode": "Availability/page-text monitoring; manual statutory and case-specific verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "UAE / Dubai",
@@ -917,6 +921,18 @@
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
       "last_verified": "2026-12-10",
       "note": "Official Belgian Royal Decree of 12 Jan 2026, published 26 Jan 2026, opened and checked 10 Dec 2026. Inserts Article 100/1 setting baseline minimum student subsistence at €1,050/month indexed annually on 15 February by prior January CPI, rounded up; old 1983 decree repealed. For academic year 2026/27, current university/institution guidance states €1,062 net/month. Use €1,062/month for 2026/27, not old €835/€1,050 baseline, and recheck index for each academic year. Tuition and any separately required return travel/accommodation costs are additional."
+    },
+    {
+      "country": "Czechia",
+      "name": "IPC — Graduate job-seeking residence permit",
+      "url": "https://ipc.gov.cz/en/visa-and-residence-permit-types/third-country-nationals/long-term-residence-permits/long-term-residence-permit-for-the-purpose-of-seeking-employment-or-starting-a-business/",
+      "source_owner": "Ministry of the Interior / Information Portal for Foreigners",
+      "jurisdiction": "National — Czechia",
+      "category": "Student visa, residence and work rights",
+      "source_type": "Official government guidance",
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10",
+      "note": "Official Czech IPC graduate job-seeking residence page opened 10 Dec 2026. Eligible holders of a study long-term residence permit who complete a university-accredited programme may apply for a long-term residence permit to seek employment/start a business; it is non-extendable, with free labour-market access after grant. Check validity and filing deadline on the detailed application page for the case."
     }
   ]
 }
