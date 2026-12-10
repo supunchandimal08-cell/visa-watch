@@ -803,6 +803,18 @@
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
       "last_verified": "2026-12-10",
       "note": "Official OCMA student-specific page opened and checked 10 Dec 2026; page last updated 22 Apr 2022 and still states €500/month. It conflicts with OCMA's general subsistence page updated 16 Mar 2026 listing €780/month for non-special categories. Treat €500 as stale and do not treat €780 as confirmed universal student threshold; obtain written OCMA/Embassy confirmation."
+    },
+    {
+      "country": "Switzerland",
+      "name": "SEM — FAQ: student work alongside university studies",
+      "url": "https://www.sem.admin.ch/en/faq-working",
+      "source_owner": "State Secretariat for Migration (SEM), Swiss Confederation",
+      "jurisdiction": "Federal — Switzerland; cantonal authorisation applies",
+      "category": "Student work rights",
+      "source_type": "Official federal government guidance",
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10",
+      "note": "Official SEM FAQ opened and checked 10 Dec 2026. For third-country students at a university/UAS, cantonal authorities may approve work no earlier than six months after course start, max 15 hours/week outside holidays, subject to university confirmation of compatibility and employer application. This is discretionary, not an automatic work right."
     }
   ]
 }
