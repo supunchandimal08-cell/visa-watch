@@ -522,7 +522,8 @@
       "jurisdiction": "National — Estonia",
       "category": "Long-stay study visa",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Hungary",
@@ -544,7 +545,8 @@
       "jurisdiction": "National — Croatia",
       "category": "Student temporary stay",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Greece",
