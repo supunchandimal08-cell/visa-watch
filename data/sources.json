@@ -984,6 +984,30 @@
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
       "last_verified": "2026-12-10"
+    },
+    {
+      "country": "Lithuania",
+      "name": "Migration Department — 1 November 2026 study TRP application procedure change",
+      "url": "https://migracija.lrv.lt/lt/naujienos/keiciasi-prasymu-isduoti-leidima-laikinai-gyventi-darbo-ir-studiju-pagrindais-priemimo-tvarka-QJL/",
+      "note": "Official Migration Department notice on the 1 Nov 2026 change to where first-cycle bachelor study TRP applications can be lodged from inside Lithuania. The notice is in Lithuanian; use official translation and check the applicant's exact legal status and authorised VFS route.",
+      "source_owner": "Lithuanian Migration Department",
+      "jurisdiction": "National — Lithuania",
+      "category": "Study TRP application channel changes",
+      "source_type": "Official government announcement",
+      "verification_mode": "Manual review required; check current application route before filing",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "country": "Slovakia",
+      "name": "IOM Slovakia — 15 July 2026 amendments and 90-day study decision period",
+      "url": "https://mic.iom.sk/en/news/981-changes-in-the-amendment-to-the-foreigners-residence-act.html",
+      "note": "IOM Migration Information Centre Slovakia, update 13 Aug 2026. Explains Act amendment effective 15 Jul 2026, including 90-day decision period for study temporary-residence applications and subsistence minimum update. Cross-check legislation and current MZV guidance.",
+      "source_owner": "IOM Migration Information Centre Slovakia",
+      "jurisdiction": "National — Slovakia",
+      "category": "Study residence processing time and legislative changes",
+      "source_type": "Officially supported migration information centre guidance",
+      "verification_mode": "Manual review required; verify with Ministry/Foreign Police",
+      "last_verified": "2026-12-10"
     }
   ]
 }
