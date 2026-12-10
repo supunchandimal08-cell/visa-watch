@@ -1,9 +1,9 @@
 {
   "audit_date": "2026-12-08",
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
-  "total_sources": 70,
-  "sources_with_recorded_last_verified": 45,
-  "sources_pending_individual_recheck": 24,
+  "total_sources": 75,
+  "sources_with_recorded_last_verified": 52,
+  "sources_pending_individual_recheck": 22,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
     {
@@ -151,7 +151,9 @@
       "country": "Poland",
       "name": "MOS — Temporary residence permit for studies",
       "url": "https://mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Polish Office for Foreigners MOS study-permit page opened and checked 10 Dec 2026. Confirms full-time higher education/doctoral study at approved institution, lawful stay at filing, proof of tuition payment, health insurance and funds. Living means after deducting actual housing: PLN 1,010/month for applicant without dependants, or PLN 823/month for applicant and each dependant; add actual accommodation, return travel and tuition separately. Application via MOS electronic portal, university annex must be completed/signed before applicant submission."
     },
     {
       "country": "Norway",
@@ -217,7 +219,9 @@
       "country": "Iceland",
       "name": "Island.is — Residence permit for students",
       "url": "https://island.is/en/residence-permit-students",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official student permit application page opened 10 Dec 2026. Confirms full-time eligible study, paper submission, 1 May/1 Oct receipt deadlines, ISK70,000 fee and post-approval entry-visa handling."
     },
     {
       "country": "Liechtenstein",
@@ -390,6 +394,46 @@
       "verification_status": "verified_2026-12-10",
       "verified_on": "2026-12-10",
       "verification_note": "Official Act PDF opened and checked 10 Dec 2026. Article 38: third-country nationals admitted as full-time students in Bulgarian higher education may work short-term up to 20 hours/week during academic year and during official university recesses; employer must register employment with Employment Agency within 7 days of start. Do not describe as job guarantee."
+    },
+    {
+      "country": "Poland",
+      "name": "Study.gov.pl — Temporary residence permit for studies and e-MOS transition",
+      "url": "https://study.gov.pl/visa-application",
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Study.gov.pl page opened and checked 10 Dec 2026. Confirms electronic MOS applications for study temporary residence permits from 27 Apr 2026, university digital annex, applicant electronic signature, UPO acknowledgement, biometric/original-passport summons, PLN 340 stamp duty and PLN 100 standard card fee (PLN 50 reduction may apply). First study permit normally 15 months, subject to exceptions."
+    },
+    {
+      "country": "Poland",
+      "name": "MOS — Study and Science Q&A (funds, fees, work and student status)",
+      "url": "https://www.mos.cudzoziemcy.gov.pl/en/question-and-answer-database/study-and-science/",
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official MOS Q&A opened and checked 10 Dec 2026. Confirms PLN 1,010/month applicant or PLN 823/month applicant plus each dependant after deducting actual housing, return travel amount PLN 2,500 for countries outside neighbouring/EU group, PLN 340 stamp duty, right to work without separate permit after obtaining study residence permit, and written notice within 15 working days after ceasing studies."
+    },
+    {
+      "country": "Iceland",
+      "name": "Directorate of Immigration — 2026 student residence and work rule amendments",
+      "url": "https://island.is/en/o/directorate-of-immigration/news/new-residence-and-work-permit-rules-take-effect",
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Directorate announcement dated 8 Jul 2026 opened and checked 10 Dec 2026. From 2026 amendments: student permit renewals require satisfactory progress (normally 75% of full-time course load each academic year); students may work up to 60% of full-time without separate work permit, scheduled academic breaks may allow full-time work; eligible university graduates may renew student permit for up to 18 months to seek specialist employment; family reunification restricted to full-time university degree students."
+    },
+    {
+      "country": "Iceland",
+      "name": "Directorate of Immigration — Student permit holders no longer need separate work permits",
+      "url": "https://island.is/en/o/directorate-of-immigration/news/student-residence-permits-work-permits-no-longer-required",
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Directorate announcement dated 29 Jun 2026 opened and checked 10 Dec 2026. Valid student residence permit holders may work as employees up to 60% of full-time, full-time between academic terms; self-employment prohibited. First-time applicants may not work until permit issued. Employment information required at renewal."
+    },
+    {
+      "country": "Iceland",
+      "name": "Ísland.is — Student residence rights and obligations",
+      "url": "https://island.is/en/residence-permit-students/residence-rights",
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Ísland.is rights page opened and checked 10 Dec 2026. Confirms permit up to one year and renewable, 60% employee work limit, full-time work during scheduled academic breaks, combined cap across employers, work reporting at renewal, family reunification limited to full-time university degree students, and employment-seeking route after degree."
     }
   ],
   "sources_verified_in_this_audit": 21,
