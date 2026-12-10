@@ -1,8 +1,8 @@
 {
   "audit_date": "2026-12-08",
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
-  "total_sources": 70,
-  "sources_with_recorded_last_verified": 45,
+  "total_sources": 68,
+  "sources_with_recorded_last_verified": 43,
   "sources_pending_individual_recheck": 25,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
