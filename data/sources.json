@@ -384,12 +384,13 @@
       "country": "Malta",
       "name": "Identità — Study, research, trainees and volunteers",
       "url": "https://identita.gov.mt/expatriates-unit-main-page/noneu-nationals/non-employment-permits/study-research-trainees-volunteers-interns/",
-      "note": "Official government or EU country-guidance source. Automated monitoring checks availability and may compare visible page text; any alert is only a prompt for human review, not confirmation of a legal or policy change. Verify the current route, nationality, institution, course, funds, work conditions and application location with the competent national authority before counselling.",
+      "note": "Official Identità study residence page opened 10 Dec 2026. Standard higher-education route: third-country nationals accepted full-time by licensed institution, generally MQF Level 5 and MQRIC-recognised; submit through Expatriates Portal in Malta; €50 fee; travel document at least 6 months validity; University of Malta, MCAST and ITS listed as health-insurance exemptions.",
       "source_owner": "Identità Malta",
       "jurisdiction": "National — Malta",
       "category": "Student residence permit",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Cyprus",
@@ -603,9 +604,9 @@
       "jurisdiction": "National — Malta",
       "category": "Student residence eligibility and financial evidence",
       "source_type": "Official government immigration guidance",
-      "note": "Official FAQ on eligible course level, study residence applications, 60% national equivalised income threshold, insurance and post-study route. Confirm case-specific amounts and current checklist.",
+      "note": "Official Identità Study FAQ opened 10 Dec 2026. Student residence proof: previous 3 months bank statements or transfer receipts; funds at least 60% of national equivalised income threshold by household size, pro-rated for shorter course; exact amount cannot be confirmed in advance and is assessed individually.",
       "verification_mode": "Availability/page-text monitoring; manual legal and case-specific verification required",
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Malta",
@@ -627,8 +628,9 @@
       "jurisdiction": "National — Malta",
       "category": "Student national visa documents and financial evidence",
       "source_type": "Official government checklist (PDF)",
-      "note": "Checklist for student national visas, including passport validity, course details, bank evidence, 75% national minimum wage per study month and insurance. Verify the latest version before application.",
-      "verification_mode": "Availability-only automated check; manual PDF version and checklist verification required"
+      "note": "Official Identità Central Visa Unit student D-visa checklist opened 10 Dec 2026. Lists passport validity 10 months, VFS appointment, 9-week lead time, previous 3 months bank statements and funds at least 75% national minimum wage for every study month, sponsor evidence and international bank card; insurance minimum €30,000 for visa travel insurance.",
+      "verification_mode": "Availability-only automated check; manual PDF version and checklist verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Malta",
@@ -638,8 +640,9 @@
       "jurisdiction": "National — Malta",
       "category": "Study residence permit documents and work conditions",
       "source_type": "Official government checklist (PDF)",
-      "note": "Official residence-permit checklist including financial evidence based on 60% of national equivalised income threshold, insurance and printed student work condition. Published checklist states 15 hours/week; compare with current FAQ and written permit/licence.",
-      "verification_mode": "Availability-only automated check; manual PDF version and condition verification required"
+      "note": "Official Identità Form N.01 opened 10 Dec 2026. Checklist indicates 15 hours/week student work condition, conflicting with current Identità FAQ and employment page stating 20 hours/week; retain Needs review and follow exact issued permit/licence until written confirmation.",
+      "verification_mode": "Availability-only automated check; manual PDF version and condition verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Austria",
@@ -889,6 +892,18 @@
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
       "last_verified": "2026-12-10",
       "note": "Official gov.pl Office for Foreigners page opened and checked 10 Dec 2026. MOS 2.0 launched 27 Apr 2026; temporary, permanent and EU long-term residence applications are submitted exclusively electronically, subject to listed exceptions. New account required; university must complete and sign student annex; applicant signs electronically and receives UPO; later fingerprint/original-passport appointment. Do not rely on posted paper application after transition date."
+    },
+    {
+      "country": "Malta",
+      "name": "Identità — Visa FAQ (study D visa duration and lead time)",
+      "url": "https://identita.gov.mt/frequently-asked-questions/visa/",
+      "source_owner": "Identità Malta / Central Visa Unit",
+      "jurisdiction": "National — Malta",
+      "category": "Student visa, residence and work conditions",
+      "source_type": "Official government guidance or checklist",
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10",
+      "note": "Official Identità Visa FAQ opened 10 Dec 2026. Non-EU nationals studying 105 days or more need study D visa before travel; application at least 8 weeks before course start and no earlier than 6 months. This differs from Student National Visa checklist's 9-week lead time and >90-day title; page flags discrepancy and recommends stricter 9-week planning buffer."
     }
   ]
 }
