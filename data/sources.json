@@ -454,7 +454,9 @@
       "jurisdiction": "National — Luxembourg",
       "category": "Student residence authorisation",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10",
+      "verification_note": "Official Guichet.lu page opened and checked on 10 Dec 2026; page last updated 1 Oct 2026. Third-country students need prior Visa D approval, then commune arrival declaration, medical check and student residence permit before D visa expiry. Full-time higher-education admission; funds at least 80% of current REVIS plus return travel; evidence includes grant/loan, student bank certificate, documented parental support, qualifying Luxembourg guarantor, material benefits or work contract up to 15h/week. Decision normally within 60 days for complete file; Visa D valid 6 months. Student work averages max 15h/week per month outside study time; school holidays and specified doctoral research/University assistant roles exempt. Confirm Sri Lanka lodging route separately."
     },
     {
       "country": "Iceland",
