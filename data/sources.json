@@ -765,6 +765,18 @@
       "verification_mode": "Availability monitoring plus manual review; not transferable to other cantons",
       "last_verified": "2026-12-08",
       "note": "Geneva page updated 2 December 2026. Use only as a Geneva example; the competent canton determines funds, documents, residence and work authorisation."
+    },
+    {
+      "country": "Luxembourg",
+      "name": "Guichet.lu — First residence permit after arrival (third-country nationals)",
+      "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/luxembourg/premier-titre-sejour.html",
+      "source_owner": "Luxembourg Government public services portal",
+      "jurisdiction": "National — Luxembourg",
+      "category": "Post-arrival student residence permit",
+      "source_type": "Official government guidance",
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10",
+      "note": "Official Guichet.lu post-arrival page opened and checked on 10 Dec 2026; page last updated 1 Oct 2026. After entry with Visa D, third-country national must declare arrival at commune within 3 days, complete medical and TB screening as soon as possible, then apply for first residence card no later than 3 months before Visa D expiry. After approval, pay €80 and attend biometrics; card normally available one week later. Current page is in French; use official translation and confirm local arrangements."
     }
   ]
 }
