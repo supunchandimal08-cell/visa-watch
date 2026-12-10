@@ -2,8 +2,8 @@
   "audit_date": "2026-12-08",
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
   "total_sources": 66,
-  "sources_with_recorded_last_verified": 18,
-  "sources_pending_individual_recheck": 27,
+  "sources_with_recorded_last_verified": 40,
+  "sources_pending_individual_recheck": 26,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
     {
@@ -207,7 +207,9 @@
       "country": "Luxembourg",
       "name": "Guichet.lu — Third-country national student",
       "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/non-luxembourg/immigration/pays-tiers/etudiant/etudiant-pays-tiers.html",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Guichet.lu page opened and checked on 10 Dec 2026; page last updated 1 Oct 2026. Third-country students need prior Visa D approval, then commune arrival declaration, medical check and student residence permit before D visa expiry. Full-time higher-education admission; funds at least 80% of current REVIS plus return travel; evidence includes grant/loan, student bank certificate, documented parental support, qualifying Luxembourg guarantor, material benefits or work contract up to 15h/week. Decision normally within 60 days for complete file; Visa D valid 6 months. Student work averages max 15h/week per month outside study time; school holidays and specified doctoral research/University assistant roles exempt. Confirm Sri Lanka lodging route separately."
     },
     {
       "country": "Iceland",
