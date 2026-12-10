@@ -489,7 +489,9 @@
       "jurisdiction": "National — Latvia",
       "category": "Student residence permit",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10",
+      "verification_note": "OCMA residence permit overview opened and checked on 10 Dec 2026; last updated 2 Dec 2025. It defines when residence permits are required and links to document submission, invitations, fees and subsistence. This overview does not settle the current student-specific financial threshold; see the separately audited general subsistence and stale student pages."
     },
     {
       "country": "Lithuania",
@@ -777,6 +779,30 @@
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
       "last_verified": "2026-12-10",
       "note": "Official Guichet.lu post-arrival page opened and checked on 10 Dec 2026; page last updated 1 Oct 2026. After entry with Visa D, third-country national must declare arrival at commune within 3 days, complete medical and TB screening as soon as possible, then apply for first residence card no later than 3 months before Visa D expiry. After approval, pay €80 and attend biometrics; card normally available one week later. Current page is in French; use official translation and confirm local arrangements."
+    },
+    {
+      "country": "Latvia",
+      "name": "OCMA — Necessary subsistence (general residence-permit amounts)",
+      "url": "https://www.pmlp.gov.lv/en/necessary-subsistence-0",
+      "source_owner": "Office of Citizenship and Migration Affairs (OCMA)",
+      "jurisdiction": "National — Latvia",
+      "category": "Financial means for residence permits",
+      "source_type": "Official government guidance",
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10",
+      "note": "Official OCMA necessary-subsistence page opened and checked 10 Dec 2026; updated 16 Mar 2026. From 1 Apr 2026 it lists €780/month for cases not assigned a special category. This is a general table, not confirmation that €780 is the universal student threshold."
+    },
+    {
+      "country": "Latvia",
+      "name": "OCMA — Studies (student-specific subsistence page; stale)",
+      "url": "https://www.pmlp.gov.lv/en/studies",
+      "source_owner": "Office of Citizenship and Migration Affairs (OCMA)",
+      "jurisdiction": "National — Latvia",
+      "category": "Student residence permit documents",
+      "source_type": "Official government guidance — stale page flagged",
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10",
+      "note": "Official OCMA student-specific page opened and checked 10 Dec 2026; page last updated 22 Apr 2022 and still states €500/month. It conflicts with OCMA's general subsistence page updated 16 Mar 2026 listing €780/month for non-special categories. Treat €500 as stale and do not treat €780 as confirmed universal student threshold; obtain written OCMA/Embassy confirmation."
     }
   ]
 }
