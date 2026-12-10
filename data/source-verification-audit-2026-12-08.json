@@ -1,8 +1,8 @@
 {
   "audit_date": "2026-12-08",
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
-  "total_sources": 66,
-  "sources_with_recorded_last_verified": 40,
+  "total_sources": 67,
+  "sources_with_recorded_last_verified": 41,
   "sources_pending_individual_recheck": 26,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
@@ -338,6 +338,14 @@
       "name": "Ministry of Labour and Social Affairs — Living and Subsistence Minimum",
       "url": "https://mpsv.gov.cz/en/living-and-subsistence-minimum",
       "verification_status": "pending_individual_recheck"
+    },
+    {
+      "country": "Luxembourg",
+      "name": "Guichet.lu — First residence permit after arrival (third-country nationals)",
+      "url": "https://guichet.public.lu/en/citoyens/immigration/vivre/luxembourg/premier-titre-sejour.html",
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Guichet.lu post-arrival page opened and checked on 10 Dec 2026; page last updated 1 Oct 2026. Arrival declaration within 3 days; medical and TB screening; first residence card application no later than 3 months before Visa D expiry; €80 fee after approval and biometric appointment; card normally available one week after biometrics."
     }
   ],
   "sources_verified_in_this_audit": 21,
