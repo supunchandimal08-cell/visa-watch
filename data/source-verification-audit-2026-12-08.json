@@ -2,8 +2,8 @@
   "audit_date": "2026-12-08",
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
   "total_sources": 79,
-  "sources_with_recorded_last_verified": 70,
-  "sources_pending_individual_recheck": 8,
+  "sources_with_recorded_last_verified": 74,
+  "sources_pending_individual_recheck": 4,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
     {
@@ -241,7 +241,9 @@
       "country": "Liechtenstein",
       "name": "Migration and Passport Office — Short-stay permit for study",
       "url": "https://www.llv.li/en/national-administration/migration-and-passport-office/residence-in-liechtenstein-without-employment/short-stay-permit-for-study-education-l-",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Liechtenstein Migration and Passport Office study/training L permit page checked 10 Dec 2026. Applies to study/training, maximum 12 months, application must be complete at least 14 days before training starts. Non-EEA/non-Swiss students at University of Liechtenstein may work up to 35% of study load only where work is related to studies and authorised. Do not generalise to all providers or all nationalities."
     },
     {
       "country": "Latvia",
@@ -269,7 +271,9 @@
       "country": "Hungary",
       "name": "European Commission — Student residence information for Hungary",
       "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-hungary_en",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "European Commission EU Immigration Portal Hungary student page checked 10 Dec 2026; page dated 18 Sep 2025. Requires admission/full-time or eligible preparatory course, language, accommodation, sufficient funds, insurance and valid travel document. Page lists fees HUF 39,000 in-person in Hungary / HUF 24,000 via Enter Hungary; employment up to 30 hours/week during study and full-time up to 90 days outside study; graduate job-seeking/business permit may be available. Because page is dated 2025, confirm fee and procedural details with current Hungarian authority before filing."
     },
     {
       "country": "Croatia",
@@ -283,13 +287,17 @@
       "country": "Greece",
       "name": "European Commission — Student residence information for Greece",
       "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-greece_en",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "European Commission EU Immigration Portal Greece student page checked 10 Dec 2026; page dated 1 Apr 2025. Confirms higher-education admission, sufficient funds, enrolment-fee evidence where applicable; student residence permit generally one year renewable, with multi-year option subject to documents; listed €150 annual fee; part-time work allowed; after studies the page says return home and submit a fresh application. Since the source is dated 2025, verify current fees, permitted work limits and filing procedure with Greek authorities before advising."
     },
     {
       "country": "Türkiye",
       "name": "Presidency of Migration Management — Student residence permit types",
       "url": "https://en.goc.gov.tr/residence-permit-types",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Turkish Presidency of Migration Management residence-permit types page checked 10 Dec 2026. Student permit covers eligible primary/secondary students without family permit and associate, undergraduate, graduate, postgraduate, TUS/DUS programmes; permit duration tied to course. Higher-education students need a separate work permit; associate/undergraduate work right starts after first year. Check current Ministry of Labour rules and local Migration Directorate requirements; do not imply student residence alone authorises employment."
     },
     {
       "country": "Türkiye",
