@@ -791,6 +791,30 @@
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
       "last_verified": "2026-12-10",
       "note": "Official OCMA student residence page opened and checked 10 Dec 2026; last updated 21 Feb 2023. It lists required subsistence €620/month for the student and €150/month for an accompanying minor, alongside passport, application, photo, criminal-record certificate where relevant, state fee and study agreement. Because this page is older than the general subsistence table updated 16 Mar 2026, confirm the current student-specific figure in writing with OCMA/Embassy before quoting."
+    },
+    {
+      "country": "Bulgaria",
+      "name": "Council of Ministers — Decree No. 243/13 November 2025 (2026 minimum wage)",
+      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=238961",
+      "source_owner": "Council of Ministers / State Gazette of the Republic of Bulgaria",
+      "jurisdiction": "National — Bulgaria",
+      "category": "2026 minimum wage benchmark",
+      "source_type": "Official State Gazette legal act",
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10",
+      "note": "Official State Gazette Decree No. 243/13 Nov 2025 opened and checked 10 Dec 2026. From 1 Jan 2026, minimum monthly wage is BGN 1,213 / €620.20 for a full working month. Used as statutory reference for the minimum means provision in Foreigners Act Article 24c; check statutory exceptions and actual residence period."
+    },
+    {
+      "country": "Bulgaria",
+      "name": "Ministry of Labour and Social Policy — Labour Migration and Labour Mobility Act (Article 38)",
+      "url": "https://mlsp.government.bg/uploads/19/zaetost/labour-migration-and-labour-mobility-act.pdf",
+      "source_owner": "Ministry of Labour and Social Policy of Bulgaria",
+      "jurisdiction": "National — Bulgaria",
+      "category": "Student employment rights",
+      "source_type": "Official legislation",
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10",
+      "note": "Official Act PDF opened and checked 10 Dec 2026. Article 38: third-country nationals admitted as full-time students in Bulgarian higher education may work short-term up to 20 hours/week during academic year and during official university recesses; employer must register employment with Employment Agency within 7 days of start. Do not describe as job guarantee."
     }
   ]
 }
