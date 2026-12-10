@@ -1,8 +1,8 @@
 {
   "audit_date": "2026-12-08",
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
-  "total_sources": 75,
-  "sources_with_recorded_last_verified": 52,
+  "total_sources": 76,
+  "sources_with_recorded_last_verified": 53,
   "sources_pending_individual_recheck": 22,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
@@ -434,6 +434,14 @@
       "verification_status": "verified_2026-12-10",
       "verified_on": "2026-12-10",
       "verification_note": "Official Ísland.is rights page opened and checked 10 Dec 2026. Confirms permit up to one year and renewable, 60% employee work limit, full-time work during scheduled academic breaks, combined cap across employers, work reporting at renewal, family reunification limited to full-time university degree students, and employment-seeking route after degree."
+    },
+    {
+      "country": "Poland",
+      "name": "Office for Foreigners — Basic information about MOS 2.0",
+      "url": "https://www.gov.pl/web/udsc-en/basic-information-about-the-mos-system",
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official gov.pl Office for Foreigners page opened and checked 10 Dec 2026. MOS 2.0 launched 27 Apr 2026; temporary, permanent and EU long-term residence applications are submitted exclusively electronically, subject to listed exceptions. New account required; university must complete and sign student annex; applicant signs electronically and receives UPO; later fingerprint/original-passport appointment. Do not rely on posted paper application after transition date."
     }
   ],
   "sources_verified_in_this_audit": 21,
