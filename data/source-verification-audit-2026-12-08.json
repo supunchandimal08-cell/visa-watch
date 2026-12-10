@@ -1,9 +1,9 @@
 {
   "audit_date": "2026-12-08",
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
-  "total_sources": 76,
-  "sources_with_recorded_last_verified": 53,
-  "sources_pending_individual_recheck": 22,
+  "total_sources": 77,
+  "sources_with_recorded_last_verified": 57,
+  "sources_pending_individual_recheck": 19,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
     {
@@ -173,7 +173,9 @@
       "country": "Malta",
       "name": "Identità — Study, research, trainees and volunteers",
       "url": "https://identita.gov.mt/expatriates-unit-main-page/noneu-nationals/non-employment-permits/study-research-trainees-volunteers-interns/",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Identità study residence page opened 10 Dec 2026. Standard higher-education route: third-country nationals accepted full-time by licensed institution, generally MQF Level 5 and MQRIC-recognised; submit through Expatriates Portal in Malta; €50 fee; travel document at least 6 months validity; University of Malta, MCAST and ITS listed as health-insurance exemptions."
     },
     {
       "country": "Cyprus",
@@ -297,9 +299,9 @@
       "country": "Malta",
       "name": "Identità — Study FAQ: residence funds, insurance and eligibility",
       "url": "https://identita.gov.mt/frequently-asked-questions/expatriates/non-eu-non-employment/study/",
-      "verification_status": "verified_2026-12-09",
-      "verified_on": "2026-12-09",
-      "verification_note": "Identità study FAQ page checked. Standard study residence generally requires full-time MFHEA-licensed and MQRIC-recognised course, generally MQF Level 5+; national D visa before travel for visa-required applicants; residence financial test described as 60% of national equivalised income threshold pro-rated by household/course duration. FAQ states 20 hours/week only under specified student work rules, while published Form N.01 checklist and other Identità pages have differing wording; retain Needs review and follow actual permit/Jobsplus authorisation."
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Identità Study FAQ opened 10 Dec 2026. Student residence proof: previous 3 months bank statements or transfer receipts; funds at least 60% of national equivalised income threshold by household size, pro-rated for shorter course; exact amount cannot be confirmed in advance and is assessed individually."
     },
     {
       "country": "Malta",
@@ -313,13 +315,17 @@
       "country": "Malta",
       "name": "Identità — Student National D-visa document checklist",
       "url": "https://identita.gov.mt/wp-content/uploads/2025/08/03a.-List-of-Required-Documents-Student_National_Visa.pdf",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Identità Central Visa Unit student D-visa checklist opened 10 Dec 2026. Lists passport validity 10 months, VFS appointment, 9-week lead time, previous 3 months bank statements and funds at least 75% national minimum wage for every study month, sponsor evidence and international bank card; insurance minimum €30,000 for visa travel insurance."
     },
     {
       "country": "Malta",
       "name": "Identità — Form N.01 study residence application checklist",
       "url": "https://identita.gov.mt/wp-content/uploads/2025/09/FORM-N.01.pdf",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Identità Form N.01 opened 10 Dec 2026. Checklist indicates 15 hours/week student work condition, conflicting with current Identità FAQ and employment page stating 20 hours/week; retain Needs review and follow exact issued permit/licence until written confirmation."
     },
     {
       "country": "Austria",
@@ -442,6 +448,14 @@
       "verification_status": "verified_2026-12-10",
       "verified_on": "2026-12-10",
       "verification_note": "Official gov.pl Office for Foreigners page opened and checked 10 Dec 2026. MOS 2.0 launched 27 Apr 2026; temporary, permanent and EU long-term residence applications are submitted exclusively electronically, subject to listed exceptions. New account required; university must complete and sign student annex; applicant signs electronically and receives UPO; later fingerprint/original-passport appointment. Do not rely on posted paper application after transition date."
+    },
+    {
+      "country": "Malta",
+      "name": "Identità — Visa FAQ (study D visa duration and lead time)",
+      "url": "https://identita.gov.mt/frequently-asked-questions/visa/",
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Identità Visa FAQ opened 10 Dec 2026. Non-EU nationals studying 105 days or more need study D visa before travel; application at least 8 weeks before course start and no earlier than 6 months. This differs from Student National Visa checklist's 9-week lead time and >90-day title; page flags discrepancy and recommends stricter 9-week planning buffer."
     }
   ],
   "sources_verified_in_this_audit": 21,
