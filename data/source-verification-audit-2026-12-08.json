@@ -1,9 +1,9 @@
 {
   "audit_date": "2026-12-08",
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
-  "total_sources": 79,
-  "sources_with_recorded_last_verified": 77,
-  "sources_pending_individual_recheck": 2,
+  "total_sources": 82,
+  "sources_with_recorded_last_verified": 82,
+  "sources_pending_individual_recheck": 0,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
     {
@@ -258,7 +258,9 @@
       "country": "Lithuania",
       "name": "Migration Department — Official information",
       "url": "https://migracija.lrv.lt/en/",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Migration Department official fee schedule checked: study TRP application processing EUR 80; separate card personalisation fee applies. EU Immigration Portal student page checked as a cross-reference but dated 1 Apr 2025; 2026 Migration Department changes govern. Funds formula 0.5 minimum wage/month is reflected in official legal/immigration documentation; 2026 MMA €1,153 gives indicative €576.50/month, but confirm MIGRIS checklist for exact case. New 1 Nov 2026 application channel restrictions for certain first-cycle bachelor applicants are described by Migration Department explanatory material; Sri Lankan applicants must check the authorised VFS route and appointment country."
     },
     {
       "country": "Estonia",
@@ -312,7 +314,9 @@
       "country": "Slovakia",
       "name": "Ministry of Interior — Foreigners agenda and residence procedures",
       "url": "https://www.minv.sk/?cudzinecka-agenda",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Rechecked against Slovak MZV study residence guidance updated 15 Aug 2026 and IOM Slovakia study guidance updated 22 Jul 2026. Section 24 study TRP, max six years, current documents and 90-day decision period after 15 Jul 2026 amendment; old Ministry of Interior page last modified Aug 2025 shows stale 30-day decision period and should not be used for timing."
     },
     {
       "country": "Cyprus",
