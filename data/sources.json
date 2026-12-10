@@ -487,7 +487,8 @@
       "jurisdiction": "National — Liechtenstein",
       "category": "Student residence permission",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Latvia",
@@ -534,7 +535,8 @@
       "jurisdiction": "EU portal — Hungary country guidance",
       "category": "Student visa and residence permit country guidance",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual national-authority verification required"
+      "verification_mode": "Automated availability/page-text detection; manual national-authority verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Croatia",
@@ -557,7 +559,8 @@
       "jurisdiction": "EU portal — Greece country guidance",
       "category": "Student national visa and residence",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Türkiye",
@@ -568,7 +571,8 @@
       "jurisdiction": "National — Türkiye",
       "category": "Student residence permit",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Türkiye",
