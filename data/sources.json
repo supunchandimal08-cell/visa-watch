@@ -509,12 +509,13 @@
       "country": "Lithuania",
       "name": "Migration Department — Official information",
       "url": "https://migracija.lrv.lt/en/",
-      "note": "Official government or EU country-guidance source. Automated monitoring checks availability and may compare visible page text; any alert is only a prompt for human review, not confirmation of a legal or policy change. Verify the current route, nationality, institution, course, funds, work conditions and application location with the competent national authority before counselling.",
+      "note": "Official government or EU country-guidance source. Automated monitoring checks availability and may compare visible page text; any alert is only a prompt for human review, not confirmation of a legal or policy change. Verify the current route, nationality, institution, course, funds, work conditions and application location with the competent national authority before counselling. Individual study-route details checked against the Migration Department's official residence-permit fee page and current MIGRIS guidance; see linked country-specific sources. The root landing page alone is not a complete student checklist.",
       "source_owner": "Lithuanian Migration Department",
       "jurisdiction": "National — Lithuania",
       "category": "Student residence and migration procedures",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Estonia",
@@ -592,12 +593,13 @@
       "country": "Slovakia",
       "name": "Ministry of Interior — Foreigners agenda and residence procedures",
       "url": "https://www.minv.sk/?cudzinecka-agenda",
-      "note": "Official Ministry of Interior information on residence procedures for third-country nationals. Page content may be Slovak-language; use a qualified translation and confirm current student-residence requirements directly with the Foreign Police before advising.",
+      "note": "Official Ministry of Interior information on residence procedures for third-country nationals. Page content may be Slovak-language; use a qualified translation and confirm current student-residence requirements directly with the Foreign Police before advising. Rechecked against the current MZV residence-of-foreign-nationals study page updated 15 Aug 2026; legacy page may retain older 30-day processing text. Current 2026 study application decision period is 90 days.",
       "source_owner": "Ministry of Interior of the Slovak Republic",
       "jurisdiction": "National — Slovakia",
       "category": "Third-country national residence procedures, including study",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Cyprus",
@@ -946,6 +948,42 @@
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
       "last_verified": "2026-12-10",
       "note": "Official Czech IPC graduate job-seeking residence page opened 10 Dec 2026. Eligible holders of a study long-term residence permit who complete a university-accredited programme may apply for a long-term residence permit to seek employment/start a business; it is non-extendable, with free labour-market access after grant. Check validity and filing deadline on the detailed application page for the case."
+    },
+    {
+      "country": "Lithuania",
+      "name": "Migration Department — Study TRP fees and exemptions",
+      "url": "https://migracija.lrv.lt/en/services/state-fees-for-services/residence-permits/",
+      "note": "Official Migration Department fee schedule checked 10 Dec 2026. Lists study TRP application processing at EUR 80 and a separate personalisation fee; confirm the exact fee category and any exemption before payment.",
+      "source_owner": "Lithuanian Migration Department",
+      "jurisdiction": "National — Lithuania",
+      "category": "Student temporary residence permit fees",
+      "source_type": "Official government fee schedule",
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "country": "Lithuania",
+      "name": "European Commission — Student in Lithuania",
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-lithuania_en",
+      "note": "European Commission EU Immigration Portal student guidance, page dated 1 Apr 2025, checked 10 Dec 2026. Useful overview of admission, visa/TRP route, insurance, 20-hour work limit and 12-month post-study route, but 2026 Lithuanian legislative amendments and MIGRIS instructions take precedence.",
+      "source_owner": "European Commission, Directorate-General for Migration and Home Affairs",
+      "jurisdiction": "EU Immigration Portal — Lithuania national rules",
+      "category": "Student immigration and work rights",
+      "source_type": "Official EU guidance",
+      "verification_mode": "Manual review required; national authority takes precedence",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "country": "Slovakia",
+      "name": "Ministry of Foreign and European Affairs — Residence of foreign nationals (study)",
+      "url": "https://www.mzv.sk/en/web/en/visa-and-services/residence-of-foreign-nationals-in-slovakia",
+      "note": "Official MZV guidance updated 15 Aug 2026. Study residence Section 24; maximum six years; current application and document rules. 2026 amendment means study-residence decision period is 90 days; do not rely on older 30-day text on the legacy Ministry of Interior page.",
+      "source_owner": "Ministry of Foreign and European Affairs of the Slovak Republic",
+      "jurisdiction": "National — Slovakia",
+      "category": "Study temporary residence and application process",
+      "source_type": "Official government guidance",
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
     }
   ]
 }
