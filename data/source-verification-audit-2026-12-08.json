@@ -2,8 +2,8 @@
   "audit_date": "2026-12-08",
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
   "total_sources": 79,
-  "sources_with_recorded_last_verified": 64,
-  "sources_pending_individual_recheck": 14,
+  "sources_with_recorded_last_verified": 68,
+  "sources_pending_individual_recheck": 10,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
     {
@@ -18,7 +18,9 @@
       "country": "UAE / Dubai",
       "name": "Federal ICP — Renewal of residence permits (includes student and sponsor/host grace-period categories)",
       "url": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e66",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official ICP renewal page opened 10 Dec 2026. It distinguishes grace periods by category: 180 days for students after completing studies; 60 days for residence permits with a guarantor or host; other categories differ. Do not generalise one grace period to all student situations. Student documents/renewal conditions are category-specific; Dubai GDRFA student service separately states 60 days."
     },
     {
       "country": "Australia",
@@ -167,7 +169,9 @@
       "country": "Switzerland",
       "name": "Swiss representation — National visa documents for Sri Lanka",
       "url": "https://www.schweiz-srilanka.eda.admin.ch/en/documents-national-visa",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Embassy of Switzerland to Sri Lanka national-visa documents page checked 10 Dec 2026; page published 31 Aug 2026 and links a student visa D checklist dated 9 Jun 2026. It confirms in-person appointment, original documents and two A4 copy sets; Sinhala/Tamil/Dhivehi documents need official translation into English/German/French/Italian. Competent canton decides; page gives approximate 8–12 week processing, variable by canton and case."
     },
     {
       "country": "Malta",
@@ -197,13 +201,17 @@
       "country": "Slovenia",
       "name": "InfoTujci — Temporary residence based on studies",
       "url": "https://infotujci.si/en/vsebina/drzavljani-izven-eu/temporary-residence-permit/based-on-studies/dovoljenje-za-zacasno-prebivanje-zaradi-studija/",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Slovenian InfoTujci study-residence page checked 10 Dec 2026. Permit covers recognised education/study programmes, normally for programme duration up to one year, extendable. Documents include passport, insurance, sufficient means, enrolment and home-country criminal record. Parent support statement may be accepted where legally obliged to support. Page states €484.88/month illustrative/current means amount and fees €50 permit + €4.50 application + €15.47 card; recheck amount at filing. Student may work through student employment service or employment alongside studies; check separate work rules."
     },
     {
       "country": "Romania",
       "name": "General Inspectorate for Immigration — Studies",
       "url": "https://igi.mai.gov.ro/en/studies/",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Romanian General Inspectorate for Immigration study page checked 10 Dec 2026. Non-EU applicants need acceptance letter from Ministry of Education for full-time study at accredited/provisionally authorised institution, long-stay D/SD visa and then residence permit. Visa-stage documents include tuition payment for at least one academic year (unless exempt), means of support, language proof, criminal record and medical insurance. Residence extension evidence includes at least national gross minimum wage for at least six months, accommodation and medical certificate. Apply at least 30 days before stay expiry; IGI states 30-day decision period extendable by up to 15 days. Student employment without separate work permit is limited to part-time individual contract up to 6 hours/day. Eligible graduates may obtain up to 9 months for job search/employment/business formalities. Check visa-stage and residence-stage evidence separately."
     },
     {
       "country": "Bulgaria",
