@@ -3,7 +3,7 @@
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
   "total_sources": 68,
   "sources_with_recorded_last_verified": 43,
-  "sources_pending_individual_recheck": 25,
+  "sources_pending_individual_recheck": 24,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
     {
@@ -201,7 +201,9 @@
       "country": "Bulgaria",
       "name": "Ministry of Foreign Affairs — Visa for Bulgaria",
       "url": "https://www.mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-bulgaria",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official MFA visa page opened 10 Dec 2026; confirms Type D visa and general purpose, accommodation, subsistence/return funds and intention evidence. Student-specific requirements must also be checked against Foreigners Act and competent mission."
     },
     {
       "country": "Luxembourg",
@@ -359,11 +361,11 @@
     },
     {
       "country": "Latvia",
-      "name": "OCMA — Studies (student-specific subsistence page; stale)",
-      "url": "https://www.pmlp.gov.lv/en/studies",
+      "name": "OCMA — Studies at an accredited higher educational establishment",
+      "url": "https://www.pmlp.gov.lv/en/studies-accredited-higher-educational-establishment",
       "verification_status": "verified_2026-12-10",
       "verified_on": "2026-12-10",
-      "verification_note": "Official OCMA student page opened 10 Dec 2026; last updated 22 Apr 2022, still states €500/month. Conflicts with updated general table; flag as stale and require written confirmation."
+      "verification_note": "Official OCMA student page opened 10 Dec 2026; last updated 21 Feb 2023. It states €620/month for student and €150/month for accompanying minor. Older than general subsistence table updated 16 Mar 2026; confirm current student amount with OCMA/Embassy."
     },
     {
       "country": "Switzerland",
