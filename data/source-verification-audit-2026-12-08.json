@@ -1,9 +1,9 @@
 {
   "audit_date": "2026-12-08",
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
-  "total_sources": 67,
-  "sources_with_recorded_last_verified": 41,
-  "sources_pending_individual_recheck": 26,
+  "total_sources": 69,
+  "sources_with_recorded_last_verified": 44,
+  "sources_pending_individual_recheck": 25,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
     {
@@ -227,7 +227,9 @@
       "country": "Latvia",
       "name": "Office of Citizenship and Migration Affairs — Residence permits",
       "url": "https://www.pmlp.gov.lv/en/residence-permits",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "OCMA residence permit overview opened and checked 10 Dec 2026; last updated 2 Dec 2025. It defines residence permits and links to supporting procedures, fees and subsistence. Separate current general subsistence page and stale student-specific page conflict; do not infer a universal student funds amount."
     },
     {
       "country": "Lithuania",
@@ -346,6 +348,22 @@
       "verification_status": "verified_2026-12-10",
       "verified_on": "2026-12-10",
       "verification_note": "Official Guichet.lu post-arrival page opened and checked on 10 Dec 2026; page last updated 1 Oct 2026. Arrival declaration within 3 days; medical and TB screening; first residence card application no later than 3 months before Visa D expiry; €80 fee after approval and biometric appointment; card normally available one week after biometrics."
+    },
+    {
+      "country": "Latvia",
+      "name": "OCMA — Necessary subsistence (general residence-permit amounts)",
+      "url": "https://www.pmlp.gov.lv/en/necessary-subsistence-0",
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official OCMA page opened 10 Dec 2026; updated 16 Mar 2026. From 1 Apr 2026 it lists €780/month for general cases not assigned a special category. Not confirmed as a universal student threshold."
+    },
+    {
+      "country": "Latvia",
+      "name": "OCMA — Studies (student-specific subsistence page; stale)",
+      "url": "https://www.pmlp.gov.lv/en/studies",
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official OCMA student page opened 10 Dec 2026; last updated 22 Apr 2022, still states €500/month. Conflicts with updated general table; flag as stale and require written confirmation."
     }
   ],
   "sources_verified_in_this_audit": 21,
