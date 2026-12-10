@@ -296,7 +296,8 @@
       "jurisdiction": "Federal — Belgium",
       "category": "Student financial means",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Denmark",
@@ -451,7 +452,8 @@
       "jurisdiction": "National — Bulgaria",
       "category": "Student national visa",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Luxembourg",
@@ -583,7 +585,8 @@
       "jurisdiction": "National — Türkiye",
       "category": "Study visa and consular requirements",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Slovakia",
