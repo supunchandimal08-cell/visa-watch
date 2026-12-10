@@ -92,7 +92,8 @@
       "jurisdiction": "Federal — United Arab Emirates",
       "category": "Residence renewal and grace periods",
       "source_type": "Official federal government service page",
-      "verification_mode": "Service page availability only; reconcile with emirate-specific rules and permit category"
+      "verification_mode": "Service page availability only; reconcile with emirate-specific rules and permit category",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Australia",
@@ -378,7 +379,8 @@
       "jurisdiction": "National — Switzerland",
       "category": "National visa and student documentation",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Malta",
@@ -425,7 +427,8 @@
       "jurisdiction": "National — Slovenia",
       "category": "Student temporary residence",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Romania",
@@ -436,7 +439,8 @@
       "jurisdiction": "National — Romania",
       "category": "Study visa and residence",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Bulgaria",
