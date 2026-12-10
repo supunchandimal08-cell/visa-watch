@@ -396,12 +396,13 @@
       "country": "Cyprus",
       "name": "Migration Department — Students",
       "url": "https://www.gov.cy/mip-md/en/documents/students/",
-      "note": "Official government or EU country-guidance source. Automated monitoring checks availability and may compare visible page text; any alert is only a prompt for human review, not confirmation of a legal or policy change. Verify the current route, nationality, institution, course, funds, work conditions and application location with the competent national authority before counselling.",
+      "note": "Official Cyprus Migration Department Students page opened and checked 10 Dec 2026. Third-country students need full-time admission at a recognised higher-education institution; institution submits entry-permit application. After arrival, register in Aliens Register and apply for temporary residence within 7 days; official fees listed: €70 entry+residence, €140 entry+residence+ARC, €55 renewal/change-of-status variants, €70 first registration. Entry applications normally examined within 1 month, residence within 3 months if complete; permits up to 1 year, renewable. Employment limited to occupations/sectors set by Labour Minister; max 20h/week during classes and 38h during class breaks, with employer contract approved by District Labour Office and study timetable attached. Eligible graduates at EQF Level 7 or higher may apply for up to 12 months to seek work/start business relevant to qualification.",
       "source_owner": "Cyprus Deputy Ministry of Migration and International Protection",
       "jurisdiction": "National — Cyprus",
       "category": "Student entry and residence",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required"
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10"
     },
     {
       "country": "Czechia",
@@ -904,6 +905,18 @@
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
       "last_verified": "2026-12-10",
       "note": "Official Identità Visa FAQ opened 10 Dec 2026. Non-EU nationals studying 105 days or more need study D visa before travel; application at least 8 weeks before course start and no earlier than 6 months. This differs from Student National Visa checklist's 9-week lead time and >90-day title; page flags discrepancy and recommends stricter 9-week planning buffer."
+    },
+    {
+      "country": "Belgium",
+      "name": "Royal Decree of 12 January 2026 — Student minimum subsistence (Article 100/1)",
+      "url": "https://refli.be/fr/lex/2026000352",
+      "source_owner": "Belgian Federal Government / Belgian Official Gazette legal text",
+      "jurisdiction": "National — Belgium",
+      "category": "Student financial means legal basis",
+      "source_type": "Official legal act",
+      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
+      "last_verified": "2026-12-10",
+      "note": "Official Belgian Royal Decree of 12 Jan 2026, published 26 Jan 2026, opened and checked 10 Dec 2026. Inserts Article 100/1 setting baseline minimum student subsistence at €1,050/month indexed annually on 15 February by prior January CPI, rounded up; old 1983 decree repealed. For academic year 2026/27, current university/institution guidance states €1,062 net/month. Use €1,062/month for 2026/27, not old €835/€1,050 baseline, and recheck index for each academic year. Tuition and any separately required return travel/accommodation costs are additional."
     }
   ]
 }
