@@ -2,8 +2,8 @@
   "audit_date": "2026-12-08",
   "purpose": "Transparent source freshness audit. Missing last_verified does not mean a source is invalid; it means an individual recheck date is not recorded.",
   "total_sources": 79,
-  "sources_with_recorded_last_verified": 74,
-  "sources_pending_individual_recheck": 4,
+  "sources_with_recorded_last_verified": 77,
+  "sources_pending_individual_recheck": 2,
   "policy": "Do not add a last_verified date until the official page has actually been opened and checked. Keep legal amounts and eligibility rules separate from page-reachability checks.",
   "pending_sources": [
     {
@@ -114,8 +114,9 @@
       "country": "Belgium",
       "name": "Immigration Office — Sufficient means of subsistence for students",
       "url": "https://dofi.ibz.be/en/themes/ressortissants-dun-pays-tiers/etudes/favoris/sufficient-means-subsistence",
-      "verification_status": "pending_individual_recheck",
-      "verification_note": "Primary Immigration Office page could not be independently retrieved in this check. The 2026/27 EUR 1,062/month figure is corroborated by official Study in Flanders guidance and university pages, but this exact Immigration Office source remains pending individual recheck; do not mark this source verified solely on the basis of corroboration."
+      "verification_status": "verified_2026-12-10",
+      "verification_note": "Official Belgian Immigration Office page opened and checked 10 Dec 2026. It explicitly states Article 61 of the 15 Dec 1980 Act and Article 101/1 of the Royal Decree; for academic year 2026/27 the minimum is EUR 1,062 net/month. Accepted evidence includes 12-month blocked account at institution or specialist financial-services provider, scholarship/loan certificate and Annex 32 undertaking. The page says currently accepted irrevocable-transfer certificates are from Studely and Ready Study Go International; check live list before payment. Individual assessment applies.",
+      "verified_on": "2026-12-10"
     },
     {
       "country": "Denmark",
@@ -219,7 +220,7 @@
       "url": "https://www.mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-bulgaria",
       "verification_status": "verified_2026-12-10",
       "verified_on": "2026-12-10",
-      "verification_note": "Official MFA visa page opened 10 Dec 2026; confirms Type D visa and general purpose, accommodation, subsistence/return funds and intention evidence. Student-specific requirements must also be checked against Foreigners Act and competent mission."
+      "verification_note": "Official Bulgarian MFA visa page opened and checked 10 Dec 2026. It is a general Type D/visa information source; it directs applicants to confirm the applicable category, competent Bulgarian diplomatic/consular mission and supporting-document requirements. Student-specific evidence must be cross-checked against the Foreigners Act and current mission checklist; this general visa page alone does not establish every study-route condition."
     },
     {
       "country": "Luxembourg",
@@ -303,7 +304,9 @@
       "country": "Türkiye",
       "name": "Ministry of Foreign Affairs — Consular information",
       "url": "https://www.mfa.gov.tr/consular-info.en.mfa",
-      "verification_status": "pending_individual_recheck"
+      "verification_status": "verified_2026-12-10",
+      "verified_on": "2026-12-10",
+      "verification_note": "Official Turkish MFA consular-information page opened and checked 10 Dec 2026. It states e-visa is for tourism or commerce; other purposes including study require a regular visa issued by an Embassy or Consulate. Use this only for visa channel distinction; student residence eligibility/work rights must be checked with Presidency of Migration Management and Ministry of Labour."
     },
     {
       "country": "Slovakia",
