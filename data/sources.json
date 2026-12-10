@@ -729,8 +729,8 @@
       "category": "Residence permit financial means",
       "source_type": "Official government subsistence table",
       "verification_mode": "Availability monitoring plus manual review of category and student-specific calculation",
-      "last_verified": "2026-12-08",
-      "note": "Current general subsistence table; €780/month is the default category from 1 April 2026. Do not assume it is a confirmed universal student threshold; compare with the older student checklist and obtain current student-specific written confirmation."
+      "last_verified": "2026-12-10",
+      "note": "Official OCMA necessary-subsistence page opened and checked 10 Dec 2026; updated 16 Mar 2026. From 1 Apr 2026 it lists €780/month for cases not assigned a special category. OCMA's separate student-specific Studies page remains dated 22 Apr 2022 and says €500/month; this conflict means neither figure is confirmed as the universal student threshold. Obtain written OCMA/Embassy confirmation."
     },
     {
       "country": "Latvia",
@@ -753,8 +753,8 @@
       "category": "Student employment authorisation",
       "source_type": "Official federal immigration guidance",
       "verification_mode": "Availability monitoring plus manual review of cantonal approval and case conditions",
-      "last_verified": "2026-12-08",
-      "note": "SEM states that eligible foreign students at universities/universities of applied sciences may work only after at least six months, with cantonal approval, normally up to 15 hours/week outside holidays; canton and institution conditions apply."
+      "last_verified": "2026-12-10",
+      "note": "Official federal SEM FAQ opened and checked 10 Dec 2026. For third-country students at a university/UAS, cantonal authorities may approve work no earlier than six months after course start, max 15h/week outside holidays, subject to university confirmation of compatibility and employer application. This is discretionary, not an automatic work right."
     },
     {
       "country": "Switzerland",
@@ -782,18 +782,6 @@
     },
     {
       "country": "Latvia",
-      "name": "OCMA — Necessary subsistence (general residence-permit amounts)",
-      "url": "https://www.pmlp.gov.lv/en/necessary-subsistence-0",
-      "source_owner": "Office of Citizenship and Migration Affairs (OCMA)",
-      "jurisdiction": "National — Latvia",
-      "category": "Financial means for residence permits",
-      "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10",
-      "note": "Official OCMA necessary-subsistence page opened and checked 10 Dec 2026; updated 16 Mar 2026. From 1 Apr 2026 it lists €780/month for cases not assigned a special category. This is a general table, not confirmation that €780 is the universal student threshold."
-    },
-    {
-      "country": "Latvia",
       "name": "OCMA — Studies (student-specific subsistence page; stale)",
       "url": "https://www.pmlp.gov.lv/en/studies",
       "source_owner": "Office of Citizenship and Migration Affairs (OCMA)",
@@ -803,18 +791,6 @@
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
       "last_verified": "2026-12-10",
       "note": "Official OCMA student-specific page opened and checked 10 Dec 2026; page last updated 22 Apr 2022 and still states €500/month. It conflicts with OCMA's general subsistence page updated 16 Mar 2026 listing €780/month for non-special categories. Treat €500 as stale and do not treat €780 as confirmed universal student threshold; obtain written OCMA/Embassy confirmation."
-    },
-    {
-      "country": "Switzerland",
-      "name": "SEM — FAQ: student work alongside university studies",
-      "url": "https://www.sem.admin.ch/en/faq-working",
-      "source_owner": "State Secretariat for Migration (SEM), Swiss Confederation",
-      "jurisdiction": "Federal — Switzerland; cantonal authorisation applies",
-      "category": "Student work rights",
-      "source_type": "Official federal government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10",
-      "note": "Official SEM FAQ opened and checked 10 Dec 2026. For third-country students at a university/UAS, cantonal authorities may approve work no earlier than six months after course start, max 15 hours/week outside holidays, subject to university confirmation of compatibility and employer application. This is discretionary, not an automatic work right."
     }
   ]
 }
