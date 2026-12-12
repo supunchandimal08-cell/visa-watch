@@ -1019,6 +1019,18 @@
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; manually verify amount, evidence, sponsor eligibility and application-date rules",
       "last_verified": "2026-12-12"
+    },
+    {
+      "country": "Australia",
+      "name": "Migration Amendment (Onshore Application Charge and Other Measures) Regulations 2026 — student visa charge",
+      "url": "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/epub/OEBPS/document_1/document_1.html",
+      "note": "Official legislation and Home Affairs guidance reviewed 12 Dec 2026. From 28 Nov 2026 an additional AUD 1,500 onshore application charge applies per eligible applicant to certain Student subclass 500 applications made in Australia, in addition to the ordinary Visa Application Charge. Home Affairs lists starting cost from AUD 2,500; standard eligible main applicant starting total is AUD 4,000 before other charges. Student exemptions include eligible ASEAN passport holders, ELICOS and non-award students, and specified Pacific-regional passport holders; check the exact legal instrument, location at application, passport, course sector, family members and current Home Affairs fee guidance before quoting. Do not apply this charge to offshore applications. This note supplements, not replaces, the individual fee estimator and exemption check.",
+      "source_owner": "Australian Government — Federal Register of Legislation",
+      "jurisdiction": "Federal — Australia",
+      "category": "Student visa subclass 500 — onshore application charge",
+      "source_type": "Official legislative instrument",
+      "verification_mode": "Manual legal review required; automated monitoring does not interpret legislation",
+      "last_verified": "2026-12-12"
     }
   ]
 }
