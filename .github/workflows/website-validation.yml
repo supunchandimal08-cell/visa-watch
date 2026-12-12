@@ -217,7 +217,23 @@ jobs:
               raise SystemExit("Client-record integration must explicitly restrict browser keys to publishable keys.")
           if "consent_recorded_at: privacyConfirmed" in js:
               raise SystemExit("Browser must not submit privacy confirmation timestamps; database trigger owns them.")
-          print("PASS: client-record login, active session, ownership, update and consent safeguards.")
+          checklist_required = [
+              'client.from("client_checklist_items")',
+              'client.from("client_record_audit")',
+              'client.rpc("vw_is_admin")',
+              'new.checked_by := auth.uid()',
+              'new.checked_at := now()',
+              'selectedRecordId = null',
+              'checklist.hidden = true',
+              'await loadChecklist(row)',
+              'await loadChecklist({id:savedId, client_ref:row.client_ref})'
+          ]
+          missing_checklist = [item for item in checklist_required if item not in js]
+          if missing_checklist:
+              raise SystemExit("Client checklist / verification audit safeguards missing: " + ", ".join(missing_checklist))
+          if "checked_by:" in js or "checked_at:" in js:
+              raise SystemExit("Browser must not submit reviewer identity or verification timestamps.")
+          print("PASS: client-record login, ownership, checklist, admin-only audit, reviewer provenance and sign-out clearing.")
           if "!supabase-client-records.js" not in Path(".assetsignore").read_text(encoding="utf-8"):
               raise SystemExit("Client-record integration script is not included in Cloudflare static assets.")
           PY
