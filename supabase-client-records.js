@@ -35,6 +35,10 @@
       if (list) list.textContent = "";
       const checklist = $("vwClientChecklistPanel");
       if (checklist) checklist.hidden = true;
+      const adminPanel = $("vwAdminTeamPanel");
+      if (adminPanel) adminPanel.hidden = true;
+      const adminList = $("vwAdminTeamList");
+      if (adminList) adminList.textContent = "";
       const checklistItems = $("vwChecklistItems");
       if (checklistItems) checklistItems.textContent = "";
       const audit = $("vwChecklistAudit");
@@ -111,10 +115,10 @@
         if (event === "SIGNED_OUT") status("Signed out. Client records are hidden.");
         if (event === "SIGNED_IN" && currentUser) {
           status("Signed in as " + currentUser.email);
-          setTimeout(() => { if (currentUser) loadRecords(); }, 0);
+          setTimeout(() => { if (currentUser) { loadRecords(); refreshAdminTeam(); } }, 0);
         }
       }).data.subscription;
-      if (currentUser) await loadRecords();
+      if (currentUser) { await loadRecords(); await refreshAdminTeam(); }
     } catch (e) {
       status("Connection failed: " + e.message, true);
     }
@@ -311,6 +315,75 @@
       notice.textContent = "Audit history unavailable. Only authorised administrators can read this log.";
     }
   }
+  async function refreshAdminTeam() {
+    const panel = $("vwAdminTeamPanel");
+    if (!panel || !client || !currentUser) return;
+    panel.hidden = true;
+    try {
+      const {data:isAdmin, error:roleError} = await client.rpc("vw_is_admin");
+      if (roleError) throw roleError;
+      if (!isAdmin) return;
+      panel.hidden = false;
+      const {data, error} = await client.from("team_members")
+        .select("user_id,role,is_active,created_at")
+        .order("created_at",{ascending:true});
+      if (error) throw error;
+      const host = $("vwAdminTeamList");
+      host.textContent = "";
+      if (!data?.length) { host.textContent = "No staff memberships found."; return; }
+      data.forEach(member => {
+        const card = document.createElement("article");
+        card.className = "source-card";
+        card.style.cssText = "padding:12px;margin:8px 0";
+        const self = member.user_id === currentUser.id;
+        card.append(safeText("strong","Staff account …" + member.user_id.slice(-8) + (self ? " · You" : "")));
+        card.append(safeText("p","Added: " + new Date(member.created_at).toLocaleDateString() + " · " + (member.is_active ? "Active" : "Inactive"),"doc-help"));
+        const controls = document.createElement("div");
+        controls.style.cssText = "display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px";
+        const role = document.createElement("select");
+        role.setAttribute("aria-label","Role for staff account ending " + member.user_id.slice(-8));
+        ["counsellor","admin"].forEach(v => {
+          const option = document.createElement("option");
+          option.value = v;
+          option.textContent = v === "admin" ? "Admin" : "Counsellor";
+          role.append(option);
+        });
+        role.value = member.role;
+        const activeLabel = document.createElement("label");
+        const active = document.createElement("input");
+        active.type = "checkbox";
+        active.checked = member.is_active;
+        activeLabel.append(active,document.createTextNode(" Active"));
+        const save = safeText("button","Save access","smallbtn");
+        save.type = "button";
+        if (self) {
+          role.disabled = true;
+          active.disabled = true;
+          save.disabled = true;
+          save.title = "Ask another admin to change your access.";
+        }
+        save.addEventListener("click",async () => {
+          save.disabled = true;
+          try {
+            const {error:updateError} = await client.from("team_members")
+              .update({role:role.value,is_active:active.checked})
+              .eq("user_id",member.user_id);
+            if (updateError) throw updateError;
+            status("Staff access updated for account …" + member.user_id.slice(-8) + ".");
+            await refreshAdminTeam();
+          } catch(e) {
+            status("Staff access was not changed: " + e.message + ". The database may be protecting the last administrator.",true);
+            save.disabled = false;
+          }
+        });
+        controls.append(role,activeLabel,save);
+        card.append(controls);
+        host.append(card);
+      });
+    } catch(e) {
+      status("Admin staff list unavailable. Confirm the admin role, migration and RLS policies.",true);
+    }
+  }
   async function loadRecords() {
     if (!client || !currentUser) return;
     try {
@@ -360,6 +433,7 @@
     $("vwClientRefresh").addEventListener("click", loadRecords);
     $("vwdSave").addEventListener("click", saveChecklistItem);
     $("vwdClear").addEventListener("click", clearChecklistForm);
+    $("vwAdminRefresh").addEventListener("click", refreshAdminTeam);
     $("vwClientNew").addEventListener("click", () => { selectedRecordId = null; currentChecklistRows = []; $("vwClientChecklistPanel").hidden = true; clearChecklistForm(); clearForm(); status("New client record form ready."); });
     showSignedIn(false);
     status("Not connected. This module is inactive until the company approves and configures its database.");
