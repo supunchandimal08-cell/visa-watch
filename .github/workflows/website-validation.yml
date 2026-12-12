@@ -221,6 +221,10 @@ jobs:
               'client.from("client_checklist_items")',
               'client.from("client_record_audit")',
               'client.rpc("vw_is_admin")',
+              'client.from("team_members")',
+              'vwAdminTeamPanel',
+              'Ask another admin to change your access.',
+              'vw_guard_team_member_changes'
               'selectedRecordId = null',
               'checklist.hidden = true',
               'loadChecklist(row)',
