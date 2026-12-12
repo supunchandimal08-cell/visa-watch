@@ -89,11 +89,11 @@ jobs:
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: New Zealand student / graduate rule detail missing: $expected"; exit 1; }
           done
           # Guard the USA F-1/M-1 counselling audit.
-          for expected in "F-1 / M-1 student visa" "Form I-20" "USD 350" "USD 185" "Checked 1 December 2026"; do
+          for expected in "F-1 / M-1 student visa" "Form I-20" "USD 350" "USD 185" "USCIS Policy Manual — F-1 on-campus employment" "USCIS Policy Manual — F/M student eligibility" "Foreign Affairs Manual — F/M student visa eligibility"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: USA student visa audit detail missing: $expected"; exit 1; }
           done
           # Guard UAE student work-permit distinctions (student training 15+ vs part-time work 18+).
-          for expected in "ordinary MoHRE part-time permit" "aged 18 or older" "one-year duration" "Student training/employment permit" "aged 15+" "three months" "guardian consent applies at ages 15–17" "MoHRE — Part-time work permit (18+)" "MoHRE — Student training and work permit (15+)"; do
+          for expected in "ordinary MoHRE part-time permit" "aged 18 or older" "one-year duration" "Student training/employment permit" "aged 15+" "three months" "guardian consent applies at ages 15–17" "MoHRE — Part-time work permit (18+)" "MoHRE — Student training and work permit (15+)" "UAE Government — Residence visa for studying"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: UAE student work-permit detail missing: $expected"; exit 1; }
           done
           for url in "https://www.immigration.govt.nz/about-us/news-centre/post-study-work-visa-eligibility-extended-from-16-november-2026/" "https://www.immigration.govt.nz/about-us/news-centre/new-and-updated-post-study-work-visa-options/" "https://www.immigration.govt.nz/about-us/news-centre/post-study-and-short-term-graduate-work-visas-now-on-enhanced-immigration-online/"; do
