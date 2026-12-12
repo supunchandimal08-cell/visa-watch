@@ -85,3 +85,8 @@ Run `client-records-security-tests.sql` after both client-record migrations in t
 ## Shared course table grant checks
 
 The automated SQL assertion suite also checks `course_verification_records`: anon has no direct table privileges, authenticated has only the required CRUD table grants (with RLS limiting rows and admin-only deletion), the four active-member/admin policies exist, and the trigger-only provenance guard cannot be called through the browser API.
+
+
+## Trigger-only helper functions
+
+The migrations revoke direct browser-role execution from timestamp, audit and provenance trigger helpers. The automated SQL configuration assertion checks these execute privileges and confirms that membership helper functions are executable by authenticated users but not by anon. Triggers still invoke their functions as part of the protected table operation.
