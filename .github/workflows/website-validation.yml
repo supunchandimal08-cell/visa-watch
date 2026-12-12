@@ -118,7 +118,15 @@ jobs:
               'id="dtFollowNote"',
               'data-doc-status',
               'id="dtCopy"',
-              'Form data stays in this open page; it is not sent to a server.'
+              'Form data stays in this open page; it is not sent to a server.',
+              'id="vwClientRecordPanel"',
+              'id="vwClientRecordWorkspace"',
+              'id="vwcRef"',
+              'id="vwcAge"',
+              'id="vwcDestination"',
+              'id="vwcPrivacyConfirmed"',
+              'id="vwClientSignIn"',
+              "Do not enter real client data until management/privacy approval"
           ]
           missing = [item for item in required if item not in html]
           if missing:
