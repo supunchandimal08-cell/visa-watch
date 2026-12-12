@@ -1311,7 +1311,24 @@ async function loadMonitoredData(){
    if(monitorNote)monitorNote.textContent=monitoredUpdates.generated_at?'Last monitor run: '+new Date(monitoredUpdates.generated_at).toLocaleString():'Daily monitor data not run yet.';
   }
  }catch(e){
-  // Keep curated demo data when opened as a plain local file or before monitor has run.
+  // Never leave dashboard metrics stuck on "Loading" if the JSON assets cannot be read.
+  console.error("VisaWatch monitor data could not be loaded:",e);
+  const sourceStat=document.getElementById("sourceStat");
+  if(sourceStat)sourceStat.textContent=String(initialSources.length);
+  const sourceStatNote=document.getElementById("sourceStatNote");
+  if(sourceStatNote)sourceStatNote.textContent="Reference links available locally; live monitor data could not be loaded.";
+  const reviewStat=document.getElementById("reviewStat");
+  if(reviewStat)reviewStat.textContent="—";
+  const queueCount=document.getElementById("queueCount");
+  if(queueCount)queueCount.textContent="—";
+  const updateCount=document.querySelector('.nav button[data-page="updates"] .count');
+  if(updateCount)updateCount.textContent="—";
+  const statusStat=document.getElementById("monitorStatusStat");
+  if(statusStat){statusStat.textContent="Unavailable";statusStat.style.color="#b45309";}
+  const monitorSub=document.getElementById("monitorStatusText");
+  if(monitorSub)monitorSub.textContent="Could not load data/updates.json or data/sources.json. Refresh the page and check the live data files.";
+  const monitorNote=document.querySelector('.sidebar-bottom p');
+  if(monitorNote)monitorNote.textContent="Live monitor data unavailable — refresh and verify the JSON assets.";
  }
  fillSelect('sourceCountry',[...countries.map(c=>c.name),...schengenRuleCountries]);
  renderSources();renderUpdates();renderRules();renderCourseTools();
