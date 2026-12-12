@@ -222,7 +222,7 @@ jobs:
           grep -Fq "up to GBP 1,570" /tmp/country-budget.html
           grep -Fq "large deposits (over NZD 2,000)" /tmp/country-budget.html
           grep -Fq "parents-in-law" /tmp/country-budget.html
-          grep -Fq "United States — F-1 / M-1 financial evidence checked 1 Dec 2026" /tmp/country-budget.html
+          grep -Fq "United States — F-1 / M-1 financial evidence checked 12 Dec 2026" /tmp/country-budget.html
           grep -Fq "no single universal national dollar minimum" /tmp/country-budget.html
           grep -Fq "readily available funds for the first year" /tmp/country-budget.html
           grep -Fq "speculative CPT/OPT" /tmp/country-budget.html
