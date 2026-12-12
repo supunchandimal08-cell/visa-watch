@@ -475,6 +475,40 @@ jobs:
           print("PASS: UAE, Australia, Canada, Germany, New Zealand and Europe guidance plus official monitoring sources are present.")
           PY
 
+      - name: Validate official-source registry coverage and provenance
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from urllib.parse import urlparse
+
+          registry = json.loads(Path("data/sources.json").read_text(encoding="utf-8"))
+          sources = registry.get("sources", [])
+          if not sources:
+              raise SystemExit("Official source registry is empty.")
+          required_fields = ["country", "name", "url", "source_owner", "jurisdiction", "verification_mode", "last_verified"]
+          missing = []
+          invalid_urls = []
+          for index, source in enumerate(sources):
+              for field in required_fields:
+                  if not str(source.get(field, "")).strip():
+                      missing.append(f"source #{index + 1}: {field}")
+              parsed = urlparse(str(source.get("url", "")))
+              if parsed.scheme != "https" or not parsed.netloc:
+                  invalid_urls.append(f"source #{index + 1}: {source.get('url')}")
+          if missing:
+              raise SystemExit("Official source records missing provenance fields: " + "; ".join(missing[:20]))
+          if invalid_urls:
+              raise SystemExit("Official source records contain invalid/non-HTTPS URLs: " + "; ".join(invalid_urls[:20]))
+          required_countries = ["UK", "Canada", "Australia", "New Zealand", "USA", "UAE / Dubai", "Europe / Schengen"]
+          present = {source["country"] for source in sources}
+          absent = [country for country in required_countries if country not in present]
+          if absent:
+              raise SystemExit("Required destination source coverage is missing: " + ", ".join(absent))
+          manual = [source for source in sources if "manual" in source["verification_mode"].casefold()]
+          print(f"PASS: {len(sources)} official source records have provenance and HTTPS URLs; {len(present)} jurisdictions represented; {len(manual)} explicitly require manual review.")
+          PY
+
       - name: Validate Netherlands and Ireland student pathways
         run: |
           python - <<'PY'
