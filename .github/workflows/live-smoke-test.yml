@@ -96,8 +96,8 @@ jobs:
           for expected in "47% of the gross monthly SMIC" "EUR 891.80 per month" "from 1 December 2026" "Côte-d'Or Prefecture"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: France student funds update missing: $expected"; exit 1; }
           done
-          # Guard Germany and Netherlands student financial/work rules.
-          for expected in "at least €11,904 for one year" "up to 140 full days or 280 half days per calendar year" "€1,130.77 per month" "recognised by the IND as a sponsor"; do
+          # Guard Germany and Netherlands student financial/work rules and Sri Lanka application routes.
+          for expected in "at least €11,904 for one year" "up to 140 full days or 280 half days per calendar year" "€1,130.77 per month" "recognised by the IND as a sponsor" "German Embassy Colombo — Students checklist" "two identical document sets" "register through the Federal Foreign Office Online Portal" "Dutch Embassy in Colombo" "within 3 months" "€254"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Germany/Netherlands student rules missing: $expected"; exit 1; }
           done
           # Guard Ireland's transition from ILEP to TrustEd Ireland and student requirements.
