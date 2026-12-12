@@ -279,7 +279,7 @@
       "country": "Portugal",
       "name": "AIMA — Higher-education student residence permit",
       "url": "https://aima.gov.pt/en/estudar/autorizacao-de-residencia-emitida-a-estudantes-do-ensino-superior-art-o-91",
-      "note": "Rechecked 12 Dec 2026 against AIMA Article 91. Higher-education residence applications require valid passport and residence visa, accommodation declaration/evidence, subsistence means, criminal record, enrolment, tuition-payment evidence where applicable, and health insurance or SNS coverage. Standard Article 91 permits are valid three years and renewable for equal periods, or for the shorter programme duration. AIMA confirms employed or self-employed work may be complementary to the studies under Article 97; do not invent a universal weekly-hours cap. This page does not establish the pre-entry residence-visa funds threshold: check the competent Portuguese mission's current checklist separately. No job or permit guarantee.",
+      "note": "Article 91 higher-education route. Do not assume a single universal monthly balance: qualifying institution/programme exemptions may apply to means and tuition proof. Confirm exact visa/residence route and institution.",
       "source_owner": "Agency for Integration, Migration and Asylum (AIMA)",
       "jurisdiction": "National — Portugal",
       "category": "Student residence permit",
@@ -351,7 +351,7 @@
       "country": "Poland",
       "name": "MOS — Temporary residence permit for studies",
       "url": "https://mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies",
-      "note": "Official Polish Office for Foreigners MOS study-permit page opened and checked 10 Dec 2026. Confirms full-time higher education/doctoral study at approved institution, lawful stay at filing, proof of tuition payment, health insurance and funds. Living means after deducting actual housing: PLN 1,010/month for applicant without dependants, or PLN 823/month for applicant and each dependant; add actual accommodation, return travel and tuition separately. Application via MOS electronic portal, university annex must be completed/signed before applicant submission.",
+      "note": "Official MOS student residence formula: PLN 1,010/month after actual housing costs for a single applicant, plus return travel PLN 2,500 for a non-EU origin such as Sri Lanka unless a ticket is held; dependants PLN 823/person/month. This is in-country temporary residence, not necessarily the entry D-visa checklist.",
       "source_owner": "Office for Foreigners (Urząd do Spraw Cudzoziemców)",
       "jurisdiction": "National — Poland",
       "category": "Student temporary residence",
@@ -681,7 +681,7 @@
       "jurisdiction": "National — Czechia",
       "category": "Student visa/residence financial evidence",
       "source_type": "Official government immigration guidance",
-      "note": "Official Czech IPC proof-of-funds page opened 10 Dec 2026. For long-term visa/residence, formula is 15 × subsistence minimum plus 2 × for every full month after first; current statutory subsistence minimum remains CZK 3,130/month. Qualifying Section 64 study cases may use eligible public-authority/legal-entity undertaking, school coverage of all study costs, or qualifying international grant; any shortfall may need own funds. Calculate exact duration; page's historical effective-date note is old, so cross-check MPSV current table.",
+      "note": "IPC formula: 15 x CZK 3,130 for first month + 2 x CZK 3,130 for each full month thereafter; 12-month example CZK 115,810. Study-purpose legal-person/public-body commitment, school cost coverage and eligible scholarship may substitute under conditions; under-18 half amount.",
       "verification_mode": "Availability/page-text monitoring; manual statutory threshold verification required",
       "last_verified": "2026-12-12"
     },
@@ -1402,7 +1402,7 @@
       "source_type": "Official embassy checklist",
       "verification_mode": "Manual review of current checklist required; automated availability monitoring is not legal confirmation",
       "last_verified": "2026-12-12",
-      "note": "Version 3/2026 dated 3 Sep 2026, rechecked 12 Dec 2026. For listed university degree routes, requires at least EUR 10,179.85/year for first year, traceable source-of-funds evidence including 12 months of bank statements for applicant and/or parent/relative sponsor, language evidence at B2 or above in course language, accommodation and insurance. Checklist states processing may take up to three months. Confirm category-specific deadlines, appointment availability and any later notice before accepting a case."
+      "note": "Version 3/2026 dated 3 Sep 2026: university applicants asked for EUR 10,179.85/year and checklist wording requests full availability for entire degree duration, 12 months bank statements and source-of-funds/sponsor evidence. This is stricter than MAECI FAQ first-year-only wording; obtain written Colombo clarification for each applicant."
     },
     {
       "country": "Italy",
@@ -1414,7 +1414,7 @@
       "source_type": "Official government guidance",
       "verification_mode": "Manual review of current annual circular and category-specific rule required",
       "last_verified": "2026-12-12",
-      "note": "MAECI FAQ states for academic years 2026/27 and 2027/28 that university-enrolment study visa applicants must show EUR 10,179.85 per year. Other study visa types use the separate duration-based Table A formula. Bank guarantee/insurance policy alone is not acceptable as proof of funds for study purposes; assess family or institutional guarantees under mission discretion."
+      "note": "For 2026/27 and 2027/28 university-enrolment student visas, EUR 10,179.85/year; MAECI FAQ says first-year resources suffice for multi-year course and return ticket must be added. Other study visa types use duration-based Table A. Cross-check Colombo checklist wording for Sri Lankan applicants."
     },
     {
       "country": "Poland",
@@ -1426,7 +1426,7 @@
       "source_type": "Official embassy checklist",
       "verification_mode": "Manual review of current checklist and submission location required",
       "last_verified": "2026-12-12",
-      "note": "Official study-visa checklist surfaced 12 Dec 2026. Lists living costs of PLN 1,010/month for intended stay plus accommodation and PLN 2,500 return travel for applicants in the relevant country group; evidence may be applicant or sponsor funds. The checklist's VFS location must be confirmed directly for Sri Lanka residents; do not assume Colombo or travel to India without written mission/VFS confirmation. Distinguish this entry-visa checklist from the later in-country MOS temporary residence procedure."
+      "note": "Entry D-visa checklist is distinct from in-country MOS residence rules. Check current checklist and competent mission filing location for Sri Lankan applicants; do not infer Colombo/VFS jurisdiction from New Delhi checklist alone."
     },
     {
       "country": "Ireland",
