@@ -22,7 +22,7 @@
       "category": "Study permit eligibility",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; manual legal review required",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Australia",
@@ -34,7 +34,7 @@
       "category": "Student visa subclass 500 — eligibility and evidence",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; manual legal review required",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "New Zealand",
@@ -46,7 +46,7 @@
       "category": "Fee Paying Student Visa — eligibility",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Availability-only automated check; manual legal review required",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "USA",
@@ -117,7 +117,7 @@
       "category": "Study permit work rights",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; verify current permit conditions and term/scheduled-break status",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Canada",
@@ -129,7 +129,7 @@
       "category": "Study permit financial evidence",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; verify current amounts, family size and application date",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "New Zealand",
@@ -141,7 +141,7 @@
       "category": "Student visa work rights",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; verify exact eVisa conditions, eligible course and commencement date",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Germany",
@@ -1008,6 +1008,17 @@
       "source_type": "Officially supported migration information centre guidance",
       "verification_mode": "Manual review required; verify with Ministry/Foreign Police",
       "last_verified": "2026-12-10"
+    },
+    {
+      "country": "New Zealand",
+      "name": "Immigration New Zealand — Student fund requirements",
+      "url": "https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/providing-evidence-and-documents-to-support-your-visa-application/student-fund-requirements/",
+      "source_owner": "Immigration New Zealand",
+      "jurisdiction": "National — New Zealand",
+      "category": "Student visa financial evidence",
+      "source_type": "Official government guidance",
+      "verification_mode": "Availability-only automated check; manually verify amount, evidence, sponsor eligibility and application-date rules",
+      "last_verified": "2026-12-12"
     }
   ]
 }
