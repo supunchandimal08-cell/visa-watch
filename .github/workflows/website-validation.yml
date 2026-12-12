@@ -158,6 +158,9 @@ jobs:
           required_hardening = [
               "vw_guard_client_record_changes",
               "vw_guard_client_checklist_changes",
+              "vw_guard_team_member_changes",
+              "old.user_id = auth.uid()",
+              "At least one other active administrator must remain",
               "new.created_by is distinct from old.created_by",
               "new.client_record_id is distinct from old.client_record_id",
               "new.checked_by is distinct from auth.uid()",
@@ -224,7 +227,6 @@ jobs:
               'client.from("team_members")',
               'vwAdminTeamPanel',
               'Ask another admin to change your access.',
-              'vw_guard_team_member_changes'
               'selectedRecordId = null',
               'checklist.hidden = true',
               'loadChecklist(row)',
