@@ -345,7 +345,7 @@
       "category": "Student residence pathway",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Poland",
@@ -669,9 +669,9 @@
       "jurisdiction": "National — Austria",
       "category": "Student residence permit and financial means",
       "source_type": "Official national education/internationalisation agency guidance",
-      "note": "Official 2026 student living-funds amounts by age, 12-month advance proof, accommodation supplement, health insurance and source-of-funds evidence. Recheck each filing year.",
-      "verification_mode": "Availability/page-text monitoring; manual threshold and applicant-specific verification required",
-      "last_verified": "2026-12-09"
+      "note": "Manually rechecked 12 Dec 2026 against OeAD's live 2026 checklist. Monthly maintenance: under 24 €722.58; age 24+ €1,308.39; couple €2,064.12; each child €201.88. Funds generally shown for up to 12 months in advance in an account accessible from Austria; accommodation above €386.43/month requires additional funds, plus all-risk health insurance. Sponsor funds can be combined but source and availability evidence may be requested, including six-month bank statements and sponsor income/support declaration. OeAD lists application fee €218 and student insurance premium €78.84/month for eligible students after arrival/enrolment. Student work requires employer-applied AMS permit, up to 20 hours/week without labour-market test. Verify age/date, category, fee and requirements before filing; 2027 thresholds may change.",
+      "verification_mode": "Manual review against live official OeAD checklist; recheck thresholds and applicant-specific documents before filing",
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Czechia",
@@ -1247,6 +1247,18 @@
       "verification_mode": "Manual review; recheck fee, exemptions and payment timing before payment",
       "last_verified": "2026-12-12",
       "note": "Official ICE FAQ states the I-901 SEVIS fee for F-1/M-1 students is USD 350, separate from the visa application fee. Pay after receiving the Form I-20 and before the visa interview when required; verify the receipt matches the current SEVIS ID. Check exemptions and reapplication cases on the live FAQ."
+    },
+    {
+      "country": "Austria",
+      "name": "Austrian Government — First application for residence permits",
+      "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/aufenthalt/3/1/Seite.120222",
+      "source_owner": "Austrian Federal Government / oesterreich.gv.at",
+      "jurisdiction": "National — Austria",
+      "category": "Initial residence-permit application procedure",
+      "source_type": "Official government guidance",
+      "verification_mode": "Manual review; competent mission and individual application location must be checked",
+      "last_verified": "2026-12-12",
+      "note": "Official first-application procedure: residence-permit applications are generally lodged in person at the competent Austrian representative authority abroad before entry; jurisdiction depends on applicant residence. A pending application does not extend authorised stay. Sri Lankan residents must also follow the Austrian Embassy New Delhi's current student-specific instructions."
     }
   ]
 }
