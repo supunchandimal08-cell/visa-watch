@@ -12,6 +12,7 @@ on:
       - "training.html"
       - "worker.js"
       - "supabase-course-records.js"
+      - "supabase-client-records.js"
       - "data/**"
       - "database/**"
       - "monitor.py"
@@ -184,6 +185,28 @@ jobs:
       - name: Validate course records integration JavaScript
         run: |
           node --check supabase-course-records.js
+          node --check supabase-client-records.js
+          python - <<'PY'
+          from pathlib import Path
+          js = Path("supabase-client-records.js").read_text(encoding="utf-8")
+          required = [
+              "client.auth.onAuthStateChange",
+              'event === "SIGNED_OUT"',
+              'event === "SIGNED_IN"',
+              'client.from("client_records")',
+              "row.created_by = currentUser.id",
+              "row.assigned_to = currentUser.id",
+              'client.from("client_records").update(row)',
+              "consent_recorded_at",
+              "if (authSubscription?.unsubscribe) authSubscription.unsubscribe()"
+          ]
+          missing = [item for item in required if item not in js]
+          if missing:
+              raise SystemExit("Client-record integration safeguards missing: " + ", ".join(missing))
+          if "service_role" not in js or "sb_publishable_" not in js:
+              raise SystemExit("Client-record integration must explicitly restrict browser keys to publishable keys.")
+          print("PASS: client-record login, active session, ownership, update and consent safeguards.")
+          PY
           python - <<'PY'
           from pathlib import Path
           js = Path("supabase-course-records.js").read_text(encoding="utf-8")
