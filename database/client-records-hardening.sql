@@ -104,7 +104,7 @@ begin
 
   return new;
 end;
-$;
+$$;
 
 revoke all on function public.vw_guard_client_checklist_changes() from public;
 
