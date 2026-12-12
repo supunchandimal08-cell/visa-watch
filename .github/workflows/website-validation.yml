@@ -214,6 +214,8 @@ jobs:
           if "service_role" not in js or "sb_publishable_" not in js:
               raise SystemExit("Client-record integration must explicitly restrict browser keys to publishable keys.")
           print("PASS: client-record login, active session, ownership, update and consent safeguards.")
+          if "!supabase-client-records.js" not in Path(".assetsignore").read_text(encoding="utf-8"):
+              raise SystemExit("Client-record integration script is not included in Cloudflare static assets.")
           PY
           python - <<'PY'
           from pathlib import Path
