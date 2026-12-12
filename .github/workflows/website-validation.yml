@@ -149,9 +149,6 @@ jobs:
               "alter table public.client_checklist_items enable row level security",
               "alter table public.client_record_audit enable row level security",
               "Only admins read client audit",
-              "Active VisaWatch members read course records",
-              "anon can execute team membership helper functions",
-              "browser role can execute a timestamp trigger helper",
           ]
           # Every PL/pgSQL body in the hardening migration must have a matching dollar-quote terminator.
           if hardening.count("as $$") != hardening.count("$$;"):
@@ -185,6 +182,13 @@ jobs:
               "new.created_by is distinct from old.created_by",
               "new.updated_by := auth.uid()",
               "before insert or update on public.course_verification_records",
+              "Active VisaWatch members read course records",
+              "Active VisaWatch members add course records",
+              "Active VisaWatch members update course records",
+              "Only VisaWatch admins delete course records",
+              "revoke all on table public.course_verification_records from anon, authenticated",
+              "grant select, insert, update, delete on table public.course_verification_records to authenticated",
+              "revoke all on function public.vw_guard_course_record_changes() from public, anon, authenticated",
           ]
           for item in required_course_hardening:
               if item.lower() not in course_hardening.lower():
