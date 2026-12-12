@@ -18,7 +18,7 @@ Run `client-records-schema.sql` only in a new, company-owned Supabase project af
 - Document checklist metadata (Pending / Received / Verified / Not required), not the documents themselves.
 - An audit table recording actor, time, action and changed field names. It deliberately does not copy old/new field values.
 - Verified checklist status is timestamped by the database and attributed to the signed-in reviewer; non-verified statuses clear reviewer/timestamp fields.
-- Client record updated-at and updated-by values are assigned by the database, not trusted from browser input.
+- Client record updated-at and updated-by values are assigned by the database, not trusted from browser input.\n- Privacy/consent confirmation timestamps are assigned by a database trigger; the browser submits only the staff confirmation method, not a timestamp.
 - Row-level security (RLS) policies on all client-related tables.
 
 These policies are a starting point and must be tested in the actual project. They are not a certification or guarantee of legal compliance.
