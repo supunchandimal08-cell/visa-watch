@@ -286,6 +286,40 @@ a:hover, button:hover {
  <section class="page" id="page-client">
   <div class="welcome"><div><div class="eyebrow">Counsellor workspace</div><h1>Client assessment</h1><p>Build a first counselling summary from the client’s goals, education and budget. This is not a visa eligibility decision.</p></div></div>
   <div class="banner" style="border:2px solid #b45309;background:#fffbeb"><div class="banner-icon">!</div><div><b>DEMO ONLY — NOT CONNECTED TO THE COMPANY CLIENT DATABASE</b><p>Do not enter real client information in this prototype. The assessment fields are held only in the open page; they are not securely saved, shared with coworkers or sent to a company database. Use fictional test data only until management approves the system, the database is connected, and access/security tests are passed. Never enter passport numbers, bank details, document scans or other sensitive identifiers.</p><p style="margin-top:6px"><b>Current status:</b> Secure client-record setup is still pending. This page is a counselling demonstration, not an approved client-record system.</p></div></div>
+  <div class="panel" id="vwClientRecordPanel" style="padding:18px;margin:0 0 18px">
+   <div class="eyebrow">Secure client records · gated pre-deployment module</div>
+   <h2 style="margin:5px 0 8px">Company client-record workspace</h2>
+   <p class="doc-help">This connection is only for an approved company-owned Supabase project. Do not enter real client data until management/privacy approval, database migrations, staff accounts and role-based security tests are complete. Use synthetic test records only during setup.</p>
+   <div id="vwClientRecordLogin">
+    <div class="filterbar"><input id="vwClientProjectUrl" type="url" placeholder="Approved Supabase Project URL (https://….supabase.co)" autocomplete="url"><input id="vwClientPublishableKey" type="password" placeholder="Supabase publishable key (sb_publishable_…)" autocomplete="off"></div>
+    <div class="filterbar"><input id="vwClientEmail" type="email" placeholder="Company work email" autocomplete="username"><input id="vwClientPassword" type="password" placeholder="Password" autocomplete="current-password"></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="smallbtn" id="vwClientConnect" type="button">Connect approved project</button><button class="smallbtn" id="vwClientSignIn" type="button">Sign in</button></div>
+   </div>
+   <p id="vwClientRecordStatus" role="status" aria-live="polite" style="font-size:12px;margin:12px 0;color:var(--muted)">Not connected.</p>
+   <div id="vwClientRecordWorkspace" hidden>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px"><button class="smallbtn" id="vwClientNew" type="button">New record</button><button class="smallbtn" id="vwClientRefresh" type="button">Refresh records</button><button class="smallbtn" id="vwClientSignOut" type="button">Sign out</button></div>
+    <h3>Client record details</h3>
+    <div class="checklist">
+     <label class="source-card">Client reference *<input id="vwcRef" maxlength="40" placeholder="Company-generated reference" style="display:block;width:100%;margin-top:6px;padding:10px"></label>
+     <label class="source-card">Age range *<select id="vwcAge" style="display:block;width:100%;margin-top:6px;padding:10px"><option value="">Choose</option><option>Under 18</option><option>18–24</option><option>25–29</option><option>30–39</option><option>40+</option></select></label>
+     <label class="source-card">Nationality<input id="vwcNationality" maxlength="80" placeholder="e.g. Sri Lankan" style="display:block;width:100%;margin-top:6px;padding:10px"></label>
+     <label class="source-card">Current residence<input id="vwcResidence" maxlength="100" placeholder="e.g. Sri Lanka" style="display:block;width:100%;margin-top:6px;padding:10px"></label>
+     <label class="source-card">Destination *<select id="vwcDestination" style="display:block;width:100%;margin-top:6px;padding:10px"><option value="">Choose</option><option>United Kingdom</option><option>Canada</option><option>Australia</option><option>New Zealand</option><option>UAE / Dubai</option><option>United States</option><option>Austria</option><option>Belgium</option><option>Bulgaria</option><option>Croatia</option><option>Czechia</option><option>Denmark</option><option>Estonia</option><option>Finland</option><option>France</option><option>Germany</option><option>Greece</option><option>Hungary</option><option>Iceland</option><option>Ireland</option><option>Italy</option><option>Latvia</option><option>Liechtenstein</option><option>Lithuania</option><option>Luxembourg</option><option>Malta</option><option>Netherlands</option><option>Norway</option><option>Poland</option><option>Portugal</option><option>Romania</option><option>Slovakia</option><option>Slovenia</option><option>Spain</option><option>Sweden</option><option>Switzerland</option></select></label>
+     <label class="source-card">Highest qualification<input id="vwcQualification" maxlength="1000" placeholder="Broad summary only" style="display:block;width:100%;margin-top:6px;padding:10px"></label>
+     <label class="source-card">English level<input id="vwcEnglish" maxlength="50" placeholder="e.g. Basic / IELTS completed" style="display:block;width:100%;margin-top:6px;padding:10px"></label>
+     <label class="source-card">Study interest<input id="vwcInterest" maxlength="500" placeholder="e.g. Business / IT / Hospitality" style="display:block;width:100%;margin-top:6px;padding:10px"></label>
+     <label class="source-card">Funding category<input id="vwcFunding" maxlength="80" placeholder="e.g. Family sponsor / Self-funded" style="display:block;width:100%;margin-top:6px;padding:10px"></label>
+     <label class="source-card">Application stage *<select id="vwcStage" style="display:block;width:100%;margin-top:6px;padding:10px"><option>New enquiry</option><option>Eligibility review</option><option>Provider verification pending</option><option>Offer pending</option><option>Offer received</option><option>Documents pending</option><option>File QA complete</option><option>Submitted — awaiting authority</option><option>Additional information requested</option><option>Entry permission issued</option><option>Residence permit issued</option><option>On hold</option><option>Declined</option><option>Withdrawn</option></select></label>
+     <label class="source-card">Next follow-up date<input id="vwcFollowUp" type="date" style="display:block;width:100%;margin-top:6px;padding:10px"></label>
+     <label class="source-card">Next action<input id="vwcNextAction" maxlength="500" placeholder="e.g. Verify official course entry requirements" style="display:block;width:100%;margin-top:6px;padding:10px"></label>
+    </div>
+    <label style="display:flex;gap:10px;align-items:flex-start;margin:14px 0"><input id="vwcPrivacyConfirmed" type="checkbox" style="margin-top:4px"><span>Privacy notice provided and the applicable consent / lawful-basis check has been confirmed and recorded by staff. *</span></label>
+    <p style="font-size:12px;color:var(--muted)">Do not store passport/NIC numbers, phone numbers as references, bank details, medical information, passwords, payment-card data or document scans. This first release stores case metadata and checklist labels only.</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="primary" id="vwcSave" type="button">Save client record</button><button class="smallbtn" id="vwcClear" type="button">Clear form</button></div>
+    <h3 style="margin-top:22px">Records visible to your account</h3>
+    <div id="vwClientRecordList" aria-live="polite"></div>
+   </div>
+  </div>
   <div class="panel" style="padding:18px;margin-bottom:16px" id="budgetCalculator">
    <div class="eyebrow">Dubai student counselling tool</div><h2 style="margin:5px 0 8px">Student budget calculator</h2>
    <p style="color:var(--muted);margin:0 0 14px">Enter current written quotes. This estimates first-year funding only; it does not verify visa eligibility or guarantee that the budget is sufficient.</p>
@@ -1416,5 +1450,6 @@ renderCountries();renderUpdates();renderRules();renderSources();renderChecks();l
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="./supabase-course-records.js?v=20261027dedupe1"></script>
+<script src="./supabase-client-records.js?v=20261212v1"></script>
 </body></html>
  
