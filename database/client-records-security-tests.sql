@@ -6,7 +6,7 @@ declare
   t text;
   tr text;
   tbls text[] := array['team_members','client_records','client_checklist_items','client_record_audit','course_verification_records'];
-  triggers text[] := array['guard_client_record_changes','guard_client_checklist_changes','audit_client_record_changes','audit_client_checklist_changes','set_client_record_updated_at','guard_team_member_changes','guard_course_record_changes'];
+  triggers text[] := array['guard_client_record_changes','guard_client_checklist_changes','audit_client_record_changes','audit_client_checklist_changes','set_client_record_updated_at','guard_team_member_changes','guard_course_record_changes','set_course_record_updated_at'];
 begin
   foreach t in array tbls loop
     if to_regclass('public.'||t) is null then raise exception 'FAIL missing table public.%',t; end if;
@@ -23,6 +23,16 @@ begin
 
   if has_table_privilege('authenticated','public.team_members','DELETE') then
     raise exception 'FAIL authenticated can delete team_members';
+  end if;
+  if not has_table_privilege('authenticated','public.team_members','SELECT')
+     or not has_table_privilege('authenticated','public.team_members','INSERT')
+     or not has_table_privilege('authenticated','public.team_members','UPDATE')
+     or not has_table_privilege('authenticated','public.client_record_audit','SELECT')
+     or not has_table_privilege('authenticated','public.course_verification_records','SELECT')
+     or not has_table_privilege('authenticated','public.course_verification_records','INSERT')
+     or not has_table_privilege('authenticated','public.course_verification_records','UPDATE')
+     or not has_table_privilege('authenticated','public.course_verification_records','DELETE') then
+    raise exception 'FAIL required authenticated table grants are missing';
   end if;
   if has_table_privilege('authenticated','public.client_record_audit','INSERT')
      or has_table_privilege('authenticated','public.client_record_audit','UPDATE')
