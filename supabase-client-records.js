@@ -7,7 +7,10 @@
   let client = null;
   let currentUser = null;
   let authSubscription = null;
-  let editingId = null;\n  let selectedRecordId = null;\n  let editingChecklistId = null;\n  let currentChecklistRows = [];
+  let editingId = null;
+  let selectedRecordId = null;
+  let editingChecklistId = null;
+  let currentChecklistRows = [];
   const $ = (id) => document.getElementById(id);
   const status = (message, isError = false) => {
     const el = $("vwClientRecordStatus");
@@ -30,6 +33,15 @@
     if (!isSignedIn) {
       const list = $("vwClientRecordList");
       if (list) list.textContent = "";
+      const checklist = $("vwClientChecklistPanel");
+      if (checklist) checklist.hidden = true;
+      const checklistItems = $("vwChecklistItems");
+      if (checklistItems) checklistItems.textContent = "";
+      const audit = $("vwChecklistAudit");
+      if (audit) audit.textContent = "";
+      selectedRecordId = null;
+      currentChecklistRows = [];
+      clearChecklistForm();
       clearForm();
     }
   }
@@ -146,15 +158,20 @@
         result = await client.from("client_records").insert(row).select("id").single();
       }
       if (result.error) throw result.error;
+      const savedId = result.data.id;
       status(editingId ? "Client record updated." : "Client record saved. Reference: " + row.client_ref);
       clearForm();
       await loadRecords();
+      selectedRecordId = savedId;
+      await loadChecklist({id:savedId, client_ref:row.client_ref});
     } catch (e) {
       status("Save failed: " + e.message + ". Check the schema, active team membership and RLS policies.", true);
     }
   }
   function editRecord(row) {
     editingId = row.id;
+    selectedRecordId = row.id;
+    loadChecklist(row);
     setValue("vwcRef", row.client_ref);
     setValue("vwcAge", row.age_range);
     setValue("vwcNationality", row.nationality);
@@ -340,7 +357,9 @@
     $("vwClientSignOut").addEventListener("click", signOut);
     $("vwcSave").addEventListener("click", saveRecord);
     $("vwcClear").addEventListener("click", clearForm);
-    $("vwClientRefresh").addEventListener("click", loadRecords);\n    $("vwdSave").addEventListener("click", saveChecklistItem);\n    $("vwdClear").addEventListener("click", clearChecklistForm);
+    $("vwClientRefresh").addEventListener("click", loadRecords);
+    $("vwdSave").addEventListener("click", saveChecklistItem);
+    $("vwdClear").addEventListener("click", clearChecklistForm);
     $("vwClientNew").addEventListener("click", () => { selectedRecordId = null; currentChecklistRows = []; $("vwClientChecklistPanel").hidden = true; clearChecklistForm(); clearForm(); status("New client record form ready."); });
     showSignedIn(false);
     status("Not connected. This module is inactive until the company approves and configures its database.");
