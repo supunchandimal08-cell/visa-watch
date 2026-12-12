@@ -80,3 +80,8 @@ A successful RLS policy review alone is insufficient if SQL grants are broader t
 ## Automated SQL configuration assertions
 
 Run `client-records-security-tests.sql` after both client-record migrations in the company-owned Supabase SQL Editor. It asserts RLS is enabled, anon has no direct table privileges, authenticated grants are restricted, audit/guard functions are not browser-callable, the admin-only audit policy exists, and integrity/audit triggers are installed and enabled. A passing SQL assertion is only a configuration check. It does not impersonate Supabase Auth users or prove row-level allow/deny behaviour. Continue the separate browser/API tests with synthetic records and distinct sessions.
+
+
+## Shared course table grant checks
+
+The automated SQL assertion suite also checks `course_verification_records`: anon has no direct table privileges, authenticated has only the required CRUD table grants (with RLS limiting rows and admin-only deletion), the four active-member/admin policies exist, and the trigger-only provenance guard cannot be called through the browser API.
