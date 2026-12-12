@@ -7,7 +7,7 @@
   let client = null;
   let currentUser = null;
   let authSubscription = null;
-  let editingId = null;
+  let editingId = null;\n  let selectedRecordId = null;\n  let editingChecklistId = null;\n  let currentChecklistRows = [];
   const $ = (id) => document.getElementById(id);
   const status = (message, isError = false) => {
     const el = $("vwClientRecordStatus");
@@ -172,6 +172,128 @@
     status("Editing " + row.client_ref + ". Save to update the accessible record.");
     $("vwcRef").scrollIntoView({behavior:"smooth", block:"center"});
   }
+  function clearChecklistForm() {
+    editingChecklistId = null;
+    setValue("vwdLabel", "");
+    setValue("vwdStatus", "Pending");
+    setValue("vwdFollowUp", "");
+    setValue("vwdNote", "");
+    const save = $("vwdSave");
+    if (save) save.textContent = "Add checklist item";
+  }
+  function safeText(tag, text, className) {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    el.textContent = text == null ? "" : String(text);
+    return el;
+  }
+  async function loadChecklist(record) {
+    if (!client || !currentUser || !record?.id) return;
+    selectedRecordId = record.id;
+    const panel = $("vwClientChecklistPanel");
+    panel.hidden = false;
+    $("vwChecklistHeading").textContent = "Document checklist · " + (record.client_ref || "Selected client");
+    clearChecklistForm();
+    try {
+      const {data, error} = await client.from("client_checklist_items")
+        .select("id,client_record_id,item_label,item_status,follow_up_date,counsellor_note,checked_by,checked_at,created_at")
+        .eq("client_record_id", record.id).order("created_at", {ascending:true});
+      if (error) throw error;
+      currentChecklistRows = data || [];
+      const host = $("vwChecklistItems");
+      host.textContent = "";
+      if (!currentChecklistRows.length) host.append(safeText("p","No checklist items added for this client yet.","doc-help"));
+      currentChecklistRows.forEach(item => {
+        const card = document.createElement("article");
+        card.className = "source-card";
+        card.style.cssText = "margin:8px 0;padding:12px";
+        card.append(safeText("strong",item.item_label));
+        card.append(safeText("p","Status: " + item.item_status + (item.follow_up_date ? " · Follow-up: " + item.follow_up_date : ""), "doc-help"));
+        if (item.counsellor_note) card.append(safeText("p",item.counsellor_note,"doc-help"));
+        if (item.item_status === "Verified") {
+          const reviewer = item.checked_by ? "Reviewer account …" + item.checked_by.slice(-8) : "Reviewer recorded";
+          card.append(safeText("p",reviewer + (item.checked_at ? " · " + new Date(item.checked_at).toLocaleString() : ""), "doc-help"));
+        }
+        const edit = safeText("button","Edit item","smallbtn");
+        edit.type = "button";
+        edit.addEventListener("click", () => {
+          editingChecklistId = item.id;
+          setValue("vwdLabel",item.item_label);
+          setValue("vwdStatus",item.item_status);
+          setValue("vwdFollowUp",item.follow_up_date);
+          setValue("vwdNote",item.counsellor_note);
+          $("vwdSave").textContent = "Update checklist item";
+          $("vwdLabel").scrollIntoView({behavior:"smooth",block:"center"});
+        });
+        card.append(edit);
+        host.append(card);
+      });
+      await loadChecklistAudit(currentChecklistRows);
+    } catch (e) {
+      status("Checklist could not be loaded: " + e.message + ". Confirm checklist migration and RLS policies.", true);
+    }
+  }
+  async function saveChecklistItem() {
+    if (!client || !currentUser || !selectedRecordId) {
+      status("Open a client record before adding checklist items.", true); return;
+    }
+    const label = value("vwdLabel");
+    if (!label || label.length > 160) { status("Enter a checklist label (1–160 characters).",true); return; }
+    const row = {
+      item_label: label,
+      item_status: value("vwdStatus"),
+      follow_up_date: value("vwdFollowUp") || null,
+      counsellor_note: value("vwdNote")
+    };
+    if (!["Pending","Received","Verified","Not required"].includes(row.item_status)) {
+      status("Choose a valid checklist status.",true); return;
+    }
+    try {
+      let result;
+      if (editingChecklistId) {
+        result = await client.from("client_checklist_items").update(row).eq("id",editingChecklistId).eq("client_record_id",selectedRecordId).select("id").single();
+      } else {
+        row.client_record_id = selectedRecordId;
+        row.created_by = currentUser.id;
+        result = await client.from("client_checklist_items").insert(row).select("id").single();
+      }
+      if (result.error) throw result.error;
+      clearChecklistForm();
+      status("Checklist item saved. Verification identity and timestamp are database-controlled.");
+      const record = currentChecklistRows[0];
+      await loadChecklist({id:selectedRecordId,client_ref:$("vwChecklistHeading").textContent.split(" · ").slice(1).join(" · ")});
+    } catch (e) {
+      status("Checklist save failed: " + e.message + ". Confirm migrations, active membership and RLS.",true);
+    }
+  }
+  async function loadChecklistAudit(items) {
+    const host = $("vwChecklistAudit");
+    const notice = $("vwChecklistAuditNotice");
+    host.textContent = "";
+    if (!items.length) { notice.textContent = "No checklist audit events yet. Audit history is administrator-only."; return; }
+    try {
+      const {data:admin, error:adminError} = await client.rpc("vw_is_admin");
+      if (adminError) throw adminError;
+      if (!admin) {
+        notice.textContent = "Administrator-only audit history. Current verification details are shown on each checklist item.";
+        return;
+      }
+      const ids = items.map(item => item.id);
+      const {data, error} = await client.from("client_record_audit")
+        .select("record_id,action,actor_user_id,changed_fields,occurred_at")
+        .eq("table_name","client_checklist_items").in("record_id",ids)
+        .order("occurred_at",{ascending:false}).limit(50);
+      if (error) throw error;
+      notice.textContent = "Administrator view · checklist changes only · latest 50 events. Old/new document contents are never stored.";
+      if (!data?.length) { host.textContent = "No audit events found."; return; }
+      data.forEach(event => {
+        const actor = event.actor_user_id ? "Account …" + event.actor_user_id.slice(-8) : "System / unavailable actor";
+        host.append(safeText("p",new Date(event.occurred_at).toLocaleString() + " · " + event.action + " · " + actor + " · Fields: " + (event.changed_fields || []).join(", "),"doc-help"));
+      });
+    } catch (e) {
+      notice.textContent = "Audit history unavailable. Only authorised administrators can read this log.";
+    }
+  }
   async function loadRecords() {
     if (!client || !currentUser) return;
     try {
@@ -218,7 +340,7 @@
     $("vwClientSignOut").addEventListener("click", signOut);
     $("vwcSave").addEventListener("click", saveRecord);
     $("vwcClear").addEventListener("click", clearForm);
-    $("vwClientRefresh").addEventListener("click", loadRecords);
+    $("vwClientRefresh").addEventListener("click", loadRecords);\n    $("vwdSave").addEventListener("click", saveChecklistItem);\n    $("vwdClear").addEventListener("click", clearChecklistForm);
     $("vwClientNew").addEventListener("click", () => { clearForm(); status("New client record form ready."); });
     showSignedIn(false);
     status("Not connected. This module is inactive until the company approves and configures its database.");
