@@ -48,7 +48,7 @@ jobs:
               && grep -Fqi "PhD students are exempt" /tmp/country-rules-review.html \
               && grep -Fqi "from these changes" /tmp/country-rules-review.html \
               && grep -Fqi "official pages do not use identical thresholds" /tmp/country-rules-review.html \
-              && grep -Fqi "EUR 891.80 per month" /tmp/country-rules-review.html \
+              && grep -Fqi "€891.80 per month" /tmp/country-rules-review.html \
               && grep -Fqi "EUR 10,179.85 for the first academic year" /tmp/country-rules-review.html \
               && grep -Fqi "EUR 600/month for the student" /tmp/country-rules-review.html \
               && grep -Fqi "consular jurisdiction of the Embassy of Spain in New Delhi" /tmp/country-rules-review.html \
@@ -93,7 +93,7 @@ jobs:
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: USA student visa audit detail missing: $expected"; exit 1; }
           done
           # Guard France's December 2026 SMIC-indexed student resources threshold.
-          for expected in "47% of the gross monthly SMIC" "EUR 891.80 per month" "from 1 December 2026" "Côte-d'Or Prefecture"; do
+          for expected in "47% of the gross monthly SMIC" "€891.80 per month" "from 1 December 2026" "Côte-d'Or Prefecture"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: France student funds update missing: $expected"; exit 1; }
           done
           # Guard Germany and Netherlands student financial/work rules and Sri Lanka application routes.
