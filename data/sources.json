@@ -315,13 +315,13 @@
       "country": "Finland",
       "name": "Finnish Immigration Service — Residence permit for studies",
       "url": "https://migri.fi/en/residence-permit-application-for-studies",
-      "note": "Official government or EU country-guidance source. Automated monitoring checks availability and may compare visible page text; any alert is only a prompt for human review, not confirmation of a legal or policy change. Verify the current route, nationality, institution, course, funds, work conditions and application location with the competent national authority before counselling.",
+      "note": "Rechecked 12 Dec 2026 against Migri's current study-permit page. First permit requires at least €800/month and €9,600 for a study period of one year or longer, plus tuition if unpaid; first-time applicant cannot rely on future work. Verify six-month bank statement, own personal-use account, tuition payment, insurance and programme eligibility. Paid employment is generally limited to an average 30 hours/week; degree-required internship/diploma work is treated separately only when genuinely part of the programme. Confirm current fees and applicant-specific conditions in Enter Finland before filing.",
       "source_owner": "Finnish Immigration Service (Migri)",
       "jurisdiction": "National — Finland",
       "category": "Student residence permit",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-08"
+      "verification_mode": "Manual review against current Migri requirements; check fees, insurance and applicant-specific details at filing",
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Sweden",
@@ -1307,6 +1307,30 @@
       "verification_mode": "Manual review; institution-specific administrative fee and process",
       "last_verified": "2026-12-12",
       "note": "Confirms 2026/27 €1,062 net/month multiplied by the planned months and accepted evidence routes including scholarship/loan, Annex 32 and institution blocked account. University of Liège adds its own €150 administrative fee to its blocked-account process; do not confuse this with the national visa handling fee or general government fees."
+    },
+    {
+      "country": "Finland",
+      "name": "Finnish Immigration Service — Income requirement for students",
+      "url": "https://migri.fi/en/income-requirement-for-students",
+      "source_owner": "Finnish Immigration Service (Migri)",
+      "jurisdiction": "National — Finland",
+      "category": "Student financial evidence and sponsor restrictions",
+      "source_type": "Official government guidance",
+      "verification_mode": "Manual review; first-permit and extension rules differ",
+      "last_verified": "2026-12-12",
+      "note": "Confirms €800/month and €9,600 for a first-year application lasting at least one year. Six-month bank statement; funds generally in applicant's own personal-use account. Private sponsorship promises from relatives/friends/employers are not accepted as proof by themselves; transferred funds may trigger source-of-funds evidence. Tuition is additional if unpaid. Free accommodation and meals can alter the required amount only with institutional evidence."
+    },
+    {
+      "country": "Finland",
+      "name": "Finnish Immigration Service — Information for students and working during studies",
+      "url": "https://migri.fi/en/information-for-students",
+      "source_owner": "Finnish Immigration Service (Migri)",
+      "jurisdiction": "National — Finland",
+      "category": "Student work rights and study progress",
+      "source_type": "Official government guidance",
+      "verification_mode": "Manual review; individual permit conditions and internship status must be checked",
+      "last_verified": "2026-12-12",
+      "note": "Confirms paid work up to an average 30 hours/week (1,560 hours/year); some weeks may exceed if the annual average stays within the cap. Degree-required internship/diploma work is treated separately only when part of the degree. For first study permit, future work cannot secure the required initial funds. Check employer hours and study progress."
     }
   ]
 }
