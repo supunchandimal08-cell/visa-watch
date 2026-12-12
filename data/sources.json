@@ -1115,6 +1115,17 @@
       "source_type": "Official eligibility register guidance",
       "verification_mode": "Check both live official lists for exact course and campus",
       "last_verified": "2026-12-12"
+    },
+    {
+      "country": "Cyprus",
+      "name": "Cyprus Migration Department — Economic activities by students",
+      "url": "https://www.gov.cy/mip-md/en/documents/economic-activities-by-students/",
+      "note": "Official national guidance reviewed 12 Dec 2026. Paid work is limited to specified occupations/sectors and conditions in the current Minister of Labour order. Maximum 20 hours/week during teaching periods and 38 hours/week during class breaks; employment contract must be submitted to the District Labour Office for approval with the study timetable. Do not describe as unrestricted work or guaranteed employment.",
+      "source_owner": "Cyprus Migration Department / Ministry of Labour and Social Insurance",
+      "jurisdiction": "National — Cyprus",
+      "category": "Student employment limits and labour-office contract approval",
+      "source_type": "Official government guidance",
+      "verification_mode": "Manual verification of current Ministerial Order, permitted sectors and contract approval"
     }
   ]
 }
