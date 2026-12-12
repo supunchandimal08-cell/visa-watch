@@ -222,6 +222,19 @@ jobs:
           for field in checklist_fields:
               if field not in schema or field not in client_js:
                   raise SystemExit(f"Checklist field is missing from schema or browser integration: {field}")
+          # User-controlled client content must be rendered as text, never parsed as HTML.
+          forbidden_sinks = ["innerHTML", "outerHTML", "insertAdjacentHTML", "document.write"]
+          for sink in forbidden_sinks:
+              if sink in client_js:
+                  raise SystemExit(f"Unsafe client-record DOM sink found: {sink}")
+          if "console.log" in client_js or "console.warn" in client_js or "console.error" in client_js:
+              raise SystemExit("Client-record browser integration must not log potentially sensitive client data.")
+          for max_length in ["age_range: 30", "nationality: 80", "current_residence: 100",
+                             "destination: 80", "qualification_summary: 1000",
+                             "english_level: 50", "study_interest: 500",
+                             "funding_category: 80", "next_action: 500"]:
+              if max_length not in client_js:
+                  raise SystemExit(f"Browser validation limit missing: {max_length}")
           audit_trigger = schema[schema.find("create or replace function public.vw_audit_client_changes()"):]
           for trigger in [
               "after insert or update or delete on public.client_records",
