@@ -123,12 +123,12 @@
       "country": "Canada",
       "name": "IRCC — Proof of financial support for study permit",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
-      "note": "Official IRCC financial-support evidence and amounts. Check current annual living-cost amount, tuition, travel costs, family size and application date; detection is not legal interpretation.",
+      "note": "Official IRCC financial-support guidance reviewed 12 Dec 2026. For study permit applications made on or after 1 Sep 2026, the published annual living-expense amount for one applicant outside Quebec is CAD 23,448; this excludes tuition and transportation. Add first-year tuition and travel, account for accompanying family members and Quebec's separate rules, and explain the source and availability of funds. For programmes longer than one year, also explain how the full duration will be funded. IRCC expressly requires funds without relying on work in Canada. Recheck amount against application date and family size; detection is not legal interpretation.",
       "source_owner": "Immigration, Refugees and Citizenship Canada (IRCC)",
       "jurisdiction": "Federal — Canada",
       "category": "Study permit financial evidence",
       "source_type": "Official government guidance",
-      "verification_mode": "Availability-only automated check; verify current amounts, family size and application date",
+      "verification_mode": "Official page reviewed; manually recheck application-date, family-size and Quebec rules",
       "last_verified": "2026-12-12"
     },
     {
@@ -1222,6 +1222,18 @@
       "category": "Sri Lanka student visa application guidance",
       "source_type": "Official embassy information leaflet (PDF)",
       "verification_mode": "Manual review against current NDVO and ISD instructions",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "country": "UK",
+      "name": "GOV.UK Student visa — money you need",
+      "url": "https://www.gov.uk/student-visa/money",
+      "source_owner": "UK Visas and Immigration (Home Office)",
+      "jurisdiction": "National — United Kingdom",
+      "category": "Student visa financial requirement",
+      "source_type": "Official government guidance",
+      "note": "Official GOV.UK financial requirement page reviewed 12 Dec 2026. The page currently states maintenance funds of GBP 1,570 per month for study in London and GBP 1,203 per month outside London, for up to 9 months, in addition to unpaid first-year course fees (up to 9 months). Funds generally must be held for 28 consecutive days, with the 28-day period ending within 31 days before application. Check exemptions, dependants, CAS fees already paid and the exact application-date rule before calculating. Do not include expected part-time earnings as funds. Detection is not legal interpretation.",
+      "verification_mode": "Official page reviewed; verify current amount, exemptions and 28-day evidence rule at application",
       "last_verified": "2026-12-12"
     }
   ]
