@@ -52,13 +52,13 @@
       "country": "USA",
       "name": "U.S. Department of State — Student Visa (F/M categories, SEVIS and Form I-20)",
       "url": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html",
-      "note": "Manual counsellor review required. Verify correct F-1 or M-1 category, SEVP-certified school/programme, SEVIS registration and signed Form I-20, DS-160, academic preparation, credible funds based on the school's I-20 estimate, intent to depart after authorised study, and current Colombo post instructions. Current published fees: USD 185 nonimmigrant visa application fee (DOS) plus separate USD 350 I-901 SEVIS fee for F/M students; recheck official fee pages before payment and match the I-901 receipt to the current I-20 SEVIS ID. New F/M visas may be issued up to 365 days before course start, but new students may not enter more than 30 days before start. Visa issuance does not guarantee admission at the port of entry. Sri Lankan residents should follow current post-location guidance for their country of nationality or residence. No universal government bank-balance amount. Detection is not legal interpretation.",
+      "note": "Manual counsellor review required. Rechecked 12 Dec 2026 against the U.S. Department of State student-visa page: verify correct F-1 or M-1 category, SEVP-certified school/programme, SEVIS registration and signed Form I-20, DS-160, academic preparation, credible funds based on the school's I-20 estimate, intent to depart after authorised study, and current Colombo post instructions. Published fees remain USD 185 nonimmigrant visa application fee (DOS) plus separate USD 350 I-901 SEVIS fee for F/M students; verify both official fee pages immediately before payment and match I-901 receipt to the current I-20 SEVIS ID. New F/M visas may be issued up to 365 days before course start, but new students may not enter more than 30 days before start. A visa does not guarantee admission at the port of entry. Sri Lankan residents must follow current post/location guidance; do not mistake Colombo immigrant-visa checklist steps for F/M student-visa requirements. No universal government bank-balance amount. Detection is not legal interpretation.",
       "source_owner": "U.S. Department of State",
       "jurisdiction": "Federal — United States",
       "category": "F-1/M-1 student visa",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; manual legal review required",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "UAE / Dubai",
@@ -735,15 +735,15 @@
     },
     {
       "country": "USA",
-      "name": "USCIS — Students and Employment",
+      "name": "U.S. Citizenship and Immigration Services — Students and Employment",
       "url": "https://www.uscis.gov/working-united-states/students-and-exchange-visitors/students-and-employment",
       "source_owner": "U.S. Citizenship and Immigration Services (USCIS)",
       "jurisdiction": "Federal — United States",
-      "category": "F-1 and M-1 student employment, CPT and OPT",
-      "source_type": "Official federal immigration guidance",
-      "note": "Explains F-1 on-campus and authorised off-campus work, CPT, OPT and M-1 practical training. Check DSO recommendation, USCIS authorisation/EAD and current rule changes before employment begins.",
-      "verification_mode": "Availability/page-text monitoring; manual work-authorisation review required",
-      "last_verified": "2026-12-08"
+      "category": "F-1/M-1 eligibility and student employment",
+      "source_type": "Official government guidance",
+      "note": "Official USCIS overview: F/M student eligibility includes SEVP-approved school, full-time enrolment, English proficiency or pathway, sufficient funds and foreign residence. F-1 off-campus work is generally prohibited during the first academic year except limited authorised routes; check the student's status, DSO authorization and USCIS rules before any employment advice.",
+      "verification_mode": "Manual review; individual employment authorization and status conditions must be checked",
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Latvia",
@@ -1235,6 +1235,18 @@
       "note": "Official GOV.UK financial requirement page reviewed 12 Dec 2026. The page currently states maintenance funds of GBP 1,570 per month for study in London and GBP 1,203 per month outside London, for up to 9 months, in addition to unpaid first-year course fees (up to 9 months). Funds generally must be held for 28 consecutive days, with the 28-day period ending within 31 days before application. Check exemptions, dependants, CAS fees already paid and the exact application-date rule before calculating. Do not include expected part-time earnings as funds. Detection is not legal interpretation.",
       "verification_mode": "Official page reviewed; verify current amount, exemptions and 28-day evidence rule at application",
       "last_verified": "2026-12-12"
+    },
+    {
+      "country": "USA",
+      "name": "U.S. Immigration and Customs Enforcement — I-901 SEVIS Fee FAQ",
+      "url": "https://www.ice.gov/sevis/i901/faq",
+      "source_owner": "U.S. Immigration and Customs Enforcement (ICE) / SEVP",
+      "jurisdiction": "Federal — United States",
+      "category": "SEVIS fee and payment timing",
+      "source_type": "Official government fee guidance",
+      "verification_mode": "Manual review; recheck fee, exemptions and payment timing before payment",
+      "last_verified": "2026-12-12",
+      "note": "Official ICE FAQ states the I-901 SEVIS fee for F-1/M-1 students is USD 350, separate from the visa application fee. Pay after receiving the Form I-20 and before the visa interview when required; verify the receipt matches the current SEVIS ID. Check exemptions and reapplication cases on the live FAQ."
     }
   ]
 }
