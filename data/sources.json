@@ -1126,6 +1126,18 @@
       "category": "Student employment limits and labour-office contract approval",
       "source_type": "Official government guidance",
       "verification_mode": "Manual verification of current Ministerial Order, permitted sectors and contract approval"
+    },
+    {
+      "country": "France",
+      "name": "Côte-d'Or Prefecture — student residence minimum resources updated 1 December 2026",
+      "url": "https://www.cote-dor.gouv.fr/layout/set/print/Demarches/Titres-de-sejour-Asile-Parcours-d-integration-republicaine/Titres.-documents-de-sejour/Titre-de-sejour-pour-etudes-actualisation-du-montant-minimum-des-ressources-au-1er-decembre-2026",
+      "source_owner": "French State — Prefecture of Côte-d'Or",
+      "jurisdiction": "National student residence rule; local prefecture publication",
+      "category": "Student financial resources",
+      "source_type": "Official government update",
+      "verification_mode": "Manual review of filing-date SMIC-linked threshold required",
+      "last_verified": "2026-12-12",
+      "note": "Official update published 7 December 2026 states EUR 891.80/month from 1 December 2026, replacing EUR 877.50 after SMIC increase. Legal formula is 47% of gross monthly SMIC under Decree 2026-526. Recalculate if SMIC changes; tuition is separate."
     }
   ]
 }
