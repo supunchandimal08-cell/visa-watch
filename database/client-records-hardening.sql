@@ -25,6 +25,25 @@ begin
        and not public.vw_is_admin() then
       raise exception 'Only an admin can reassign a client record';
     end if;
+    -- Preserve the original server timestamp unless the staff confirmation changes.
+    -- Browser-supplied consent timestamps are never trusted.
+    if new.consent_method is distinct from old.consent_method then
+      if nullif(btrim(new.consent_method), '') is not null then
+        new.consent_recorded_at := now();
+      else
+        new.consent_recorded_at := null;
+      end if;
+    else
+      new.consent_recorded_at := old.consent_recorded_at;
+    end if;
+  end if;
+
+  if tg_op = 'INSERT' then
+    if nullif(btrim(new.consent_method), '') is not null then
+      new.consent_recorded_at := now();
+    else
+      new.consent_recorded_at := null;
+    end if;
   end if;
 
   if new.assigned_to is not null and not exists (
