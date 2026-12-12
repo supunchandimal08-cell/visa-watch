@@ -259,6 +259,15 @@ jobs:
               "pg_policies",
               "pg_trigger",
               "Only admins read client audit",
+              "pg_get_functiondef",
+              "new.created_by is distinct from auth.uid()",
+              "new.assigned_to is distinct from old.assigned_to",
+              "new.consent_recorded_at := old.consent_recorded_at",
+              "new.client_record_id is distinct from old.client_record_id",
+              "new.checked_by := auth.uid()",
+              "new.updated_by := auth.uid()",
+              "old_values",
+              "new_values",
               "raise notice 'PASS:"
           ]
           missing = [item for item in required if item not in sql]
