@@ -59,16 +59,27 @@ The client records table must use `database/client-records-hardening.sql` immedi
 
 The shared course research table must use `database/course-records-access-hardening.sql` after both schemas above. Active allow-listed staff can read and update shared course records; inserts must identify the signed-in creator; only admins can delete. The browser panel no longer offers account creation. Public sign-up must also be disabled in Supabase settings, and actual role/RLS tests remain mandatory.
 
-## Website integration requirements (not yet implemented)
+## Website integration status — initial gated module implemented
 
-The static GitHub Pages / Cloudflare Assets website must not connect using a Supabase `service_role` or secret key. A future integration must use the Supabase project URL and publishable/anon key only in the browser, with Authentication and RLS enforced on every table. Never put secret keys in JavaScript, GitHub, Worker assets or chat.
+The repository now contains supabase-client-records.js and a gated client-record workspace in index.html. The first implementation supports:
+- Supabase project connection using only a publishable key in the browser.
+- Existing staff sign-in and sign-out; no public sign-up flow.
+- Session-change handling and hiding/clearing the client list after sign-out.
+- Create, list and update of minimal client case metadata; new cases are assigned to the signed-in counsellor.
+- Required client reference, age range, destination, application stage and privacy/consent confirmation.
+- No document upload, passport/NIC fields, bank details, phone-number fields, or client document contents.
 
-Before integration, implement and test:
-- Sign-in, sign-out, password recovery, MFA policy and session expiry.
-- No client-record screen or API response for signed-out users.
-- RLS tests for every role and every table, including checklist and audit access.
-- Safe form validation, output escaping, error handling and no sensitive values in browser logs.
-- Admin-only staff provisioning and access removal.
-- A privacy notice, retention schedule, backup/restore and incident process.
+This is code in the repository, not a live database connection. No Supabase project credentials have been configured. The workspace remains behind sign-in and the page explicitly warns that real client data must not be entered before approval and testing.
 
-Do not switch the existing local-browser tracker to real client data until these checks pass. The current dashboard and interview worksheet remain demonstration/intake aids only; they do not submit records to a shared company database.
+The static GitHub Pages / Cloudflare Assets website must never connect using a Supabase service_role or secret key. Only the project URL and publishable key may be used in the browser. Never put secret keys in JavaScript, GitHub, Worker assets or chat.
+
+Still required before production:
+- Company approval, privacy/provider review and a company-owned project.
+- Run and review both client-record SQL migrations in that project.
+- Disable public sign-up and provision named staff accounts; verify MFA and session expiry.
+- Password recovery and account-offboarding procedures.
+- RLS tests using separate admin, counsellor A, counsellor B, inactive and signed-out accounts, through the browser client.
+- Implement and test checklist management, admin team management and a proper audit-history view.
+- Backup/restore, retention/deletion, incident response and written production sign-off.
+
+Do not switch the existing local-browser tracker or this gated module to real client data until all checks pass. The current dashboard and interview worksheet remain demonstration/intake aids only; they do not become an approved company client system merely because this UI is present.
