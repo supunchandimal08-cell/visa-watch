@@ -13,6 +13,7 @@ on:
       - "worker.js"
       - "supabase-course-records.js"
       - "data/**"
+      - "database/**"
       - "monitor.py"
       - "wrangler.jsonc"
       - ".assetsignore"
@@ -139,6 +140,11 @@ jobs:
               "alter table public.client_record_audit enable row level security",
               "Only admins read client audit",
           ]
+          # Every PL/pgSQL body in the hardening migration must have a matching dollar-quote terminator.
+          if hardening.count("as $$") != hardening.count("$$;"):
+              raise SystemExit("Client-record hardening SQL has an unmatched dollar-quoted function body.")
+          if "end;\\n$;" in hardening or "end;\\r\\n$;" in hardening:
+              raise SystemExit("Client-record hardening SQL contains a malformed single-dollar function terminator.")
           required_hardening = [
               "vw_guard_client_record_changes",
               "vw_guard_client_checklist_changes",
