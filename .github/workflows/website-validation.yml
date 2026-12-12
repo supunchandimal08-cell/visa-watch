@@ -199,6 +199,8 @@ jobs:
               raise SystemExit("Shared course-record hardening SQL contains a malformed function terminator.")
           if "not connected to the live VisaWatch website" not in setup:
               raise SystemExit("Client-record setup must clearly state it is not live/connected.")
+          if "Run `client-records-security-tests.sql`" not in setup:
+              raise SystemExit("Client-record setup must include the SQL security assertion run.")
 
           # Keep browser-selected fields aligned with the database schema.
           client_js = Path("supabase-client-records.js").read_text(encoding="utf-8")
