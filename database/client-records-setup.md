@@ -84,3 +84,8 @@ Still required before production:
 - Backup/restore, retention/deletion, incident response and written production sign-off.
 
 Do not switch the existing local-browser tracker or this gated module to real client data until all checks pass. The current dashboard and interview worksheet remain demonstration/intake aids only; they do not become an approved company client system merely because this UI is present.
+
+
+## Administrator staff management hardening
+
+The website's administrator-only Staff access panel manages role and active status for existing Auth accounts already approved and provisioned through the company's controlled process. It does not create Auth accounts, invite staff or expose email addresses. A database trigger prevents an administrator from changing their own role/active flag and prevents demoting, deactivating or deleting the last active administrator. A second active admin is required for those changes. Apply the updated client-records-hardening.sql after the base schema. Test these rules in a disposable project before any production use.
