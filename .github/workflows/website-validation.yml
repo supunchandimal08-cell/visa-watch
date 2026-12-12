@@ -133,6 +133,7 @@ jobs:
           schema = Path("database/client-records-schema.sql").read_text(encoding="utf-8")
           hardening = Path("database/client-records-hardening.sql").read_text(encoding="utf-8")
           setup = Path("database/client-records-setup.md").read_text(encoding="utf-8")
+          course_hardening = Path("database/course-records-access-hardening.sql").read_text(encoding="utf-8")
           required_schema = [
               "alter table public.team_members enable row level security",
               "alter table public.client_records enable row level security",
@@ -162,6 +163,19 @@ jobs:
           for item in required_hardening:
               if item.lower() not in hardening.lower():
                   raise SystemExit(f"Client-record hardening check missing: {item}")
+          required_course_hardening = [
+              "vw_guard_course_record_changes",
+              "new.created_by is distinct from old.created_by",
+              "new.updated_by := auth.uid()",
+              "before insert or update on public.course_verification_records",
+          ]
+          for item in required_course_hardening:
+              if item.lower() not in course_hardening.lower():
+                  raise SystemExit(f"Shared course-record hardening check missing: {item}")
+          if course_hardening.count("as $$") != course_hardening.count("$$;"):
+              raise SystemExit("Shared course-record hardening SQL has an unmatched dollar-quoted function body.")
+          if "end;" + chr(10) + "$;" in course_hardening:
+              raise SystemExit("Shared course-record hardening SQL contains a malformed function terminator.")
           if "not connected to the live VisaWatch website" not in setup:
               raise SystemExit("Client-record setup must clearly state it is not live/connected.")
           print("PASS: client-record RLS, audit, provenance hardening and pre-deployment warning are present.")
