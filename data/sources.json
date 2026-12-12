@@ -1091,6 +1091,30 @@
       "source_type": "Official government service",
       "verification_mode": "Manual review; employer and authority confirmation",
       "last_verified": "2026-12-12"
+    },
+    {
+      "country": "Ireland",
+      "name": "ISD — Interim List of Eligible Programmes (ILEP) and TrustEd Ireland transition",
+      "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/interim-list-of-eligible-programmes-ilep/",
+      "note": "Official ISD page reviewed 12 Dec 2026. ILEP is closed to new provider applications; final ILEP update was 20 June 2025. Existing listed providers may continue recruiting while ILEP remains in operation and they remain compliant. Providers without existing ILEP listings must obtain QQI authorisation to use the TrustEd Ireland statutory quality mark. Verify the exact programme and campus, not only the provider name.",
+      "source_owner": "Immigration Service Delivery (ISD), Ireland",
+      "jurisdiction": "National — Ireland",
+      "category": "Eligible programmes and TrustEd transition",
+      "source_type": "Official immigration guidance",
+      "verification_mode": "Manual review against live ILEP and TrustEd programme lists",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "country": "Ireland",
+      "name": "TrustEd Ireland — Check eligible courses for study visas",
+      "url": "https://www.trustedireland.ie/check-eligible-courses-for-study-visas",
+      "note": "Official QQI / TrustEd Ireland eligibility checker reviewed 12 Dec 2026. Applicants must check both the ISD ILEP programme list and the TrustEd Ireland authorised-provider programme list because eligible programmes may appear on either list. The exact programme must be eligible; a provider's TrustEd authorisation alone does not make every course immigration-eligible.",
+      "source_owner": "Quality and Qualifications Ireland (QQI) / TrustEd Ireland",
+      "jurisdiction": "National — Ireland",
+      "category": "Eligible programme verification",
+      "source_type": "Official eligibility register guidance",
+      "verification_mode": "Check both live official lists for exact course and campus",
+      "last_verified": "2026-12-12"
     }
   ]
 }
