@@ -1427,6 +1427,18 @@
       "verification_mode": "Manual review of current checklist and submission location required",
       "last_verified": "2026-12-12",
       "note": "Official study-visa checklist surfaced 12 Dec 2026. Lists living costs of PLN 1,010/month for intended stay plus accommodation and PLN 2,500 return travel for applicants in the relevant country group; evidence may be applicant or sponsor funds. The checklist's VFS location must be confirmed directly for Sri Lanka residents; do not assume Colombo or travel to India without written mission/VFS confirmation. Distinguish this entry-visa checklist from the later in-country MOS temporary residence procedure."
+    },
+    {
+      "country": "Ireland",
+      "name": "Irish Department of Justice — AVATS online visa-fee payment country coverage (Nov 2026)",
+      "url": "https://www.irishimmigration.ie/wp-content/uploads/2026/11/AVATS-Online-Payments-CountryCoverage-PDF-November-2026.pdf",
+      "source_owner": "Department of Justice, Home Affairs and Migration — Ireland",
+      "jurisdiction": "National — Ireland; online payment coverage includes Sri Lanka",
+      "category": "Visa fee payment process",
+      "source_type": "Official government notice",
+      "verification_mode": "Manual check of live AVATS payment availability required",
+      "last_verified": "2026-12-12",
+      "note": "Official November 2026 country-coverage PDF includes Sri Lanka among countries whose residents can pay Irish visa fees online as part of AVATS. This confirms payment availability only; it does not determine where physical documents/passport must be submitted. Follow the individual AVATS summary and current NDVO/Consulate instructions."
     }
   ]
 }
