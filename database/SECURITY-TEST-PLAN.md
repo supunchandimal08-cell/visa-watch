@@ -75,3 +75,8 @@ The hardening migration revokes table privileges from both `anon` and `authentic
 - The audit trigger writer function is not directly executable by browser roles.
 
 A successful RLS policy review alone is insufficient if SQL grants are broader than intended. Supabase's current guidance explicitly requires checking grants as well as RLS and adding automated allow/deny tests for each operation. See https://supabase.com/docs/guides/database/row-level-security.
+
+
+## Automated SQL configuration assertions
+
+Run `client-records-security-tests.sql` after both client-record migrations in the company-owned Supabase SQL Editor. It asserts RLS is enabled, anon has no direct table privileges, authenticated grants are restricted, audit/guard functions are not browser-callable, the admin-only audit policy exists, and integrity/audit triggers are installed and enabled. A passing SQL assertion is only a configuration check. It does not impersonate Supabase Auth users or prove row-level allow/deny behaviour. Continue the separate browser/API tests with synthetic records and distinct sessions.
