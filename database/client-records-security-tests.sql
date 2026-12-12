@@ -5,8 +5,8 @@ do $$
 declare
   t text;
   tr text;
-  tbls text[] := array['team_members','client_records','client_checklist_items','client_record_audit'];
-  triggers text[] := array['guard_client_record_changes','guard_client_checklist_changes','audit_client_record_changes','audit_client_checklist_changes','set_client_record_updated_at','guard_team_member_changes'];
+  tbls text[] := array['team_members','client_records','client_checklist_items','client_record_audit','course_verification_records'];
+  triggers text[] := array['guard_client_record_changes','guard_client_checklist_changes','audit_client_record_changes','audit_client_checklist_changes','set_client_record_updated_at','guard_team_member_changes','guard_course_record_changes'];
 begin
   foreach t in array tbls loop
     if to_regclass('public.'||t) is null then raise exception 'FAIL missing table public.%',t; end if;
@@ -49,7 +49,7 @@ begin
     end if;
   end loop;
 
-  if (select count(*) from pg_policies where schemaname='public' and tablename=any(tbls)) < 11 then
+  if (select count(*) from pg_policies where schemaname='public' and tablename=any(tbls)) < 15 then
     raise exception 'FAIL expected RLS policies missing';
   end if;
   if not exists(select 1 from pg_policies where schemaname='public' and tablename='client_record_audit'
@@ -59,6 +59,26 @@ begin
   if exists(select 1 from pg_policies where schemaname='public' and tablename='client_record_audit'
       and cmd in ('INSERT','UPDATE','DELETE','ALL')) then
     raise exception 'FAIL direct audit mutation policy exists';
+  end if;
+
+
+  if not exists(select 1 from pg_policies where schemaname='public'
+      and tablename='course_verification_records' and cmd='SELECT'
+      and policyname='Active VisaWatch members read course records')
+     or not exists(select 1 from pg_policies where schemaname='public'
+      and tablename='course_verification_records' and cmd='INSERT'
+      and policyname='Active VisaWatch members add course records')
+     or not exists(select 1 from pg_policies where schemaname='public'
+      and tablename='course_verification_records' and cmd='UPDATE'
+      and policyname='Active VisaWatch members update course records')
+     or not exists(select 1 from pg_policies where schemaname='public'
+      and tablename='course_verification_records' and cmd='DELETE'
+      and policyname='Only VisaWatch admins delete course records') then
+    raise exception 'FAIL shared course-record active-member/admin policies missing';
+  end if;
+  if has_function_privilege('anon','public.vw_guard_course_record_changes()','EXECUTE')
+     or has_function_privilege('authenticated','public.vw_guard_course_record_changes()','EXECUTE') then
+    raise exception 'FAIL browser role can execute course-record trigger guard';
   end if;
 
   foreach tr in array triggers loop
