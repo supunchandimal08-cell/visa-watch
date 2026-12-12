@@ -80,7 +80,7 @@ Still required before production:
 - Disable public sign-up and provision named staff accounts; verify MFA and session expiry.
 - Password recovery and account-offboarding procedures.
 - RLS tests using separate admin, counsellor A, counsellor B, inactive and signed-out accounts, through the browser client.
-- Implement and test checklist management, admin team management and a proper audit-history view.
+- The repository now contains the gated checklist editor, database-attributed verification metadata, an administrator-only checklist audit view, and an administrator-only staff role/active-status panel. These are implemented in code but still require end-to-end testing in a disposable Supabase project with separate accounts.
 - Backup/restore, retention/deletion, incident response and written production sign-off.
 
 Do not switch the existing local-browser tracker or this gated module to real client data until all checks pass. The current dashboard and interview worksheet remain demonstration/intake aids only; they do not become an approved company client system merely because this UI is present.
