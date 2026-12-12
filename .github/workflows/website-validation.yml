@@ -221,8 +221,6 @@ jobs:
               'client.from("client_checklist_items")',
               'client.from("client_record_audit")',
               'client.rpc("vw_is_admin")',
-              'new.checked_by := auth.uid()',
-              'new.checked_at := now()',
               'selectedRecordId = null',
               'checklist.hidden = true',
               'await loadChecklist(row)',
