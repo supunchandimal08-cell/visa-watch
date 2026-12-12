@@ -327,13 +327,13 @@
       "country": "Sweden",
       "name": "Swedish Migration Agency — Higher-education studies",
       "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
-      "note": "Official government or EU country-guidance source. Automated monitoring checks availability and may compare visible page text; any alert is only a prompt for human review, not confirmation of a legal or policy change. Verify the current route, nationality, institution, course, funds, work conditions and application location with the competent national authority before counselling.",
+      "note": "Rechecked 12 Dec 2026. For 2026 applications, maintenance is SEK 10,656/month for the full requested permit period; additional family amounts apply. Full-time on-site admission, tuition paid before application, valid passport, and comprehensive health insurance for studies under one year are required. For bachelor's/master's permits granted on/after 11 Jun 2026, work is generally capped at 15 hours/week during semesters; June-August and specified education-connected/academic work are exceptions. Study progress thresholds are 37.5 credits in year one and 45 credits/year from year two; address notification within 30 days applies unless population registration. Check grant/decision date, not application date. Personal assets, scholarships, eligible grants/loans, qualifying organisational sponsors and documented employment may be considered; private individuals are not formal sponsors and family funds must be transferred to an accessible account in student's name. Bank statement issued no more than four months before permit start. No future part-time earnings as a substitute for required funds.",
       "source_owner": "Swedish Migration Agency",
       "jurisdiction": "National — Sweden",
       "category": "Student residence permit",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-09"
+      "verification_mode": "Manual review against current Swedish Migration Agency guidance and 2026 legislative update; check individual permit decision date and study level",
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Austria",
@@ -1331,6 +1331,42 @@
       "verification_mode": "Manual review; individual permit conditions and internship status must be checked",
       "last_verified": "2026-12-12",
       "note": "Confirms paid work up to an average 30 hours/week (1,560 hours/year); some weeks may exceed if the annual average stays within the cap. Degree-required internship/diploma work is treated separately only when part of the degree. For first study permit, future work cannot secure the required initial funds. Check employer hours and study progress."
+    },
+    {
+      "country": "Sweden",
+      "name": "Swedish Migration Agency — New rules for residence permits for studies in higher education (11 June 2026)",
+      "url": "https://www.migrationsverket.se/en/newsarchive/newrulesforresidencepermitsforstudiesinhighereducation.5.7e7ff7f619e5ace55a714.html",
+      "source_owner": "Swedish Migration Agency (Migrationsverket)",
+      "jurisdiction": "National — Sweden",
+      "category": "2026 student work cap, study progress and address notification",
+      "source_type": "Official government legislative update",
+      "verification_mode": "Manual review; apply transitional provisions by decision date and study level",
+      "last_verified": "2026-12-12",
+      "note": "Official update, last updated 21 Aug 2026. New rules entered into force 11 Jun 2026 for first-/second-cycle higher-education study permits: generally max 15 hours/week during semesters; unrestricted June-August and specified education-connected/academic work exceptions; study progress 37.5 credits in year one and 45 credits/year thereafter; notify Migration Agency of address within 30 days unless population registration. Rules apply to decisions made on/after 11 Jun, even if application was filed earlier. Work above limits can risk revocation/refusal."
+    },
+    {
+      "country": "Sweden",
+      "name": "Sweden Abroad — Residence permit information for Sri Lanka",
+      "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/sri-lanka/going-to-sweden/residence-permit/",
+      "source_owner": "Sweden Abroad / Embassy of Sweden in New Delhi",
+      "jurisdiction": "Sri Lankan residents; Embassy of Sweden New Delhi",
+      "category": "Sri Lanka residence-permit biometrics and mission routing",
+      "source_type": "Official diplomatic mission guidance",
+      "verification_mode": "Manual review; confirm opening hours and appointment arrangements before travel",
+      "last_verified": "2026-12-12",
+      "note": "Sri Lanka-specific page states residence-permit biometrics must be submitted at the Embassy of Sweden in New Delhi during migration-section opening hours. The Colombo honorary consulate is listed for residence-card collection by appointment, not biometrics. For application-specific instructions and any passport check, follow the Migration Agency email and contact the Embassy migration section; do not assume Schengen visa VFS arrangements apply to residence permits."
+    },
+    {
+      "country": "Sweden",
+      "name": "Sweden Abroad — New Delhi Embassy contact and migration section",
+      "url": "https://www.swedenabroad.se/en/embassies/india-new-delhi/contact/",
+      "source_owner": "Embassy of Sweden in New Delhi",
+      "jurisdiction": "Sri Lanka, India and regional applicants under New Delhi mission",
+      "category": "Migration contact and appointment information",
+      "source_type": "Official diplomatic mission contact",
+      "verification_mode": "Manual review; current hours and appointment requirements can change",
+      "last_verified": "2026-12-12",
+      "note": "Embassy migration email migration.new-delhi@gov.se; direct migration telephone +91 11 4566 6300. Check current biometric/passport-check and appointment arrangements before travel; original passport required for visits. The website lists separate migration-section timings."
     }
   ]
 }
