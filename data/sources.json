@@ -1174,6 +1174,54 @@
       "verification_mode": "Follow IND decision letter and current Colombo appointment instructions",
       "last_verified": "2026-12-12",
       "note": "After IND approval, eligible applicants arrange MVV sticker appointment at the Dutch Embassy in Colombo, subject to decision-letter instructions and current appointment availability."
+    },
+    {
+      "country": "Ireland",
+      "name": "Irish Immigration Service — Overseas visa offices (New Delhi accepts Sri Lanka)",
+      "url": "https://www.irishimmigration.ie/visa-offices/",
+      "note": "Official ISD visa office directory states the New Delhi office accepts visa applications from India, Bangladesh, Nepal and Sri Lanka. Confirm exact case allocation and submission instructions.",
+      "source_owner": "Immigration Service Delivery (ISD), Ireland",
+      "jurisdiction": "National — Ireland / overseas visa processing",
+      "category": "Sri Lanka visa office jurisdiction",
+      "source_type": "Official government visa-office directory",
+      "verification_mode": "Manual check of current office allocation and applicant AVATS summary",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "country": "Ireland",
+      "name": "Irish Immigration Service — How to apply for a long-term study visa",
+      "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-visa-options/how-to-apply-for-long-term-study-visa/",
+      "note": "Official application process: apply from home country or legal residence, create AVATS application, print/sign summary, submit documents as instructed; review current checklist, fees and processing times.",
+      "source_owner": "Immigration Service Delivery (ISD), Ireland",
+      "jurisdiction": "National — Ireland",
+      "category": "Long-stay student visa application process",
+      "source_type": "Official government immigration guidance",
+      "verification_mode": "Manual review of current AVATS summary and NDVO submission instructions",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "country": "Ireland",
+      "name": "Embassy of Ireland — NDVO study visa checklist for Sri Lanka residents",
+      "url": "https://assets.ireland.ie/documents/NDVO_20250708_IRL_Visa_checklist_Study.pdf",
+      "note": "Official NDVO checklist dated 8 July 2025 for student visa applicants including Sri Lanka. Contains course acceptance, fees, English, finance, insurance and document requirements. It still refers to ILEP; verify current eligibility against both live ILEP and TrustEd Ireland lists before relying on the checklist.",
+      "source_owner": "Embassy of Ireland / New Delhi Visa Office",
+      "jurisdiction": "Overseas processing — Sri Lanka, India, Nepal, Bangladesh and Maldives",
+      "category": "Sri Lanka student visa checklist",
+      "source_type": "Official embassy checklist (PDF)",
+      "verification_mode": "Use current version and personalised instructions; historic checklist requires current course-list cross-check",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "country": "Ireland",
+      "name": "Embassy of Ireland — Student visa information leaflet for Sri Lanka residents",
+      "url": "https://assets.ireland.ie/documents/20250425_Study_visa_information_leaflet.pdf",
+      "note": "Official NDVO information leaflet dated 25 April 2025 for residents of Sri Lanka and other NDVO jurisdictions. States NDVO processes eligible student applications and explains AVATS/VFS steps, compulsory approved English test and financial evidence. Recheck current instructions and requirements.",
+      "source_owner": "Embassy of Ireland / New Delhi Visa Office",
+      "jurisdiction": "Overseas processing — Sri Lanka, India, Nepal, Bangladesh and Maldives",
+      "category": "Sri Lanka student visa application guidance",
+      "source_type": "Official embassy information leaflet (PDF)",
+      "verification_mode": "Manual review against current NDVO and ISD instructions",
+      "last_verified": "2026-12-12"
     }
   ]
 }
