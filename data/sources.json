@@ -1138,6 +1138,42 @@
       "verification_mode": "Manual review of filing-date SMIC-linked threshold required",
       "last_verified": "2026-12-12",
       "note": "Official update published 7 December 2026 states EUR 891.80/month from 1 December 2026, replacing EUR 877.50 after SMIC increase. Legal formula is 47% of gross monthly SMIC under Decree 2026-526. Recalculate if SMIC changes; tuition is separate."
+    },
+    {
+      "country": "Germany",
+      "name": "German Embassy Colombo — Students national visa checklist",
+      "url": "https://colombo.diplo.de/lk-en/service/2702864-2702864",
+      "source_owner": "Federal Foreign Office — German Embassy Colombo",
+      "jurisdiction": "Sri Lanka — national student visa application",
+      "category": "Student visa checklist and local procedure",
+      "source_type": "Official embassy checklist",
+      "verification_mode": "Manual checklist review required before appointment",
+      "last_verified": "2026-12-12",
+      "note": "Checklist includes passport, application/declaration, photos, passport copies, motivation/CV, authenticated O/L/A/L, admission, language evidence, funds, two document sets, originals and EUR 75 fee. Fees/checklist may change."
+    },
+    {
+      "country": "Germany",
+      "name": "German Embassy Colombo — National visa requirements and online portal",
+      "url": "https://colombo.diplo.de/lk-en/service/national-visa-1437950",
+      "source_owner": "Federal Foreign Office — German Embassy Colombo",
+      "jurisdiction": "Sri Lanka — national visa application",
+      "category": "Application channel and processing",
+      "source_type": "Official embassy guidance",
+      "verification_mode": "Manual review of category-specific leaflet and appointment route",
+      "last_verified": "2026-12-12",
+      "note": "Student national visa applicants register via Federal Foreign Office Online Portal. Prior appointment required. General long-stay processing is approximately 3 months; not guaranteed."
+    },
+    {
+      "country": "Netherlands",
+      "name": "NetherlandsWorldwide — Making an appointment in Sri Lanka for MVV",
+      "url": "https://www.netherlandsworldwide.nl/making-appointment/sri-lanka",
+      "source_owner": "Government of the Netherlands — NetherlandsWorldwide",
+      "jurisdiction": "Sri Lanka — Dutch MVV sticker appointment",
+      "category": "Student residence / MVV collection",
+      "source_type": "Official government consular guidance",
+      "verification_mode": "Follow IND decision letter and current Colombo appointment instructions",
+      "last_verified": "2026-12-12",
+      "note": "After IND approval, eligible applicants arrange MVV sticker appointment at the Dutch Embassy in Colombo, subject to decision-letter instructions and current appointment availability."
     }
   ]
 }
