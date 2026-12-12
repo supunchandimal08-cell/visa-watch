@@ -83,6 +83,16 @@
     if (!row.age_range) return "Choose an age range.";
     if (!row.destination) return "Choose a destination.";
     if (!row.application_stage) return "Choose the application stage.";
+    const limits = {
+      age_range: 30, nationality: 80, current_residence: 100, destination: 80,
+      qualification_summary: 1000, english_level: 50, study_interest: 500,
+      funding_category: 80, next_action: 500
+    };
+    for (const [field, max] of Object.entries(limits)) {
+      if (String(row[field] || "").length > max) {
+        return "Please shorten " + field.replaceAll("_", " ") + " to " + max + " characters or fewer.";
+      }
+    }
     if (!$("vwcPrivacyConfirmed")?.checked) return "Confirm the privacy notice and applicable consent/lawful-basis check before saving.";
     return "";
   }
