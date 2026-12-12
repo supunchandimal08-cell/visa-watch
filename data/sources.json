@@ -303,13 +303,13 @@
       "country": "Denmark",
       "name": "SIRI — Higher-education study residence permit",
       "url": "https://www.nyidanmark.dk/en-GB/Applying/Study/Higher%20education",
-      "note": "Official government or EU country-guidance source. Automated monitoring checks availability and may compare visible page text; any alert is only a prompt for human review, not confirmation of a legal or policy change. Verify the current route, nationality, institution, course, funds, work conditions and application location with the competent national authority before counselling.",
+      "note": "Rechecked 12 Dec 2026. 2026 self-support DKK 7,426/month, max 12 months DKK 89,112; applicant's own liquid funds or granted scholarship/student loan. Bank statement max 30 days old; another person's bank statement or support letter not accepted. If first-semester tuition already paid, receipt may satisfy financial documentation. Fee DKK 3,060; normal processing 2 months, up to 3 months if more info needed. Full-time admission and sufficient language proficiency required. State-approved programme work right generally 90 hours/month Sep-May and full-time Jun-Aug; non-state-approved programmes applied on/after 2 May 2025 generally no work permit.",
       "source_owner": "Danish Agency for International Recruitment and Integration (SIRI)",
-      "jurisdiction": "National — Denmark",
-      "category": "Study residence permit",
+      "jurisdiction": "National — Denmark; Sri Lankan applicants",
+      "category": "Higher education residence permit, self-support and application",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-08"
+      "verification_mode": "Manual review against current SIRI page; verify state approval and transitional dates",
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Finland",
@@ -363,13 +363,13 @@
       "country": "Norway",
       "name": "UDI — Study permit (Sri Lankan applicants)",
       "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/?c=lka",
-      "note": "Official government or EU country-guidance source. Automated monitoring checks availability and may compare visible page text; any alert is only a prompt for human review, not confirmation of a legal or policy change. Verify the current route, nationality, institution, course, funds, work conditions and application location with the competent national authority before counselling.",
+      "note": "Rechecked 12 Dec 2026. UDI currently states NOK 15,488/month or NOK 170,368 for a full academic year; semester amounts NOK 77,440 autumn 2026 and NOK 92,928 spring 2027. Funds can be student loans, grants, own funds in Norwegian/institution deposit account, or combination; an already offered part-time job may count under UDI conditions. Tuition if charged is additional. Full-time admission at approved institution, accommodation and return-home assessment apply. Granted permit allows up to 20h/week during term and full-time holidays; no self-employment. Spouse/cohabitant and children usually may apply, but UDI may not process simultaneously; study permit time does not count toward permanent residence. Sri Lankan residents submit via VFS Colombo; Norway Embassy New Delhi forwards to UDI. Check live fee, checklist and waiting time.",
       "source_owner": "Norwegian Directorate of Immigration (UDI)",
-      "jurisdiction": "National — Norway",
-      "category": "Study permit",
+      "jurisdiction": "National — Norway; Sri Lankan applicants",
+      "category": "Study permit, funds, work and family",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-09"
+      "verification_mode": "Manual review against live UDI study permit and Norway mission Sri Lanka guidance; recheck current academic year and case category",
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Switzerland",
@@ -1367,6 +1367,30 @@
       "verification_mode": "Manual review; current hours and appointment requirements can change",
       "last_verified": "2026-12-12",
       "note": "Embassy migration email migration.new-delhi@gov.se; direct migration telephone +91 11 4566 6300. Check current biometric/passport-check and appointment arrangements before travel; original passport required for visits. The website lists separate migration-section timings."
+    },
+    {
+      "country": "Denmark",
+      "name": "SIRI — New rules for third-country students from 1 October 2026",
+      "url": "https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/09/SIRI---Nye-regler-for-studerende/?anchor=BAB5BADD8FAF4666B0004D916C5E613FC7F35F9C653D47E29F0DA391A6442731",
+      "source_owner": "Danish Agency for International Recruitment and Integration (SIRI)",
+      "jurisdiction": "National — Denmark",
+      "category": "Post-study job-seeking and accompanying family transition rules",
+      "source_type": "Official government legislative update",
+      "verification_mode": "Manual review; transition is determined by application submission date and programme category",
+      "last_verified": "2026-12-12",
+      "note": "Published 30 Sep 2026; effective 1 Oct 2026. For affected third-country students in state-approved professional bachelor, bachelor, part-time master, master and specified joint programmes, applications submitted on/after 1 Oct generally receive up to 1 year job-seeking after graduation instead of 3 years; accompanying spouse/partner/children generally cannot receive student-family permits. Transitional rules apply to applications submitted before 1 Oct; under-18 children may still apply in specified cases. PhD students are exempt and retain up to 3 years job-seeking and family route. The application submission date controls, not decision date."
+    },
+    {
+      "country": "Denmark",
+      "name": "Norway Embassy in New Delhi — Residence permit applications from Sri Lanka (Norway and Denmark)",
+      "url": "https://www.norway.no/en/sri-lanka/services-info/visitors-visa-res-permit/res-permit/",
+      "source_owner": "Royal Norwegian Embassy in New Delhi / Norway.no Sri Lanka",
+      "jurisdiction": "Sri Lankan residents; New Delhi regional representation for Denmark residence permit cases",
+      "category": "Sri Lanka submission location, VFS and mission routing",
+      "source_type": "Official diplomatic mission guidance",
+      "verification_mode": "Manual review; VFS appointment, fees and document checklist must be confirmed before booking",
+      "last_verified": "2026-12-12",
+      "note": "Mission guidance states Sri Lankan applicants submit residence-permit applications at VFS Global Colombo; applications are forwarded to Norwegian Embassy New Delhi. New Delhi represents Denmark for residence permit cases for Sri Lankan citizens/residents. Online registration/payment and relevant UDI/SIRI checklist apply; VFS service and courier fees are additional and change. Confirm current service fee and appointment details."
     }
   ]
 }
