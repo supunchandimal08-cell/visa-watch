@@ -71,6 +71,8 @@ jobs:
               && grep -Fqi "ordinary MoHRE part-time permit" /tmp/country-rules-review.html \
               && grep -Fqi "Türkiye — student visa, student residence permit, funds and work rights" /tmp/country-rules-review.html \
               && grep -Fqi "effective 11 March 2026" /tmp/country-rules-review.html \
+              && grep -Fqi "Sri Lanka — visa application route and document preparation" /tmp/country-rules-review.html \
+              && grep -Fqi "compulsory approved English-language test evidence" /tmp/country-rules-review.html \
               && grep -Fq "https://csgb.gov.tr/uigm/en/calisma-izni/calisma-izni-degerlendirme-kriterleri/" /tmp/country-rules-review.html ; then
               break
             fi
