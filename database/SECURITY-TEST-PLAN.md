@@ -65,3 +65,13 @@ Do not connect the public VisaWatch interface to real client records until every
 | Admin attempts to deactivate, demote or delete the last active admin | Denied |
 | Admin changes another existing member's role or active status | Allowed, subject to RLS and database trigger |
 | Counsellor attempts to list or update team_members | Denied |
+
+## Explicit SQL privilege checks
+
+The hardening migration revokes table privileges from both `anon` and `authenticated` before granting back only the required authenticated operations. Verify these privileges in addition to RLS policies:
+
+- `anon`: no privileges on `team_members`, `client_records`, `client_checklist_items` or `client_record_audit`.
+- `authenticated`: membership select/insert/update only; client and checklist CRUD is further restricted by RLS; audit select is admin-only by RLS, with no direct insert/update/delete.
+- The audit trigger writer function is not directly executable by browser roles.
+
+A successful RLS policy review alone is insufficient if SQL grants are broader than intended. Supabase's current guidance explicitly requires checking grants as well as RLS and adding automated allow/deny tests for each operation. See https://supabase.com/docs/guides/database/row-level-security.
