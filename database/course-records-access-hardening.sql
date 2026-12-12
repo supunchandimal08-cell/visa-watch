@@ -87,5 +87,15 @@ create trigger guard_course_record_changes
 before insert or update on public.course_verification_records
 for each row execute function public.vw_guard_course_record_changes();
 
+
+-- Explicit Data API grants for the shared course-research table.
+-- RLS policies further restrict these operations to active team members;
+-- only admins pass the DELETE policy.
+revoke all on table public.course_verification_records from anon, authenticated;
+grant select, insert, update, delete on table public.course_verification_records to authenticated;
+
+-- Trigger-only provenance guard must not be callable as a browser RPC.
+revoke all on function public.vw_guard_course_record_changes() from public, anon, authenticated;
+
 comment on table public.course_verification_records is
   'Shared VisaWatch course research. Access requires an active team_members allow-list entry; deletion is admin-only. Human verification is required before counselling use.';
