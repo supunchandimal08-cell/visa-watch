@@ -153,3 +153,49 @@ drop trigger if exists set_client_record_updated_at on public.client_records;
 create trigger set_client_record_updated_at
 before insert or update on public.client_records
 for each row execute function public.vw_set_client_updated_at();
+
+
+-- Prevent accidental administrator lockout and protect membership identity.
+create or replace function public.vw_guard_team_member_changes()
+returns trigger
+language plpgsql
+security definer
+set search_path = ''
+as $$
+declare
+  v_other_active_admins integer;
+begin
+  if auth.uid() is not null and not public.vw_is_admin() then
+    raise exception 'Only an active administrator can manage team membership';
+  end if;
+  if tg_op = 'UPDATE' then
+    if new.user_id is distinct from old.user_id then
+      raise exception 'Team member identity cannot be changed';
+    end if;
+    if new.created_at is distinct from old.created_at then
+      raise exception 'Team member creation timestamp cannot be changed';
+    end if;
+    if old.user_id = auth.uid() and (new.role is distinct from old.role or new.is_active is distinct from old.is_active) then
+      raise exception 'Ask another administrator to change your own access';
+    end if;
+    if old.role = 'admin' and old.is_active and (new.role is distinct from 'admin' or new.is_active is distinct from true) then
+      select count(*) into v_other_active_admins from public.team_members tm where tm.role = 'admin' and tm.is_active = true and tm.user_id <> old.user_id;
+      if v_other_active_admins < 1 then raise exception 'At least one other active administrator must remain'; end if;
+    end if;
+    return new;
+  elsif tg_op = 'DELETE' then
+    if old.user_id = auth.uid() then raise exception 'Ask another administrator to remove your own access'; end if;
+    if old.role = 'admin' and old.is_active then
+      select count(*) into v_other_active_admins from public.team_members tm where tm.role = 'admin' and tm.is_active = true and tm.user_id <> old.user_id;
+      if v_other_active_admins < 1 then raise exception 'At least one other active administrator must remain'; end if;
+    end if;
+    return old;
+  end if;
+  return new;
+end;
+$$;
+
+revoke all on function public.vw_guard_team_member_changes() from public;
+drop trigger if exists guard_team_member_changes on public.team_members;
+create trigger guard_team_member_changes before update or delete on public.team_members for each row execute function public.vw_guard_team_member_changes();
+comment on function public.vw_guard_team_member_changes() is 'Prevents self-service role changes and accidental loss of the last active administrator.';
