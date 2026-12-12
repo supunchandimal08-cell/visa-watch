@@ -199,3 +199,22 @@ revoke all on function public.vw_guard_team_member_changes() from public;
 drop trigger if exists guard_team_member_changes on public.team_members;
 create trigger guard_team_member_changes before update or delete on public.team_members for each row execute function public.vw_guard_team_member_changes();
 comment on function public.vw_guard_team_member_changes() is 'Prevents self-service role changes and accidental loss of the last active administrator.';
+
+
+-- Explicit API table grants: RLS policies are necessary but do not replace SQL
+-- privileges. Signed-out anon users receive no client-table privileges. The
+-- authenticated role receives only the operations that are further restricted
+-- by the table's RLS policies.
+revoke all on table public.team_members,
+  public.client_records,
+  public.client_checklist_items,
+  public.client_record_audit
+from anon, authenticated;
+
+grant select, insert, update on table public.team_members to authenticated;
+grant select, insert, update, delete on table public.client_records to authenticated;
+grant select, insert, update, delete on table public.client_checklist_items to authenticated;
+grant select on table public.client_record_audit to authenticated;
+
+-- No browser role may invoke the trigger-only audit writer directly.
+revoke all on function public.vw_audit_client_changes() from public, anon, authenticated;
