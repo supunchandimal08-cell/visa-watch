@@ -39,3 +39,9 @@ Use only a Supabase project URL and publishable key in browser JavaScript. Never
 ## Security assertion script
 
 After both client-record migrations, run `client-records-security-tests.sql` in the Supabase SQL Editor as a project administrator. It checks table RLS, direct API grants, audit write restrictions, policy presence and trigger installation. A PASS does not prove user-to-user row isolation; complete every separate-session browser/API test in `SECURITY-TEST-PLAN.md` before production use.
+
+
+
+## Explicit course table grants
+
+The course-record hardening migration revokes direct table privileges from `anon` and `authenticated`, then grants only the operations required by the signed-in workspace. RLS limits all operations to active team members and restricts deletion to admins. The SQL security assertion script checks this configuration as well.
