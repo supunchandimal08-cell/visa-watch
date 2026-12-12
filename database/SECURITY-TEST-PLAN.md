@@ -26,6 +26,12 @@ Use synthetic names and references such as TEST-001 only. Do not use real passpo
 | Counsellor tries to change created_by on an existing case | Denied |
 | Counsellor A reads a case created by or assigned to A | Allowed |
 | Counsellor A reads B's unrelated case | Denied |
+| Counsellor A attempts to update B's unrelated case by UUID | Denied / zero rows changed |
+| Signed-out user attempts to insert, update or delete a client record | Denied |
+| Inactive staff account attempts to insert, update or delete a client record | Denied |
+| Counsellor attempts to move a checklist item to another client record | Denied |
+| Counsellor attempts to change checklist `created_by` or impersonate another `checked_by` reviewer | Denied |
+| Counsellor attempts to insert, update or delete audit rows directly | Denied |
 | Counsellor B reads B's own/assigned case | Allowed |
 | Counsellor tries to change team_members role | Denied |
 | Authenticated account not in active team_members allow-list reads shared course records | Denied |
