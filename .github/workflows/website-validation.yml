@@ -149,6 +149,9 @@ jobs:
               "alter table public.client_checklist_items enable row level security",
               "alter table public.client_record_audit enable row level security",
               "Only admins read client audit",
+              "Active VisaWatch members read course records",
+              "anon can execute team membership helper functions",
+              "browser role can execute a timestamp trigger helper",
           ]
           # Every PL/pgSQL body in the hardening migration must have a matching dollar-quote terminator.
           if hardening.count("as $$") != hardening.count("$$;"):
