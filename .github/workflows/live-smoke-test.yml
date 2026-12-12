@@ -101,7 +101,7 @@ jobs:
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Germany/Netherlands student rules missing: $expected"; exit 1; }
           done
           # Guard Ireland's transition from ILEP to TrustEd Ireland and student requirements.
-          for expected in "ILEP is closed to new provider applications" "TrustEd Ireland statutory quality mark" "check both" "€10,000" "85% attendance" "20 hours per week during term" "curricular placement/internship"; do
+          for expected in "ILEP is closed to new provider applications" "TrustEd Ireland statutory quality mark" "check both" "€10,000" "85% attendance" "20 hours per week during term" "curricular placement/internship" "Sri Lanka — visa application route and document preparation" "New Delhi Visa Office" "compulsory approved English-language test evidence" "six months of applicant/sponsor bank statements"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Ireland student pathway detail missing: $expected"; exit 1; }
           done
           # Guard UAE student work-permit distinctions (student training 15+ vs part-time work 18+).
