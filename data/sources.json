@@ -297,7 +297,7 @@
       "category": "Student financial means",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Denmark",
@@ -934,7 +934,7 @@
       "category": "Student financial means legal basis",
       "source_type": "Official legal act",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-12",
       "note": "Official Belgian Royal Decree of 12 Jan 2026, published 26 Jan 2026, opened and checked 10 Dec 2026. Inserts Article 100/1 setting baseline minimum student subsistence at €1,050/month indexed annually on 15 February by prior January CPI, rounded up; old 1983 decree repealed. For academic year 2026/27, current university/institution guidance states €1,062 net/month. Use €1,062/month for 2026/27, not old €835/€1,050 baseline, and recheck index for each academic year. Tuition and any separately required return travel/accommodation costs are additional."
     },
     {
@@ -1259,6 +1259,54 @@
       "verification_mode": "Manual review; competent mission and individual application location must be checked",
       "last_verified": "2026-12-12",
       "note": "Official first-application procedure: residence-permit applications are generally lodged in person at the competent Austrian representative authority abroad before entry; jurisdiction depends on applicant residence. A pending application does not extend authorised stay. Sri Lankan residents must also follow the Austrian Embassy New Delhi's current student-specific instructions."
+    },
+    {
+      "country": "Belgium",
+      "name": "FPS Foreign Affairs — Visa for Belgium if you live in Sri Lanka",
+      "url": "https://india.diplomatie.belgium.be/en/travel-belgium/visa-belgium/visa-belgium-if-you-live-sri-lanka",
+      "source_owner": "Belgian FPS Foreign Affairs, Foreign Trade and Development Cooperation",
+      "jurisdiction": "Sri Lanka-resident applicants; Belgian Embassy New Delhi",
+      "category": "Sri Lanka D-visa submission route, checklist and fees",
+      "source_type": "Official diplomatic mission guidance",
+      "verification_mode": "Manual review; verify current VFS appointment and payment instructions before travel",
+      "last_verified": "2026-12-12",
+      "note": "Official country-specific page distinguishes short-stay C visa representation in Colombo from long-stay D visa applications. It states D visa handling fee €250 and that an additional administrative contribution may apply to some D applications; payment proof is required and fees are non-refundable. Contact newdelhi.visa@diplobel.fed.be and confirm current New Delhi VFS submission and payment modalities before travel. Do not infer student checklist from unrelated D-visa categories."
+    },
+    {
+      "country": "Belgium",
+      "name": "Study in Flanders — Visa requirements and 2026/27 student funds",
+      "url": "https://www.studyinflanders.be/practical-information/visa-requirements",
+      "source_owner": "Study in Flanders / Flemish higher-education internationalisation",
+      "jurisdiction": "Flanders — Belgium",
+      "category": "Student D visa, solvency evidence and arrival registration",
+      "source_type": "Official regional higher-education guidance",
+      "verification_mode": "Manual review; institution-specific requirements must be checked",
+      "last_verified": "2026-12-12",
+      "note": "For 2026/27, publishes €1,062/month minimum proof of solvency. Lists four methods: blocked university account (12 months), bank guarantee deposit, scholarship, or Annex 32 sponsorship. For stays over 90 days, most non-EEA students need a national D visa before travel; do not enter on a tourist C visa intending to study long-term. Requires admission, passport with at least 12 months validity at application, solvency, good-conduct certificate, medical certificate and supplementary administrative-fee proof. Check the responsible mission and exact institution route."
+    },
+    {
+      "country": "Belgium",
+      "name": "University of Antwerp — Sufficient means of subsistence",
+      "url": "https://www.uantwerpen.be/en/life-in-antwerp/visa-and-permits/students/non-eea-nationals/sufficient-means-of-subsistence/",
+      "source_owner": "University of Antwerp",
+      "jurisdiction": "Institutional — Antwerp, Flanders, Belgium",
+      "category": "2026/27 blocked account and accepted solvency methods",
+      "source_type": "Official university guidance",
+      "verification_mode": "Manual review; amounts depend on institution and current academic year",
+      "last_verified": "2026-12-12",
+      "note": "Confirms €1,062/month for 2026/27 and accepted evidence options including scholarship, Annex 32, or approved blocked-account providers Studely and Ready Study Go International. University of Antwerp degree students generally use Annex 32 or those providers; its own blocked-account amounts/handling fees differ by student category and were updated 9 Dec 2026. Do not generalise this institution-specific blocked amount to all Belgian institutions or use it as the national minimum."
+    },
+    {
+      "country": "Belgium",
+      "name": "University of Liège — Blocked account",
+      "url": "https://www.enseignement.uliege.be/cms/c_18155259/en/blocked-account",
+      "source_owner": "University of Liège",
+      "jurisdiction": "Institutional — Wallonia, Belgium",
+      "category": "2026/27 funds benchmark and institutional blocked-account process",
+      "source_type": "Official university guidance",
+      "verification_mode": "Manual review; institution-specific administrative fee and process",
+      "last_verified": "2026-12-12",
+      "note": "Confirms 2026/27 €1,062 net/month multiplied by the planned months and accepted evidence routes including scholarship/loan, Annex 32 and institution blocked account. University of Liège adds its own €150 administrative fee to its blocked-account process; do not confuse this with the national visa handling fee or general government fees."
     }
   ]
 }
