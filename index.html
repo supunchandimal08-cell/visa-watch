@@ -334,6 +334,13 @@ a:hover, button:hover {
      <p id="vwChecklistAuditNotice" class="doc-help">Audit history is restricted to authorised administrators. Counsellors can see current verification status and reviewer details below.</p>
      <div id="vwChecklistAudit" aria-live="polite"></div>
     </section>
+    <section class="panel" id="vwAdminTeamPanel" hidden style="padding:14px;margin-top:16px">
+     <div class="eyebrow">Administrator only</div>
+     <h3>Staff access management</h3>
+     <p class="doc-help">Manage roles and active access for existing Auth accounts already approved by the company. This screen does not create accounts or send invitations. Use the approved account-provisioning process. Never share staff passwords.</p>
+     <div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0"><button class="smallbtn" id="vwAdminRefresh" type="button">Refresh staff list</button></div>
+     <div id="vwAdminTeamList" aria-live="polite"></div>
+    </section>
    </div>
   </div>
   <div class="panel" style="padding:18px;margin-bottom:16px" id="budgetCalculator">
