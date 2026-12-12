@@ -318,6 +318,22 @@ a:hover, button:hover {
     <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="primary" id="vwcSave" type="button">Save client record</button><button class="smallbtn" id="vwcClear" type="button">Clear form</button></div>
     <h3 style="margin-top:22px">Records visible to your account</h3>
     <div id="vwClientRecordList" aria-live="polite"></div>
+    <section class="panel" id="vwClientChecklistPanel" hidden style="padding:14px;margin-top:16px">
+     <div class="eyebrow">Selected client · checklist only</div>
+     <h3 id="vwChecklistHeading">Document checklist</h3>
+     <p class="doc-help">Record document names and workflow status only. Do not upload files, paste document contents, passport/NIC numbers, bank details or medical information. “Verified” records the signed-in reviewer and database timestamp.</p>
+     <div class="checklist">
+      <label class="source-card">Checklist item label *<input id="vwdLabel" maxlength="160" placeholder="e.g. Academic transcript received" style="display:block;width:100%;margin-top:6px;padding:10px"></label>
+      <label class="source-card">Status *<select id="vwdStatus" style="display:block;width:100%;margin-top:6px;padding:10px"><option>Pending</option><option>Received</option><option>Verified</option><option>Not required</option></select></label>
+      <label class="source-card">Follow-up date<input id="vwdFollowUp" type="date" style="display:block;width:100%;margin-top:6px;padding:10px"></label>
+      <label class="source-card">Short counsellor note<input id="vwdNote" maxlength="500" placeholder="No sensitive document details" style="display:block;width:100%;margin-top:6px;padding:10px"></label>
+     </div>
+     <div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0"><button class="primary" id="vwdSave" type="button">Add checklist item</button><button class="smallbtn" id="vwdClear" type="button">Clear item</button></div>
+     <div id="vwChecklistItems" aria-live="polite"></div>
+     <h3 style="margin-top:18px">Verification audit history</h3>
+     <p id="vwChecklistAuditNotice" class="doc-help">Audit history is restricted to authorised administrators. Counsellors can see current verification status and reviewer details below.</p>
+     <div id="vwChecklistAudit" aria-live="polite"></div>
+    </section>
    </div>
   </div>
   <div class="panel" style="padding:18px;margin-bottom:16px" id="budgetCalculator">
