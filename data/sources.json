@@ -1031,6 +1031,66 @@
       "source_type": "Official legislative instrument",
       "verification_mode": "Manual legal review required; automated monitoring does not interpret legislation",
       "last_verified": "2026-12-12"
+    },
+    {
+      "country": "USA",
+      "name": "USCIS Policy Manual — F-1 student employment",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-6",
+      "note": "Official USCIS policy guidance reviewed 12 Dec 2026. F-1 on-campus work generally limited to 20 hours per week while school is in session with required school/DSO conditions; full-time may be allowed during official breaks. Off-campus employment requires a permitted category and applicable authorisation; do not present student status as general work permission.",
+      "source_owner": "U.S. Citizenship and Immigration Services",
+      "jurisdiction": "Federal — United States",
+      "category": "F-1 employment and work authorisation",
+      "source_type": "Official policy manual",
+      "verification_mode": "Manual review; confirm current regulation, DSO and individual authorisation",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "country": "USA",
+      "name": "USCIS Policy Manual — F/M student eligibility and financial evidence",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-2",
+      "note": "Official USCIS policy guidance reviewed 12 Dec 2026. F/M applicants must qualify as bona fide students, attend an SEVP-certified institution, hold the correct Form I-20, maintain the required temporary-student intent and show sufficient funds. Evidence can include family bank statements, sponsor documentation, financial-aid/scholarship letters and employer salary evidence. There is no one universal fixed bank-balance amount for every school; use the actual school/I-20 cost estimate and assess access and source of funds.",
+      "source_owner": "U.S. Citizenship and Immigration Services",
+      "jurisdiction": "Federal — United States",
+      "category": "F/M eligibility, Form I-20 and financial evidence",
+      "source_type": "Official policy manual",
+      "verification_mode": "Manual review; applicant-specific school and consular assessment",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "country": "USA",
+      "name": "U.S. Department of State Foreign Affairs Manual — F/M student visa eligibility and funds",
+      "url": "https://fam.state.gov/fam/09FAM/09FAM040205.html",
+      "note": "Official Department of State consular guidance reviewed 12 Dec 2026. F/M visa applicants need an appropriate Form I-20 from an SEVP-certified school, sufficient funds for the proposed study, and other eligibility requirements. The school verifies financial support before issuing the I-20; applicants should show credible documentary evidence of readily available first-year funds and a plan for expenses over the anticipated study period. This is not a single government-wide fixed bank minimum.",
+      "source_owner": "U.S. Department of State",
+      "jurisdiction": "Federal — United States",
+      "category": "F/M student visa adjudication and financial evidence",
+      "source_type": "Foreign Affairs Manual",
+      "verification_mode": "Manual review; consular officer decides individual case",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "country": "UAE / Dubai",
+      "name": "UAE Government — Residence visa for studying in the UAE",
+      "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae",
+      "note": "Official UAE Government page, updated 18 Feb 2026 and reviewed 12 Dec 2026. Student residence may be under sponsorship of a UAE-resident parent or the accredited university/college. The student must provide a study-duration certificate and meet general provisions. The page describes parent sponsorship conditions including male children up to age 25 and female children until marriage; verify the exact current rule and applicant facts before relying on it. Do not assume a parent residing in Sri Lanka qualifies as a UAE-resident sponsor.",
+      "source_owner": "UAE Government",
+      "jurisdiction": "Federal — United Arab Emirates",
+      "category": "Student residence sponsor routes",
+      "source_type": "Official government guidance",
+      "verification_mode": "Manual review with relevant emirate authority",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "country": "UAE / Dubai",
+      "name": "MoHRE — Part-time Work Permit",
+      "url": "https://www.mohre.gov.ae/en/services/part-time-work-permit-2022",
+      "note": "Official MoHRE service reviewed 12 Dec 2026. Part-time work permit is a separate employer-applied permit route for eligible workers aged 18+; it must not be confused with the student training/employment permit for students aged 15+. Check current residence status, employer jurisdiction, sponsor NOC and live permit requirements before advising. Do not promise student work rights or count expected wages as visa funds.",
+      "source_owner": "UAE Ministry of Human Resources and Emiratisation (MoHRE)",
+      "jurisdiction": "Federal — United Arab Emirates",
+      "category": "Part-time work permit — separate from student permit",
+      "source_type": "Official government service",
+      "verification_mode": "Manual review; employer and authority confirmation",
+      "last_verified": "2026-12-12"
     }
   ]
 }
