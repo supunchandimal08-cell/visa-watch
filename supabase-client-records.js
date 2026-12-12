@@ -61,8 +61,7 @@
       application_stage: value("vwcStage"),
       next_follow_up: value("vwcFollowUp") || null,
       next_action: value("vwcNextAction"),
-      consent_recorded_at: privacyConfirmed ? new Date().toISOString() : null,
-      consent_method: privacyConfirmed ? "Privacy notice and consent/lawful-basis check confirmed by staff" : ""
+      consent_method: privacyConfirmed ? "Privacy notice provided; consent recorded where applicable" : ""
     };
   }
   function validate(row) {
