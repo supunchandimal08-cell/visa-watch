@@ -11,22 +11,26 @@ This folder contains the starter PostgreSQL schema for a future shared course-re
 
 ## Setup steps
 
-1. Create a Supabase project using the company's approved email/account.
-2. Open **SQL Editor** in the Supabase dashboard.
-3. Open `supabase-schema.sql` from this repository, copy its full contents, and run it in SQL Editor.
-4. In Supabase Authentication, enable an approved sign-in method and create/invite only authorised company users. Do not enable public sign-ups for an internal company tool unless the company explicitly requires it.
-5. In **Project Settings → API**, use only the project URL and the publishable/anon key in a browser app. Never put a `service_role` or secret key in website JavaScript, GitHub, or a public repository.
-6. Before connecting the website, implement and test sign-in/sign-out, session expiry, error handling, and access policies. Confirm all shared records are visible only to authenticated team members.
-7. Test with two authorised test accounts and one signed-out browser. The signed-out browser must not read or modify records.
-8. Arrange company ownership, backup/restore, retention, and access removal when staff leave.
+This is a pre-deployment plan, not a live database connection. Obtain management and privacy approval first.
 
-## Current schema behaviour
+1. Create a company-owned Supabase project and enable MFA for project administrators.
+2. Run `client-records-schema.sql` to create the staff allow-list and client-record foundation.
+3. Run `client-records-hardening.sql` immediately after the client-record schema.
+4. Run `supabase-schema.sql` to create the shared course-research table.
+5. Run `course-records-access-hardening.sql` to require active team membership and protect creator/update provenance.
+6. Disable public sign-ups in Supabase Authentication settings. Provision only named company staff through the approved admin process.
+7. Configure the first admin using the controlled bootstrap procedure in `client-records-setup.md`; add counsellors only after management approval.
+8. Test admin, two separate counsellors, inactive staff and a signed-out browser using `SECURITY-TEST-PLAN.md`. Test through the browser client, not only SQL Editor.
+9. Complete MFA/session, password recovery, backup/restore, retention, incident response and provider/privacy reviews before any real client data is entered.
 
-- All authenticated users can read shared course-research records.
-- Authenticated users can create records only with their own user ID in `created_by`.
-- Authenticated users can update or delete shared records.
-- Row-level security (RLS) is enabled; anonymous/public access is not granted by the policies in this schema.
-- The status field is constrained to the four values used by the website.
-- An update trigger records the update timestamp and the user who made the latest update.
+Use only a Supabase project URL and publishable key in browser JavaScript. Never place a secret/service-role key in the website, GitHub, or chat.
 
-This is a starter for course research, not a complete production security review. Add role-based permissions and a formal audit history if the company needs reviewer/administrator separation or a tamper-evident change log.
+## Current schema behaviour after both hardening migrations
+
+- The client-record schema requires an active staff allow-list entry for client records and their checklist.
+- Counsellors can access cases they created or that are assigned to them; admins can access all cases.
+- Only admins can delete client cases, manage staff membership and read the client audit log.
+- Active team members can read and update shared course research; only admins can delete shared course records.
+- The course-record hardening trigger prevents changing the original creator or record ID and assigns update metadata from the signed-in user.
+- `checked_by` on shared course records is a free-text reviewer label. It is not proof of identity or a tamper-evident verification audit.
+- All access policies must be tested in the actual Supabase project before launch. SQL files alone do not create a connection to the website.
