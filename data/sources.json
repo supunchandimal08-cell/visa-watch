@@ -267,25 +267,25 @@
       "country": "Italy",
       "name": "Universitaly — International students",
       "url": "https://www.universitaly.it/it/studenti-stranieri",
-      "note": "Official government or EU country-guidance source. Automated monitoring checks availability and may compare visible page text; any alert is only a prompt for human review, not confirmation of a legal or policy change. Verify the current route, nationality, institution, course, funds, work conditions and application location with the competent national authority before counselling.",
+      "note": "Rechecked 12 Dec 2026 alongside the Italian Ministry of Foreign Affairs study FAQ and Italian Embassy Colombo Study Visa Checklist Version 3/2026 (03 Sep 2026). For university-enrolment degree routes in academic years 2026/27 and 2027/28, minimum annual means are EUR 10,179.85; funds must be lawful and traceable. Colombo checklist asks for 12 months of applicant/parent/relative sponsor bank statements and source-of-funds evidence, plus course-language B2 evidence for the listed degree routes. The Colombo checklist warns processing may take up to three months. The separate 30 Nov 2026 closure of 2026/27 Bachelor/Master enrolment visa submissions and exemptions/other categories must be checked before counselling. Other study-visa categories use a different duration-based formula. No visa outcome guarantee.",
       "source_owner": "Italian Ministry of University and Research",
       "jurisdiction": "National — Italy",
       "category": "Pre-enrolment and study visa",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Portugal",
       "name": "AIMA — Higher-education student residence permit",
       "url": "https://aima.gov.pt/en/estudar/autorizacao-de-residencia-emitida-a-estudantes-do-ensino-superior-art-o-91",
-      "note": "Official government or EU country-guidance source. Automated monitoring checks availability and may compare visible page text; any alert is only a prompt for human review, not confirmation of a legal or policy change. Verify the current route, nationality, institution, course, funds, work conditions and application location with the competent national authority before counselling.",
+      "note": "Rechecked 12 Dec 2026 against AIMA Article 91. Higher-education residence applications require valid passport and residence visa, accommodation declaration/evidence, subsistence means, criminal record, enrolment, tuition-payment evidence where applicable, and health insurance or SNS coverage. Standard Article 91 permits are valid three years and renewable for equal periods, or for the shorter programme duration. AIMA confirms employed or self-employed work may be complementary to the studies under Article 97; do not invent a universal weekly-hours cap. This page does not establish the pre-entry residence-visa funds threshold: check the competent Portuguese mission's current checklist separately. No job or permit guarantee.",
       "source_owner": "Agency for Integration, Migration and Asylum (AIMA)",
       "jurisdiction": "National — Portugal",
       "category": "Student residence permit",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Belgium",
@@ -357,7 +357,7 @@
       "category": "Student temporary residence",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Norway",
@@ -417,7 +417,7 @@
       "category": "Student long-term residence",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Slovenia",
@@ -683,7 +683,7 @@
       "source_type": "Official government immigration guidance",
       "note": "Official Czech IPC proof-of-funds page opened 10 Dec 2026. For long-term visa/residence, formula is 15 × subsistence minimum plus 2 × for every full month after first; current statutory subsistence minimum remains CZK 3,130/month. Qualifying Section 64 study cases may use eligible public-authority/legal-entity undertaking, school coverage of all study costs, or qualifying international grant; any shortfall may need own funds. Calculate exact duration; page's historical effective-date note is old, so cross-check MPSV current table.",
       "verification_mode": "Availability/page-text monitoring; manual statutory threshold verification required",
-      "last_verified": "2026-12-10"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Czechia",
@@ -695,7 +695,7 @@
       "source_type": "Official government immigration guidance",
       "note": "Official Czech IPC long-term study visa page opened 10 Dec 2026. Long-term study visa covers stays over 90 days, valid up to one year; fee CZK 2,500 and normal processing 60 days, subject to suspension/additional-document requests. Check exact Section 64 eligibility and consular appointment before lodging.",
       "verification_mode": "Availability/page-text monitoring; manual case-specific verification required",
-      "last_verified": "2026-12-10"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Czechia",
@@ -707,7 +707,7 @@
       "source_type": "Official government statutory threshold guidance",
       "note": "Official Czech Ministry of Labour and Social Affairs page opened 10 Dec 2026; last updated 1 Oct 2026. From 1 Oct 2026 the existential/subsistence minimum remains CZK 3,130/month; living minimum is separate and not interchangeable. This supports the CZK 3,130 value used in the IPC immigration funds formula.",
       "verification_mode": "Availability/page-text monitoring; manual statutory and case-specific verification required",
-      "last_verified": "2026-12-10"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "UAE / Dubai",
@@ -850,7 +850,7 @@
       "category": "Study visa and temporary residence procedure",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-12",
       "note": "Official Study.gov.pl page opened and checked 10 Dec 2026. Confirms electronic MOS applications for study temporary residence permits from 27 Apr 2026, university digital annex, applicant electronic signature, UPO acknowledgement, biometric/original-passport summons, PLN 340 stamp duty and PLN 100 standard card fee (PLN 50 reduction may apply). First study permit normally 15 months, subject to exceptions."
     },
     {
@@ -862,7 +862,7 @@
       "category": "Student residence funds, fees and employment",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-12",
       "note": "Official MOS Q&A opened and checked 10 Dec 2026. Confirms PLN 1,010/month applicant or PLN 823/month applicant plus each dependant after deducting actual housing, return travel amount PLN 2,500 for countries outside neighbouring/EU group, PLN 340 stamp duty, right to work without separate permit after obtaining study residence permit, and written notice within 15 working days after ceasing studies."
     },
     {
@@ -910,7 +910,7 @@
       "category": "Electronic residence permit applications",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-12",
       "note": "Official gov.pl Office for Foreigners page opened and checked 10 Dec 2026. MOS 2.0 launched 27 Apr 2026; temporary, permanent and EU long-term residence applications are submitted exclusively electronically, subject to listed exceptions. New account required; university must complete and sign student annex; applicant signs electronically and receives UPO; later fingerprint/original-passport appointment. Do not rely on posted paper application after transition date."
     },
     {
@@ -946,7 +946,7 @@
       "category": "Student visa, residence and work rights",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-12",
       "note": "Official Czech IPC graduate job-seeking residence page opened 10 Dec 2026. Eligible holders of a study long-term residence permit who complete a university-accredited programme may apply for a long-term residence permit to seek employment/start a business; it is non-extendable, with free labour-market access after grant. Check validity and filing deadline on the detailed application page for the case."
     },
     {
@@ -1391,6 +1391,42 @@
       "verification_mode": "Manual review; VFS appointment, fees and document checklist must be confirmed before booking",
       "last_verified": "2026-12-12",
       "note": "Mission guidance states Sri Lankan applicants submit residence-permit applications at VFS Global Colombo; applications are forwarded to Norwegian Embassy New Delhi. New Delhi represents Denmark for residence permit cases for Sri Lankan citizens/residents. Online registration/payment and relevant UDI/SIRI checklist apply; VFS service and courier fees are additional and change. Confirm current service fee and appointment details."
+    },
+    {
+      "country": "Italy",
+      "name": "Italian Embassy Colombo — Study Visa Checklist Version 3/2026",
+      "url": "https://ambcolombo.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/moduli-richiesta-visti/study-visa-checklist/",
+      "source_owner": "Italian Ministry of Foreign Affairs and International Cooperation — Embassy of Italy in Colombo",
+      "jurisdiction": "National consular instructions — Sri Lankan applicants for Italy",
+      "category": "Study national visa — Colombo checklist and financial evidence",
+      "source_type": "Official embassy checklist",
+      "verification_mode": "Manual review of current checklist required; automated availability monitoring is not legal confirmation",
+      "last_verified": "2026-12-12",
+      "note": "Version 3/2026 dated 3 Sep 2026, rechecked 12 Dec 2026. For listed university degree routes, requires at least EUR 10,179.85/year for first year, traceable source-of-funds evidence including 12 months of bank statements for applicant and/or parent/relative sponsor, language evidence at B2 or above in course language, accommodation and insurance. Checklist states processing may take up to three months. Confirm category-specific deadlines, appointment availability and any later notice before accepting a case."
+    },
+    {
+      "country": "Italy",
+      "name": "MAECI — Study in Italy: financial means FAQ",
+      "url": "https://www.esteri.it/en/ministero/sportello_info/domandefrequenti/studiare-in-italia/",
+      "source_owner": "Italian Ministry of Foreign Affairs and International Cooperation",
+      "jurisdiction": "National — Italy",
+      "category": "Study visa — financial means",
+      "source_type": "Official government guidance",
+      "verification_mode": "Manual review of current annual circular and category-specific rule required",
+      "last_verified": "2026-12-12",
+      "note": "MAECI FAQ states for academic years 2026/27 and 2027/28 that university-enrolment study visa applicants must show EUR 10,179.85 per year. Other study visa types use the separate duration-based Table A formula. Bank guarantee/insurance policy alone is not acceptable as proof of funds for study purposes; assess family or institutional guarantees under mission discretion."
+    },
+    {
+      "country": "Poland",
+      "name": "Polish Embassy New Delhi — National visa checklist for study",
+      "url": "https://www.gov.pl/attachment/4566b561-bf4a-4a8a-8e64-b2ae4d8a9b83",
+      "source_owner": "Ministry of Foreign Affairs of Poland — Embassy of the Republic of Poland in New Delhi",
+      "jurisdiction": "National consular instructions — Sri Lankan applicants within New Delhi jurisdiction",
+      "category": "National D study visa — financial and document checklist",
+      "source_type": "Official embassy checklist",
+      "verification_mode": "Manual review of current checklist and submission location required",
+      "last_verified": "2026-12-12",
+      "note": "Official study-visa checklist surfaced 12 Dec 2026. Lists living costs of PLN 1,010/month for intended stay plus accommodation and PLN 2,500 return travel for applicants in the relevant country group; evidence may be applicant or sponsor funds. The checklist's VFS location must be confirmed directly for Sri Lanka residents; do not assume Colombo or travel to India without written mission/VFS confirmation. Distinguish this entry-visa checklist from the later in-country MOS temporary residence procedure."
     }
   ]
 }
