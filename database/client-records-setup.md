@@ -89,3 +89,19 @@ Do not switch the existing local-browser tracker or this gated module to real cl
 ## Administrator staff management hardening
 
 The website's administrator-only Staff access panel manages role and active status for existing Auth accounts already approved and provisioned through the company's controlled process. It does not create Auth accounts, invite staff or expose email addresses. A database trigger prevents an administrator from changing their own role/active flag and prevents demoting, deactivating or deleting the last active administrator. A second active admin is required for those changes. Apply the updated client-records-hardening.sql after the base schema. Test these rules in a disposable project before any production use.
+
+### Adding a new staff member (controlled process)
+
+1. Management approves the person's access and role in writing.
+2. A project owner/admin invites the staff member from Supabase Authentication using the company's approved email address. Keep public sign-up disabled.
+3. After the invited user has been created, obtain that user's Auth UUID from the Supabase dashboard.
+4. An authorised existing admin adds the membership in the SQL Editor (replace the UUID and role with the approved values):
+
+   ```sql
+   insert into public.team_members (user_id, role, is_active)
+   values ('REPLACE-WITH-INVITED-AUTH-USER-UUID', 'counsellor', true);
+   ```
+
+5. The staff member signs in to VisaWatch. An admin can subsequently change the role or deactivate the account from the Staff access panel. Do not share accounts or credentials.
+
+The website panel intentionally cannot invite Auth users or create membership rows. This avoids placing privileged account-provisioning operations in browser code. If membership insertion is later automated, it must use a separately reviewed server-side function with admin authorization and audit controls.
