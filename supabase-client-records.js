@@ -8,7 +8,6 @@
   let currentUser = null;
   let authSubscription = null;
   let editingId = null;
-  let editingConsentAt = null;
   const $ = (id) => document.getElementById(id);
   const status = (message, isError = false) => {
     const el = $("vwClientRecordStatus");
@@ -36,7 +35,6 @@
   }
   function clearForm() {
     editingId = null;
-    editingConsentAt = null;
     ["vwcRef","vwcNationality","vwcResidence","vwcDestination","vwcQualification",
      "vwcEnglish","vwcInterest","vwcFunding","vwcNextAction","vwcFollowUp","vwcAge"].forEach(id => setValue(id, ""));
     setValue("vwcStage", "New enquiry");
