@@ -34,3 +34,8 @@ Use only a Supabase project URL and publishable key in browser JavaScript. Never
 - The course-record hardening trigger prevents changing the original creator or record ID and assigns update metadata from the signed-in user.
 - `checked_by` on shared course records is a free-text reviewer label. It is not proof of identity or a tamper-evident verification audit.
 - All access policies must be tested in the actual Supabase project before launch. SQL files alone do not create a connection to the website.
+
+
+## Security assertion script
+
+After both client-record migrations, run `client-records-security-tests.sql` in the Supabase SQL Editor as a project administrator. It checks table RLS, direct API grants, audit write restrictions, policy presence and trigger installation. A PASS does not prove user-to-user row isolation; complete every separate-session browser/API test in `SECURITY-TEST-PLAN.md` before production use.
