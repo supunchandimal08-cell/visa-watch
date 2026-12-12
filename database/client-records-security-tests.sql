@@ -38,6 +38,20 @@ begin
     raise exception 'FAIL required authenticated client/checklist grants missing';
   end if;
 
+  if has_function_privilege('anon','public.vw_is_active_member()','EXECUTE')
+     or has_function_privilege('anon','public.vw_is_admin()','EXECUTE') then
+    raise exception 'FAIL anon can execute team membership helper functions';
+  end if;
+  if not has_function_privilege('authenticated','public.vw_is_active_member()','EXECUTE')
+     or not has_function_privilege('authenticated','public.vw_is_admin()','EXECUTE') then
+    raise exception 'FAIL authenticated cannot execute required membership helper functions';
+  end if;
+  if has_function_privilege('anon','public.vw_set_client_updated_at()','EXECUTE')
+     or has_function_privilege('authenticated','public.vw_set_client_updated_at()','EXECUTE')
+     or has_function_privilege('anon','public.set_course_record_updated_at()','EXECUTE')
+     or has_function_privilege('authenticated','public.set_course_record_updated_at()','EXECUTE') then
+    raise exception 'FAIL browser role can execute a timestamp trigger helper';
+  end if;
   if has_function_privilege('anon','public.vw_audit_client_changes()','EXECUTE')
      or has_function_privilege('authenticated','public.vw_audit_client_changes()','EXECUTE') then
     raise exception 'FAIL browser role can execute audit writer';
