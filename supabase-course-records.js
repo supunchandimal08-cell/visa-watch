@@ -62,7 +62,7 @@
     $("vwLoadShared").onclick = loadShared;
     if (cfg.url && cfg.key) connect();
   }
-  function connect() {
+  async function connect() {
     const url = $("vwProjectUrl").value.trim().replace(/\/$/, "");
     const key = $("vwPublishableKey").value.trim();
     if (!/^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(url) || !key.startsWith("sb_publishable_")) {
