@@ -278,6 +278,9 @@ begin
 end;
 $$;
 
+-- Revoke direct RPC execution on this trigger-only helper; triggers execute it internally.
+revoke all on function public.vw_set_client_updated_at() from public, anon, authenticated;
+
 drop trigger if exists set_client_record_updated_at on public.client_records;
 create trigger set_client_record_updated_at
 before update on public.client_records
