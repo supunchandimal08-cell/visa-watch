@@ -192,7 +192,35 @@ jobs:
               raise SystemExit("Shared course-record hardening SQL contains a malformed function terminator.")
           if "not connected to the live VisaWatch website" not in setup:
               raise SystemExit("Client-record setup must clearly state it is not live/connected.")
-          print("PASS: client-record RLS, audit, provenance hardening and pre-deployment warning are present.")
+
+          # Keep browser-selected fields aligned with the database schema.
+          client_js = Path("supabase-client-records.js").read_text(encoding="utf-8")
+          record_fields = [
+              "client_ref", "age_range", "nationality", "current_residence",
+              "destination", "qualification_summary", "english_level",
+              "study_interest", "funding_category", "application_stage",
+              "next_follow_up", "next_action", "consent_method",
+              "consent_recorded_at", "updated_at"
+          ]
+          checklist_fields = [
+              "client_record_id", "item_label", "item_status",
+              "follow_up_date", "counsellor_note", "checked_by",
+              "checked_at", "created_by", "created_at"
+          ]
+          for field in record_fields:
+              if field not in schema or field not in client_js:
+                  raise SystemExit(f"Client record field is missing from schema or browser integration: {field}")
+          for field in checklist_fields:
+              if field not in schema or field not in client_js:
+                  raise SystemExit(f"Checklist field is missing from schema or browser integration: {field}")
+          audit_trigger = schema[schema.find("create or replace function public.vw_audit_client_changes()"):]
+          for trigger in [
+              "after insert or update or delete on public.client_records",
+              "after insert or update or delete on public.client_checklist_items"
+          ]:
+              if trigger not in audit_trigger:
+                  raise SystemExit(f"Audit trigger coverage missing: {trigger}")
+          print("PASS: client-record RLS, audit, provenance, browser/schema field contract and pre-deployment warning are present.")
           PY
 
       - name: Validate course records integration JavaScript
