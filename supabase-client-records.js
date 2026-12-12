@@ -341,7 +341,7 @@
     $("vwcSave").addEventListener("click", saveRecord);
     $("vwcClear").addEventListener("click", clearForm);
     $("vwClientRefresh").addEventListener("click", loadRecords);\n    $("vwdSave").addEventListener("click", saveChecklistItem);\n    $("vwdClear").addEventListener("click", clearChecklistForm);
-    $("vwClientNew").addEventListener("click", () => { clearForm(); status("New client record form ready."); });
+    $("vwClientNew").addEventListener("click", () => { selectedRecordId = null; currentChecklistRows = []; $("vwClientChecklistPanel").hidden = true; clearChecklistForm(); clearForm(); status("New client record form ready."); });
     showSignedIn(false);
     status("Not connected. This module is inactive until the company approves and configures its database.");
   }
