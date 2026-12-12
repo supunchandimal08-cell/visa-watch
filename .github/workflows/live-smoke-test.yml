@@ -48,7 +48,7 @@ jobs:
               && grep -Fqi "PhD students are exempt" /tmp/country-rules-review.html \
               && grep -Fqi "from these changes" /tmp/country-rules-review.html \
               && grep -Fqi "official pages do not use identical thresholds" /tmp/country-rules-review.html \
-              && grep -Fqi "EUR 877.50/month" /tmp/country-rules-review.html \
+              && grep -Fqi "EUR 891.80 per month" /tmp/country-rules-review.html \
               && grep -Fqi "EUR 10,179.85 for the first academic year" /tmp/country-rules-review.html \
               && grep -Fqi "EUR 600/month for the student" /tmp/country-rules-review.html \
               && grep -Fqi "consular jurisdiction of the Embassy of Spain in New Delhi" /tmp/country-rules-review.html \
@@ -91,6 +91,14 @@ jobs:
           # Guard the USA F-1/M-1 counselling audit.
           for expected in "F-1 / M-1 student visa" "Form I-20" "USD 350" "USD 185" "USCIS Policy Manual — F-1 on-campus employment" "USCIS Policy Manual — F/M student eligibility" "Foreign Affairs Manual — F/M student visa eligibility"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: USA student visa audit detail missing: $expected"; exit 1; }
+          done
+          # Guard France's December 2026 SMIC-indexed student resources threshold.
+          for expected in "47% of the gross monthly SMIC" "EUR 891.80 per month" "from 1 December 2026" "Côte-d'Or Prefecture"; do
+            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: France student funds update missing: $expected"; exit 1; }
+          done
+          # Guard Germany and Netherlands student financial/work rules.
+          for expected in "€11,904 in 2026" "140 full days or 280 half days" "€1,130.77 per month" "recognised by the IND as a sponsor"; do
+            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Germany/Netherlands student rules missing: $expected"; exit 1; }
           done
           # Guard Ireland's transition from ILEP to TrustEd Ireland and student requirements.
           for expected in "ILEP is closed to new provider applications" "TrustEd Ireland statutory quality mark" "check both" "€10,000" "85% attendance" "20 hours per week during term" "curricular placement/internship"; do
