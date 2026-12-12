@@ -1125,7 +1125,8 @@
       "jurisdiction": "National — Cyprus",
       "category": "Student employment limits and labour-office contract approval",
       "source_type": "Official government guidance",
-      "verification_mode": "Manual verification of current Ministerial Order, permitted sectors and contract approval"
+      "verification_mode": "Manual review required; official page availability and current legal wording not independently verified",
+      "last_verified": "Not yet independently verified"
     },
     {
       "country": "France",
