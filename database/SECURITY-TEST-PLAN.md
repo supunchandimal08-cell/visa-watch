@@ -30,7 +30,7 @@ Use synthetic names and references such as TEST-001 only. Do not use real passpo
 | Signed-out user attempts to insert, update or delete a client record | Denied |
 | Inactive staff account attempts to insert, update or delete a client record | Denied |
 | Counsellor attempts to move a checklist item to another client record | Denied |
-| Counsellor attempts to change checklist `created_by` or impersonate another `checked_by` reviewer | Denied |
+| Counsellor attempts to change checklist created_by or impersonate another checked_by reviewer | Denied |
 | Counsellor attempts to insert, update or delete audit rows directly | Denied |
 | Counsellor B reads B's own/assigned case | Allowed |
 | Counsellor tries to change team_members role | Denied |
@@ -45,6 +45,15 @@ Use synthetic names and references such as TEST-001 only. Do not use real passpo
 | Checklist access for inaccessible case | Denied |
 | Checklist access for accessible case | Allowed |
 | Checklist deletion by counsellor | Denied |
+
+## Access semantics when a case is reassigned
+
+The current client-record RLS policy intentionally allows an active counsellor to access a case when they are either its creator or its current assignee. Therefore, reassigning a case from Counsellor A to Counsellor B does **not** remove Counsellor A's access if A originally created the case. This preserves creator history and is the current documented policy, not an accidental promise of confidentiality between counsellors.
+
+Before production, management must explicitly approve this behaviour. If reassignment is intended to revoke the former counsellor's access, change both the client-record and checklist parent-record policies to current-assignee-only access (with admin access retained), then update this test plan and test reassignment in separate authenticated sessions. Do not change this policy silently.
+
+Additional reassignment test:
+- Counsellor A creates a case; Admin reassigns it to B; verify A retains access as creator and B gains access as assignee under the current policy. Admin retains access.
 
 ## Additional checks before any production launch
 
@@ -68,24 +77,21 @@ Do not connect the public VisaWatch interface to real client records until every
 
 ## Explicit SQL privilege checks
 
-The hardening migration revokes table privileges from both `anon` and `authenticated` before granting back only the required authenticated operations. Verify these privileges in addition to RLS policies:
+The hardening migration revokes table privileges from both anon and authenticated before granting back only the required authenticated operations. Verify these privileges in addition to RLS policies:
 
-- `anon`: no privileges on `team_members`, `client_records`, `client_checklist_items` or `client_record_audit`.
-- `authenticated`: membership select/insert/update only; client and checklist CRUD is further restricted by RLS; audit select is admin-only by RLS, with no direct insert/update/delete.
+- anon: no privileges on team_members, client_records, client_checklist_items or client_record_audit.
+- authenticated: membership select/insert/update only; client and checklist CRUD is further restricted by RLS; audit select is admin-only by RLS, with no direct insert/update/delete.
 - The audit trigger writer function is not directly executable by browser roles.
 
 A successful RLS policy review alone is insufficient if SQL grants are broader than intended. Supabase's current guidance explicitly requires checking grants as well as RLS and adding automated allow/deny tests for each operation. See https://supabase.com/docs/guides/database/row-level-security.
 
-
 ## Automated SQL configuration assertions
 
-Run `client-records-security-tests.sql` after both client-record migrations in the company-owned Supabase SQL Editor. It asserts RLS is enabled, anon has no direct table privileges, authenticated grants are restricted, audit/guard functions are not browser-callable, the admin-only audit policy exists, and integrity/audit triggers are installed and enabled. A passing SQL assertion is only a configuration check. It does not impersonate Supabase Auth users or prove row-level allow/deny behaviour. Continue the separate browser/API tests with synthetic records and distinct sessions.
-
+Run client-records-security-tests.sql after both client-record migrations in the company-owned Supabase SQL Editor. It asserts RLS is enabled, anon has no direct table privileges, authenticated grants are restricted, audit/guard functions are not browser-callable, the admin-only audit policy exists, and integrity/audit triggers are installed and enabled. A passing SQL assertion is only a configuration check. It does not impersonate Supabase Auth users or prove row-level allow/deny behaviour. Continue the separate browser/API tests with synthetic records and distinct sessions.
 
 ## Shared course table grant checks
 
-The automated SQL assertion suite also checks `course_verification_records`: anon has no direct table privileges, authenticated has only the required CRUD table grants (with RLS limiting rows and admin-only deletion), the four active-member/admin policies exist, and the trigger-only provenance guard cannot be called through the browser API.
-
+The automated SQL assertion suite also checks course_verification_records: anon has no direct table privileges, authenticated has only the required CRUD table grants (with RLS limiting rows and admin-only deletion), the four active-member/admin policies exist, and the trigger-only provenance guard cannot be called through the browser API.
 
 ## Trigger-only helper functions
 
