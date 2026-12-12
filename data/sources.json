@@ -147,37 +147,37 @@
       "country": "Germany",
       "name": "Make it in Germany — Visa for studying",
       "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying",
-      "note": "Official German government portal study visa/residence information, financial proof and student employment. Verify current statutory amounts and permit-specific conditions; detection is not legal interpretation.",
+      "note": "Official German government portal states EUR 11,904 (EUR 992/month) for study visa in 2026; EUR 1,091/month applies to seeking a university place. Alternative acceptable proofs and local embassy checklist must be checked for applicant-specific route.",
       "source_owner": "Federal Government of Germany — Make it in Germany portal",
       "jurisdiction": "Federal — Germany",
       "category": "Study visa and residence pathway",
       "source_type": "Official federal government information portal",
       "verification_mode": "Availability-only automated check; verify statutory amounts and permit-specific conditions",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Netherlands",
       "name": "IND — Required amounts and income requirements",
       "url": "https://ind.nl/en/required-amounts-income-requirements",
-      "note": "Official Dutch Immigration and Naturalisation Service income and study funds amounts. Check current academic-year figure and application date; automated detection is not legal interpretation.",
+      "note": "IND 2026 study norm valid 1 Jan–31 Dec 2026: EUR 1,130.77/month for HBO/university; EUR 928.58/month for MBO. Tuition excluded. Verify study type and application period.",
       "source_owner": "Immigration and Naturalisation Service (IND)",
       "jurisdiction": "National — Netherlands",
       "category": "Student residence financial requirements",
       "source_type": "Official immigration authority guidance",
       "verification_mode": "Availability-only automated check; verify academic-year amount and application date",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Netherlands",
       "name": "IND — Student residence permit for university or higher professional education",
       "url": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
-      "note": "Official IND student residence permit conditions, sponsor and study progress requirements. Confirm current conditions for each institution and applicant.",
+      "note": "Official IND permit route: recognised educational institution sponsors and checks sufficient funds; university/HBO 2026 study norm EUR 1,130.77/month, tuition additional. Recheck each year.",
       "source_owner": "Immigration and Naturalisation Service (IND)",
       "jurisdiction": "National — Netherlands",
       "category": "Higher-education student residence permit",
       "source_type": "Official immigration authority guidance",
       "verification_mode": "Availability-only automated check; verify sponsor recognition and study progress requirements",
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Ireland",
@@ -243,13 +243,13 @@
       "country": "France",
       "name": "France-Visas — Student visa",
       "url": "https://france-visas.gouv.fr/en/etudiant",
-      "note": "Official government or EU country-guidance source. Automated monitoring checks availability and may compare visible page text; any alert is only a prompt for human review, not confirmation of a legal or policy change. Verify the current route, nationality, institution, course, funds, work conditions and application location with the competent national authority before counselling.",
+      "note": "Official national visa portal for student long-stay visa. For current maintenance threshold, note French State Prefecture update effective 1 Dec 2026: EUR 891.80/month (47% of gross SMIC); confirm filing-date threshold and checklist.",
       "source_owner": "France-Visas / Ministry for Europe and Foreign Affairs",
       "jurisdiction": "National — France",
       "category": "Student long-stay visa",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-12"
     },
     {
       "country": "Spain",
@@ -1138,7 +1138,7 @@
       "source_type": "Official government update",
       "verification_mode": "Manual review of filing-date SMIC-linked threshold required",
       "last_verified": "2026-12-12",
-      "note": "Official update published 7 December 2026 states EUR 891.80/month from 1 December 2026, replacing EUR 877.50 after SMIC increase. Legal formula is 47% of gross monthly SMIC under Decree 2026-526. Recalculate if SMIC changes; tuition is separate."
+      "note": "Official update published 7 Dec 2026 states EUR 891.80/month from 1 Dec 2026, replacing EUR 877.50 after SMIC increase. Legal formula is 47% of gross monthly SMIC under Decree 2026-526. Recalculate if SMIC changes; tuition is separate."
     },
     {
       "country": "Germany",
