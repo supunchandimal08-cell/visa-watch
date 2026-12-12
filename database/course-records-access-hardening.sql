@@ -94,6 +94,9 @@ for each row execute function public.vw_guard_course_record_changes();
 revoke all on table public.course_verification_records from anon, authenticated;
 grant select, insert, update, delete on table public.course_verification_records to authenticated;
 
+-- Revoke direct execution from the base-schema timestamp trigger helper.
+revoke all on function public.set_course_record_updated_at() from public, anon, authenticated;
+
 -- Trigger-only provenance guard must not be callable as a browser RPC.
 revoke all on function public.vw_guard_course_record_changes() from public, anon, authenticated;
 
