@@ -5,6 +5,7 @@ do $$
 declare
   t text;
   tr text;
+  v_definition text;
   tbls text[] := array['team_members','client_records','client_checklist_items','client_record_audit','course_verification_records'];
   triggers text[] := array['guard_client_record_changes','guard_client_checklist_changes','audit_client_record_changes','audit_client_checklist_changes','set_client_record_updated_at','guard_team_member_changes','guard_course_record_changes','set_course_record_updated_at'];
 begin
@@ -112,6 +113,40 @@ begin
       raise exception 'FAIL trigger missing or disabled: %',tr;
     end if;
   end loop;
+  -- Verify that installed trigger functions actually enforce field-level provenance.
+  v_definition := lower(pg_get_functiondef('public.vw_guard_client_record_changes()'::regprocedure));
+  if position('new.created_by is distinct from auth.uid()' in v_definition) = 0
+     or position('new.created_by is distinct from old.created_by' in v_definition) = 0
+     or position('new.id is distinct from old.id' in v_definition) = 0
+     or position('new.assigned_to is distinct from old.assigned_to' in v_definition) = 0
+     or position('not public.vw_is_admin()' in v_definition) = 0
+     or position('new.consent_recorded_at := now()' in v_definition) = 0
+     or position('new.consent_recorded_at := old.consent_recorded_at' in v_definition) = 0 then
+    raise exception 'FAIL client-record trigger does not protect creator, id, assignment and consent timestamp provenance';
+  end if;
+
+  v_definition := lower(pg_get_functiondef('public.vw_guard_client_checklist_changes()'::regprocedure));
+  if position('new.created_by is distinct from auth.uid()' in v_definition) = 0
+     or position('new.created_by is distinct from old.created_by' in v_definition) = 0
+     or position('new.client_record_id is distinct from old.client_record_id' in v_definition) = 0
+     or position('new.checked_by := auth.uid()' in v_definition) = 0
+     or position('new.checked_at := now()' in v_definition) = 0 then
+    raise exception 'FAIL checklist trigger does not protect creator, parent linkage and verification provenance';
+  end if;
+
+  v_definition := lower(pg_get_functiondef('public.vw_set_client_updated_at()'::regprocedure));
+  if position('new.updated_at := now()' in v_definition) = 0
+     or position('new.updated_by := auth.uid()' in v_definition) = 0 then
+    raise exception 'FAIL client updated_at/updated_by provenance trigger is incomplete';
+  end if;
+
+  v_definition := lower(pg_get_functiondef('public.vw_audit_client_changes()'::regprocedure));
+  if position('changed_fields' in v_definition) = 0
+     or position('old_values' in v_definition) > 0
+     or position('new_values' in v_definition) > 0 then
+    raise exception 'FAIL client audit function must store changed field names, not old/new values';
+  end if;
+
   raise notice 'PASS: RLS, grants, audit restrictions, policies and integrity triggers configured.';
 end $$;
 
