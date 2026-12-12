@@ -4,6 +4,7 @@
   const CONFIG_KEY = "visawatch_supabase_public_config_v1";
   let client = null;
   let currentUser = null;
+  let authSubscription = null;
   const $ = (id) => document.getElementById(id);
   const status = (message, isError = false) => {
     const el = $("vwSharedStatus");
@@ -72,14 +73,27 @@
     }
     try {
       localStorage.setItem(CONFIG_KEY, JSON.stringify({url, key}));
+      if (authSubscription?.unsubscribe) authSubscription.unsubscribe();
+      currentUser = null;
       client = window.supabase.createClient(url, key, {auth:{persistSession:true, autoRefreshToken:true, detectSessionInUrl:true}});
-      status("Project connected. Sign in with your team account.");
-      client.auth.getSession().then(({data, error}) => {
-        if (error) throw error;
-        currentUser = data.session?.user || null;
-        status(currentUser ? "Signed in as " + currentUser.email : "Project connected. Sign in with your team account.");
-        if (currentUser) loadShared();
-      }).catch(e => status("Could not check session: " + e.message, true));
+      status("Project connected. Checking sign-in session…");
+      const {data: authData, error: authError} = await client.auth.getSession();
+      if (authError) throw authError;
+      currentUser = authData.session?.user || null;
+      status(currentUser ? "Signed in as " + currentUser.email : "Project connected. Sign in with your team account.");
+      authSubscription = client.auth.onAuthStateChange((event, session) => {
+        currentUser = session?.user || null;
+        if (event === "SIGNED_OUT") {
+          const list = $("vwSharedList");
+          if (list) list.textContent = "";
+          status("Signed out.");
+        } else if (event === "SIGNED_IN" && currentUser) {
+          status("Signed in as " + currentUser.email);
+          // Defer database access until the auth callback has returned.
+          setTimeout(() => { if (currentUser) loadShared(); }, 0);
+        }
+      }).data.subscription;
+      if (currentUser) loadShared();
     } catch (e) { status("Could not connect: " + e.message, true); }
   }
   async function authenticate() {
@@ -90,6 +104,7 @@
       const result = await client.auth.signInWithPassword({email, password});
       if (result.error) throw result.error;
       currentUser = result.data.user || result.data.session?.user || null;
+      $("vwPassword").value = "";
       status("Signed in as " + (currentUser?.email || email));
       await loadShared();
     } catch (e) { status("Login error: " + e.message, true); }
@@ -98,7 +113,7 @@
     if (!client) { status("Connect the project first.", true); return; }
     const {error} = await client.auth.signOut();
     if (error) { status("Sign-out failed: " + error.message, true); return; }
-    currentUser = null; $("vwSharedList").textContent = ""; status("Signed out.");
+    currentUser = null; $("vwSharedList").textContent = ""; $("vwPassword").value = ""; status("Signed out.");
   }
   function fillDemo() {
     const demo = {institution:"VisaWatch Test College", course:"TEST - Diploma in Business (DEMO ONLY)", destination:"UAE / Dubai", notes:"DEMO TEST RECORD — not an actual institution or course. Do not use for counselling."};
