@@ -182,7 +182,25 @@ jobs:
           PY
 
       - name: Validate course records integration JavaScript
-        run: node --check supabase-course-records.js
+        run: |
+          node --check supabase-course-records.js
+          python - <<'PY'
+          from pathlib import Path
+          js = Path("supabase-course-records.js").read_text(encoding="utf-8")
+          required = [
+              "authSubscription = client.auth.onAuthStateChange",
+              'event === "SIGNED_OUT"',
+              'event === "SIGNED_IN"',
+              'if (list) list.textContent = ""',
+              '$("vwPassword").value = ""',
+              "authSubscription.unsubscribe()",
+              "setTimeout(() => { if (currentUser) loadShared(); }, 0)"
+          ]
+          missing = [item for item in required if item not in js]
+          if missing:
+              raise SystemExit("Shared course auth-state safeguards missing: " + ", ".join(missing))
+          print("PASS: shared course sign-in/session state, sign-out clearing and password cleanup safeguards.")
+          PY
 
 
       - name: Validate client guide and Dubai budget calculator
