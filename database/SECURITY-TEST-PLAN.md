@@ -60,3 +60,8 @@ Use synthetic names and references such as TEST-001 only. Do not use real passpo
 ## Release gate
 
 Do not connect the public VisaWatch interface to real client records until every applicable test passes, the company formally approves the service and its owner, and the privacy/security review is recorded. A passing test plan is not itself a security certification.
+
+| Admin attempts to change their own role or active status | Denied; another admin must perform the change |
+| Admin attempts to deactivate, demote or delete the last active admin | Denied |
+| Admin changes another existing member's role or active status | Allowed, subject to RLS and database trigger |
+| Counsellor attempts to list or update team_members | Denied |
