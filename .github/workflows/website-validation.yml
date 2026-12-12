@@ -223,7 +223,7 @@ jobs:
               'client.rpc("vw_is_admin")',
               'selectedRecordId = null',
               'checklist.hidden = true',
-              'await loadChecklist(row)',
+              'loadChecklist(row)',
               'await loadChecklist({id:savedId, client_ref:row.client_ref})'
           ]
           missing_checklist = [item for item in checklist_required if item not in js]
