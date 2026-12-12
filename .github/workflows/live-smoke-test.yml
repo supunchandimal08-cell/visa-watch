@@ -143,8 +143,8 @@ jobs:
           for expected in "Cyprus is an EU member and participates in Schengen cooperation" "7 days of arrival" "38 hours per week" "Ireland is an EU member but does not participate in the Schengen Area" "€10,000" "€833 per month" "20 hours per week during term time" "40-hour periods" "Sri Lanka applications are submitted to the Irish Consulate"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Ireland/Cyprus rule detail missing: $expected"; exit 1; }
           done
-          # France current student residence funds and validation fee.
-          for expected in "EUR 891.80 per month" "EUR 891.80/month shown" "central-page conflict" "EUR 100 validation tax" "964 hours per year" "verified 1 December 2026"; do
+          # France current SMIC-indexed student resources threshold and student work rule.
+          for expected in "47% of the gross monthly SMIC" "€891.80 per month" "previously €877.50" "applications lodged from 1 December 2026" "Côte-d'Or Prefecture" "964 hours per year"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: France student rule detail missing: $expected"; exit 1; }
           done
           for expected in "United Kingdom" "Canada" "Australia" "New Zealand" "UAE / DUBAI" "UNITED STATES" "EUROPE / SCHENGEN" "Ireland" "France" "Germany" "Italy" "Spain" "Portugal" "Poland" "Romania" "Bulgaria" "Croatia" "Slovakia" "Slovenia" "Latvia" "Lithuania" "Estonia" "Finland" "Sweden" "Switzerland" "Iceland" "Before marking any country rule"; do
