@@ -143,7 +143,7 @@ jobs:
           # Every PL/pgSQL body in the hardening migration must have a matching dollar-quote terminator.
           if hardening.count("as $$") != hardening.count("$$;"):
               raise SystemExit("Client-record hardening SQL has an unmatched dollar-quoted function body.")
-          if "end;\\n$;" in hardening or "end;\\r\\n$;" in hardening:
+          if "end;" + chr(10) + "$;" in hardening or "end;" + chr(13) + chr(10) + "$;" in hardening:
               raise SystemExit("Client-record hardening SQL contains a malformed single-dollar function terminator.")
           required_hardening = [
               "vw_guard_client_record_changes",
