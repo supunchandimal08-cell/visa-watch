@@ -223,6 +223,32 @@ jobs:
           print("PASS: client-record RLS, audit, provenance, browser/schema field contract and pre-deployment warning are present.")
           PY
 
+      - name: Validate client-record SQL security assertion suite
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          sql = Path("database/client-records-security-tests.sql").read_text(encoding="utf-8")
+          plan = Path("database/SECURITY-TEST-PLAN.md").read_text(encoding="utf-8")
+          required = [
+              "relrowsecurity",
+              "has_table_privilege('anon'",
+              "has_table_privilege('authenticated'",
+              "has_function_privilege",
+              "pg_policies",
+              "pg_trigger",
+              "Only admins read client audit",
+              "raise notice 'PASS:"
+          ]
+          missing = [item for item in required if item not in sql]
+          if missing:
+              raise SystemExit("SQL security assertion suite missing checks: " + ", ".join(missing))
+          if sql.count("do $") != sql.count("end $;"):
+              raise SystemExit("SQL security assertion suite has an unmatched DO block.")
+          if "Automated SQL configuration assertions" not in plan:
+              raise SystemExit("Security test plan does not document the SQL assertion suite.")
+          print("PASS: client-record SQL assertion suite covers RLS, grants, functions, policies and triggers.")
+          PY
+
       - name: Validate course records integration JavaScript
         run: |
           node --check supabase-course-records.js
