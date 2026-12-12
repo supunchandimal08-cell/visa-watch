@@ -11,6 +11,7 @@ data/*
 !data/updates.json
 !data/monitor_state.json
 !supabase-course-records.js
+!supabase-client-records.js
 .git
 .git/**
 **/.git/**
