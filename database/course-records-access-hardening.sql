@@ -46,5 +46,46 @@ create policy "Only VisaWatch admins delete course records"
   for delete to authenticated
   using (public.vw_is_admin());
 
+
+-- Protect course-record identity and update provenance. The reviewer label is
+-- descriptive text only; it is not an authenticated identity or audit proof.
+create or replace function public.vw_guard_course_record_changes()
+returns trigger
+language plpgsql
+security definer
+set search_path = ''
+as $$
+begin
+  if not public.vw_is_active_member() then
+    raise exception 'An active VisaWatch team account is required';
+  end if;
+
+  if tg_op = 'INSERT' then
+    if new.created_by is distinct from auth.uid() then
+      raise exception 'created_by must match the signed-in user';
+    end if;
+  else
+    if new.id is distinct from old.id then
+      raise exception 'Course record id cannot be changed';
+    end if;
+    if new.created_by is distinct from old.created_by then
+      raise exception 'created_by cannot be changed';
+    end if;
+  end if;
+
+  new.updated_at := now();
+  new.updated_by := auth.uid();
+  return new;
+end;
+$$;
+
+revoke all on function public.vw_guard_course_record_changes() from public;
+
+drop trigger if exists guard_course_record_changes
+  on public.course_verification_records;
+create trigger guard_course_record_changes
+before insert or update on public.course_verification_records
+for each row execute function public.vw_guard_course_record_changes();
+
 comment on table public.course_verification_records is
   'Shared VisaWatch course research. Access requires an active team_members allow-list entry; deletion is admin-only. Human verification is required before counselling use.';
