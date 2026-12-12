@@ -242,7 +242,7 @@ jobs:
           missing = [item for item in required if item not in sql]
           if missing:
               raise SystemExit("SQL security assertion suite missing checks: " + ", ".join(missing))
-          if sql.count(chr(36)) != 2:
+          if sql.count(chr(36)) != 4:
               raise SystemExit("SQL security assertion suite has an unmatched DO block.")
           if "Automated SQL configuration assertions" not in plan:
               raise SystemExit("Security test plan does not document the SQL assertion suite.")
