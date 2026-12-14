@@ -323,10 +323,25 @@ Official sources rechecked 14 December 2026:
 - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016L0801
 - https://education.ec.europa.eu/news/student-visas-in-europe-what-you-need-to-know
 
-The 29-country coverage table above remains a structural inventory, not proof that all 29 country rules have been fully researched or legally approved. In particular, Romania, Slovakia, Slovenia and Switzerland still require dedicated country review files in this repository audit. All country rules remain Pending human review.
+The 29-country coverage table above remains a structural inventory, not proof that all 29 country rules have been fully researched or legally approved. In particular, Romania, Slovakia and Slovenia have now received dated official-source rechecks on 14 December 2026; Switzerland's standalone review was added on the same date. These are research refreshes, not legal approval. All country rules remain Pending human review.
 
 
 ## 9. Switzerland standalone review added — 14 December 2026
 A dedicated Switzerland review file has now been added at `database/SWITZERLAND-STUDENT-SOURCE-REVIEW-2026-12-14.md`. It consolidates the Colombo 2026 Student Visa D checklist, national D visa / cantonal approval route, no universal nationwide financial figure, six-month/15-hour student work authorisation conditions, six-month graduate job-search possibility, and registration/insurance checks. All rules remain Pending human review.
 
 The earlier table is corrected where a standalone Poland, Italy and Spain review file is now present in the repository tree. The repository tree contains dedicated country review files for Romania, Slovakia and Slovenia as well. The audit therefore finds that all 29 Schengen destinations now have at least a country-specific review file or country evidence record; this does not mean every rule has been freshly reverified or approved. The next work is to refresh older-dated national reviews, resolve identified discrepancies and complete human sign-off.
+
+
+## 10. Romania, Slovakia and Slovenia official-source recheck — 14 December 2026
+Three country review files were refreshed against official government/immigration sources:
+
+- **Romania:** IGI's current dedicated “Studies” page confirms residence-permit filing at least 30 days before expiry, the six-month gross-minimum-salary support test for the residence stage, part-time work up to 6 hours/day, and a 9-month post-graduation job-search/employment/business-formalities extension. The work-hour discrepancy in older IGI wording remains noted for human/mission confirmation. Do not hard-code a RON minimum-wage amount; calculate from the rate in force at filing.
+- **Slovakia:** MFA guidance updated 15 August 2026 confirms study residence documentation and a maximum six-year university-study permit. University students may work up to 80 hours/month. The subsistence minimum is EUR 295.22/month from 1 July 2026 (EUR 3,542.64 for 12 months). New Delhi's national study visa instructions were updated 6 October 2026 and use institution-arranged RegVIS appointments; Sri Lankan jurisdiction and legalisation must be confirmed directly.
+- **Slovenia:** InfoTujci confirms the study residence route for stays over 90 days, normally up to one year and renewable. The 2026/2027 University of Ljubljana guidance publishes EUR 507.43/month. The Government's 22 October 2026 announcement describes a proposal to double the general sufficient-means figure to EUR 1,014.86; it is not treated as enacted or as the confirmed student threshold without checking the law's adoption and commencement.
+
+Country files refreshed:
+- `database/ROMANIA-STUDENT-SOURCE-REVIEW-2026-11-25.md`
+- `database/SLOVAKIA-STUDENT-SOURCE-REVIEW-2026-11-25.md`
+- `database/SLOVENIA-STUDENT-SOURCE-REVIEW-2026-11-25.md`
+
+**Audit status:** country-specific research exists and was refreshed; all country rules remain **Pending human review**. These updates do not establish that every visa checklist, consular appointment channel, fee, or legal amendment has been independently confirmed for every applicant.
