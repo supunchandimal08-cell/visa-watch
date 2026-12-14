@@ -378,3 +378,17 @@ Updated file: `database/ITALY-STUDENT-SOURCE-REVIEW-2026-11-25.md`.
 Official sources: https://www.universitaly.it/it/studenti-stranieri ; https://www.esteri.it/en/ministero/sportello_info/domandefrequenti/studiare-in-italia/ ; https://ambcolombo.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/moduli-richiesta-visti/study-visa-checklist/ ; https://visa.vfsglobal.com/one-pager/italy/srilanka/english/ .
 
 **Status remains Pending human review.** The 2026/27 ordinary-degree deadline has passed; no late filing should be promised without written confirmation. This review is not legal approval or a visa guarantee.
+
+
+## 14. Poland official-source recheck — 14 December 2026
+Poland's dedicated review was refreshed against the Embassy of Poland in India, Office for Foreigners/MOS and Study.gov.pl. The Embassy's national D-study visa page explicitly includes Sri Lanka under New Delhi jurisdiction (not Mumbai); applicants register through e-Konsulat and submit in person at the designated VAC. The page links the 14 May 2026 study checklist and gives a normal 15-day national visa decision period, extendable to 30 days in justified cases. Do not confuse this with Schengen C visa representation in Colombo.
+
+For in-country study temporary residence, MOS continues to state PLN 1,010/month after actual accommodation costs for a single applicant, or PLN 823/month for the student and each dependant, plus PLN 2,500 return funds for Sri Lanka under the non-neighbouring-country band; tuition and actual housing costs are additional. From 27 April 2026 study temporary residence applications are submitted electronically through MOS, with university-signed annex, applicant electronic signature and UPO. This does not replace initial D visa filing through e-Konsulat/VAC.
+
+Study.gov.pl confirms eligible non-EU full-time students holding a Polish study D visa or study temporary residence permit may work without a separate work permit. Eligible full-time graduates may apply once for a nine-month graduate residence permit to seek employment or prepare a business; neither work nor post-study residence is guaranteed. MOS lists PLN 340 stamp duty and Study.gov.pl lists a separate PLN 100 standard residence-card fee (possible PLN 50 reduction for eligible students).
+
+Updated file: `database/POLAND-STUDENT-SOURCE-REVIEW-2026-11-25.md`.
+
+Official sources: https://www.gov.pl/web/india/d-type-national-visa---study2 ; https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies/ ; https://study.gov.pl/visa-application ; https://study.gov.pl/work-and-internships .
+
+**Status remains Pending human review.** Confirm current consular appointment, VAC, checklist, funds, insurance and fees for each applicant. This is not legal approval or a visa guarantee.
