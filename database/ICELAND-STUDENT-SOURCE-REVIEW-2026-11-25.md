@@ -1,5 +1,5 @@
 # Iceland — Student Immigration Source Review
-**Review date:** 25 November 2026  
+**Review date:** 14 December 2026 (official-source recheck)  
 **Country:** Iceland  
 **Status:** Pending human review  
 **Applicant scope:** Sri Lankan / non-EEA/EFTA applicant applying for full-time higher education.
@@ -75,3 +75,29 @@ After the 8 July 2026 amendments, family reunification is limited to students en
 - Confirm post-study permit application window and exact evidence requirements.
 
 **VisaWatch legal status:** every Iceland rule remains **Pending human review**. Automated monitoring detects page changes only; it does not interpret law or approve client advice.
+
+
+## Official-source recheck — 14 December 2026
+
+The Directorate of Immigration's live student requirements, application and rights pages and its 29 June / 8 July 2026 notices were rechecked. The core figures in this review remain the published current figures:
+
+- **Maintenance funds:** ISK 259,951/month for one individual; ISK 415,922/month for a married couple; +ISK 129,976/month for each additional family member aged 18 or older. The higher individual/couple amounts apply to applications received from 18 May 2026. Funds must cover the full permit validity. Student funds must be independent; third-party support is not accepted except a legally resident marital spouse supporting both. Cash, property and uncertain income are not accepted.
+- **Student processing fee:** ISK 70,000, non-refundable, paid by bank transfer before sending the original paper application.
+- **Application deadlines:** complete original application and supporting documents should reach the Directorate by 1 May for fall semester and 1 October for spring semester to ensure a decision before semester start. These are immigration filing targets, not university admission deadlines.
+- **Full-time definition:** 30 ECTS per semester; general student applicants must be at least 18.
+- **Insurance:** Iceland-valid insurance for at least three months from legal-domicile registration, minimum cover ISK 2,000,000. National health insurance generally begins after three months of registered domicile.
+- **Renewal:** permits up to one year at a time; every renewal requires satisfactory progress, defined in the 8 July 2026 notice as completing at least 75% of a full-time course load during the academic year.
+- **Work:** valid student permit holders may work as employees up to 60% of full-time employment in total across all employers; full-time work allowed during scheduled academic breaks. Self-employment prohibited. First-time applicants cannot begin working until the permit is issued. Employment information is required at renewal. Do not convert 60% into weekly hours without confirming the current full-time baseline.
+- **Post-study:** eligible Bachelor's, Master's and Doctoral graduates of Icelandic universities may renew their student permit for up to 18 months to seek employment based on specialist qualifications. Doctoral graduates may separately qualify for up to 12 months on a specialist job-seeking permit. Neither is a job guarantee.
+- **Sri Lanka entry visa:** the official embassy list specifies Royal Norwegian Embassy / VFS Global in Colombo. The Ministry of Foreign Affairs sends the entry D-visa request to the appropriate embassy after residence permit approval. Do not treat the tourist Schengen C-visa application route as the student-residence process.
+
+### Updated official sources checked
+- Student requirements and secure means: https://island.is/en/residence-permit-students/requirements
+- Application process, original paper submission, dates and ISK70,000 fee: https://island.is/en/residence-permit-students
+- Rights, renewal, work and family: https://island.is/en/residence-permit-students/residence-rights
+- 8 July 2026 amendments: https://island.is/en/o/directorate-of-immigration/news/new-residence-and-work-permit-rules-take-effect
+- 29 June 2026 student work amendment: https://island.is/en/o/directorate-of-immigration/news/student-residence-permits-work-permits-no-longer-required
+- Entry visa embassies / Sri Lanka Colombo: https://island.is/en/embassies-issuing-entry-visas
+- Visa services transferred to MFA under Visa Act 37/2026: https://island.is/en/o/directorate-of-immigration/news/visa-services-transferred-to-the-ministry-for-foreign-affairs
+
+**Remaining human checks:** confirm current bank transfer instructions and fee on filing date; Colombo Norwegian Embassy/VFS appointment and any D-entry visa handling fee; Sri Lankan police certificate, translation/legalisation and medical examination instructions; university admission/tuition and exact course eligibility. Do not count expected part-time wages as initial funds. All Iceland rules remain **Pending human review**.
