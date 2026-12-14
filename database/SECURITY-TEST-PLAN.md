@@ -23,7 +23,9 @@ Use synthetic names and references such as TEST-001 only. Do not use real passpo
 | Counsellor A tries to reassign an existing case to B | Denied |
 | Admin assigns a case to an active counsellor | Allowed |
 | Admin assigns a case to a disabled/non-member account | Denied |
-| Counsellor tries to change created_by on an existing case | Denied |
+| Counsellor tries to change created_by or created_at on an existing case | Denied |
+| Browser attempts to set a fake created_at on a new client record | Replaced by database timestamp |
+| Counsellor tries to change checklist created_at | Denied |
 | Counsellor A reads a case created by or assigned to A | Allowed |
 | Counsellor A reads B's unrelated case | Denied |
 | Counsellor A attempts to update B's unrelated case by UUID | Denied / zero rows changed |
@@ -57,7 +59,7 @@ Additional reassignment test:
 
 ## Additional checks before any production launch
 
-1. Verify RLS is enabled on all three client tables and the shared course table; inspect every policy and both hardening triggers in the Supabase dashboard.
+1. Verify RLS is enabled on all three client tables and the shared course table; inspect every policy and both hardening triggers in the Supabase dashboard. Verify client/checklist creation timestamps are database-controlled and immutable after insert.
 2. Test the policies through the actual browser client using the publishable key, not only the SQL Editor (SQL Editor commonly runs with elevated privileges and does not prove browser restrictions).
 3. Confirm there is no public sign-up, no anonymous read/write policy, and no secret/service-role key in website files, GitHub history, browser bundles, or logs.
 4. Confirm the first admin bootstrap procedure is controlled and independently approved. Do not share admin credentials.
