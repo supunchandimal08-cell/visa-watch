@@ -26,17 +26,17 @@
 <div class="field"><label for="rate">LKR per 1 local currency unit</label><input id="rate" type="number" min="0.0001" step="0.0001" value="" placeholder="Enter current exchange rate"><small>Use a dated bank or provider rate; do not assume an automatic live rate.</small></div>
 <div class="field"><label for="rateDate">Exchange-rate date</label><input id="rateDate" type="date"><small>Enter the date shown by the bank or provider.</small></div>
 <div class="field"><label for="rateSource">Exchange-rate source</label><input id="rateSource" placeholder="e.g. bank / licensed provider"><small>Record the source used for this LKR conversion.</small></div>
-<div class="field"><label for="budget">Available client budget (LKR)</label><input id="budget" type="number" min="0" value="" placeholder="Confirmed accessible funds"></div>
+<div class="field"><label for="budget">Available client budget (LKR)</label><input id="budget" type="number" min="0" step="any" value="" placeholder="Confirmed accessible funds"></div>
 </div>
 <h2 style="margin-top:24px">First-year cost inputs</h2><div class="fields">
-<div class="field"><label for="tuition">First-year tuition (<span class="cur">GBP</span>)</label><input id="tuition" type="number" min="0" value="" placeholder="Written institution quote"></div>
-<div class="field"><label for="visa">Visa / permit / application fees (<span class="cur">GBP</span>)</label><input id="visa" type="number" min="0" value="" placeholder="Current official fee or quote"></div>
-<div class="field"><label for="health">Health insurance / healthcare (<span class="cur">GBP</span>)</label><input id="health" type="number" min="0" value="" placeholder="Applicable first-year amount"></div>
-<div class="field"><label for="housing">First-year accommodation (<span class="cur">GBP</span>)</label><input id="housing" type="number" min="0" value="" placeholder="Provider / landlord quote"></div>
-<div class="field"><label for="living">First-year living costs (<span class="cur">GBP</span>)</label><input id="living" type="number" min="0" value="" placeholder="Documented 12-month estimate"><small>Enter 12 months' food, transport, utilities and personal costs. Avoid double-counting rent.</small></div>
-<div class="field"><label for="travel">Travel and arrival costs (<span class="cur">GBP</span>)</label><input id="travel" type="number" min="0" value="" placeholder="Confirmed estimate"></div>
-<div class="field"><label for="other">Other confirmed first-year costs (<span class="cur">GBP</span>)</label><input id="other" type="number" min="0" value="" placeholder="Books, deposits, etc."></div>
-<div class="field"><label for="sponsor">Family / sponsor funds (<span class="cur">GBP</span>)</label><input id="sponsor" type="number" min="0" value="" placeholder="Documented accessible funds"></div>
+<div class="field"><label for="tuition">First-year tuition (<span class="cur">GBP</span>)</label><input id="tuition" type="number" min="0" step="any" value="" placeholder="Written institution quote"></div>
+<div class="field"><label for="visa">Visa / permit / application fees (<span class="cur">GBP</span>)</label><input id="visa" type="number" min="0" step="any" value="" placeholder="Current official fee or quote"></div>
+<div class="field"><label for="health">Health insurance / healthcare (<span class="cur">GBP</span>)</label><input id="health" type="number" min="0" step="any" value="" placeholder="Applicable first-year amount"></div>
+<div class="field"><label for="housing">First-year accommodation (<span class="cur">GBP</span>)</label><input id="housing" type="number" min="0" step="any" value="" placeholder="Provider / landlord quote"></div>
+<div class="field"><label for="living">First-year living costs (<span class="cur">GBP</span>)</label><input id="living" type="number" min="0" step="any" value="" placeholder="Documented 12-month estimate"><small>Enter 12 months' food, transport, utilities and personal costs. Avoid double-counting rent.</small></div>
+<div class="field"><label for="travel">Travel and arrival costs (<span class="cur">GBP</span>)</label><input id="travel" type="number" min="0" step="any" value="" placeholder="Confirmed estimate"></div>
+<div class="field"><label for="other">Other confirmed first-year costs (<span class="cur">GBP</span>)</label><input id="other" type="number" min="0" step="any" value="" placeholder="Books, deposits, etc."></div>
+<div class="field"><label for="sponsor">Family / sponsor funds (<span class="cur">GBP</span>)</label><input id="sponsor" type="number" min="0" step="any" value="" placeholder="Documented accessible funds"></div>
 <div class="field wide"><label><input id="verified" type="checkbox" style="width:auto"> Sponsor funds and supporting evidence have been checked</label></div>
 </div>
 <h2 style="margin-top:24px">Separate visa financial-evidence check</h2>
@@ -80,8 +80,8 @@
 <div class="note"><strong>Portugal — higher-education student residence route:</strong> Do not hard-code one universal monthly student bank-balance figure from the AIMA general subsistence page. Its published reference is linked to the national minimum wage and the evidence accepted depends on the residence route; a specific exemption is stated for higher-education students who receive a scholarship awarded by Instituto Camões; do not treat this as a general exemption for all students or institutions. Other applicants must check the exact residence-visa route and evidence rules. Check the exact institution, programme, residence-visa checklist and any exemption before entering a figure. Accommodation, tuition, insurance and travel should still be planned separately. <a href="https://aima.gov.pt/en/estudar/autorizacao-de-residencia-emitida-a-estudantes-do-ensino-superior-art-o-91" target="_blank" rel="noopener">AIMA — higher-education student residence (Article 91)</a> · <a href="https://aima.gov.pt/pt/temas-transversais/meios-de-subsistencia" target="_blank" rel="noopener">AIMA — means of subsistence</a>.</div>
 <p class="muted">These are dated reference notes, not automatic calculator values. Recheck the official page on the actual application date. Each European destination requires a separate route-specific official check.</p>
 <div class="fields">
-<div class="field"><label for="visaRequired">Official minimum funds required (<span class="cur">GBP</span>)</label><input id="visaRequired" type="number" min="0" value="" placeholder="Enter only after official-source check"><small>Enter the living/maintenance evidence amount only. Add tuition or travel separately if the authority requires them.</small></div>
-<div class="field"><label for="visaEligible">Funds accepted under this route (<span class="cur">GBP</span>)</label><input id="visaEligible" type="number" min="0" value="" placeholder="Evidence reviewed and eligible"><small>Count only funds that meet the authority's rules for account holder, sponsor, access, history and evidence type.</small></div>
+<div class="field"><label for="visaRequired">Official minimum funds required (<span class="cur">GBP</span>)</label><input id="visaRequired" type="number" min="0" step="any" value="" placeholder="Enter only after official-source check"><small>Enter the living/maintenance evidence amount only. Add tuition or travel separately if the authority requires them.</small></div>
+<div class="field"><label for="visaEligible">Funds accepted under this route (<span class="cur">GBP</span>)</label><input id="visaEligible" type="number" min="0" step="any" value="" placeholder="Evidence reviewed and eligible"><small>Count only funds that meet the authority's rules for account holder, sponsor, access, history and evidence type.</small></div>
 <div class="field"><label for="visaRuleDate">Official rule checked on</label><input id="visaRuleDate" type="date"></div>
 <div class="field"><label for="visaSource">Official immigration source URL</label><input id="visaSource" type="url" placeholder="https://official-government-site..."></div>
 <div class="field wide"><label><input id="visaEvidenceVerified" type="checkbox" style="width:auto"> I checked the official source and applicant-specific evidence rules</label></div>
@@ -115,6 +115,14 @@ function setCurrency(countryChanged=false){const country=el("country").value;if(
 function calc(){
  el("outref").textContent=el("ref").value.trim()||"—";el("outage").textContent=el("age").value.trim()||"—";el("outcountry").textContent=el("country").selectedOptions[0].text;
  const cur=el("currency").value.trim().toUpperCase()||"local currency";document.querySelectorAll(".cur").forEach(x=>x.textContent=cur);
+ const numericFields=["rate","budget","tuition","visa","health","housing","living","travel","other","sponsor","visaRequired","visaEligible"];
+ const invalidNumbers=numericFields.filter(id=>el(id).value.trim()!==""&&(!Number.isFinite(Number(el(id).value))||Number(el(id).value)<0));
+ if(invalidNumbers.length){
+  el("total").textContent="Invalid amount";el("converted").textContent="—";el("sponsorout").textContent="—";el("counted").textContent="—";el("gap").textContent="Not calculated";el("gaplkr").textContent="";el("monthly").textContent="—";
+  el("status").textContent="Correct these fields: "+invalidNumbers.join(", ")+". Amounts must be valid numbers and cannot be negative; the exchange rate must be greater than zero.";
+  return;
+ }
+ if(el("rate").value.trim()!==""&&Number(el("rate").value)<=0){el("total").textContent="Invalid exchange rate";el("converted").textContent="—";el("sponsorout").textContent="—";el("counted").textContent="—";el("gap").textContent="Not calculated";el("gaplkr").textContent="";el("monthly").textContent="—";el("status").textContent="Exchange rate must be greater than zero.";return;}
  const evidenceFields=["visaRequired","visaEligible","visaRuleDate","visaSource"];
  const evidenceComplete=evidenceFields.every(id=>el(id).value.trim()!=="");
  if(evidenceComplete){
