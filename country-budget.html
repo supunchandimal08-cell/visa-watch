@@ -26,7 +26,7 @@
 <div class="field"><label for="rate">LKR per 1 local currency unit</label><input id="rate" type="number" min="0.0001" step="0.0001" value="" placeholder="Enter current exchange rate"><small>Use a dated bank or provider rate; do not assume an automatic live rate.</small></div>
 <div class="field"><label for="rateDate">Exchange-rate date</label><input id="rateDate" type="date"><small>Enter the date shown by the bank or provider.</small></div>
 <div class="field"><label for="rateSource">Exchange-rate source</label><input id="rateSource" placeholder="e.g. bank / licensed provider"><small>Record the source used for this LKR conversion.</small></div>
-<div class="field"><label for="budget">Available client budget (LKR)</label><input id="budget" type="number" min="0" step="any" value="" placeholder="Confirmed accessible funds"></div>
+<div class="field"><label for="budget">Applicant’s own available budget (LKR)</label><input id="budget" type="number" min="0" step="any" value="" placeholder="Applicant funds only — exclude sponsor funds"><small>Enter the applicant’s own accessible funds only. Add verified sponsor funds separately below to avoid double-counting.</small></div>
 </div>
 <h2 style="margin-top:24px">First-year cost inputs</h2><div class="fields">
 <div class="field"><label for="tuition">First-year tuition (<span class="cur">GBP</span>)</label><input id="tuition" type="number" min="0" step="any" value="" placeholder="Written institution quote"></div>
@@ -36,7 +36,7 @@
 <div class="field"><label for="living">First-year living costs (<span class="cur">GBP</span>)</label><input id="living" type="number" min="0" step="any" value="" placeholder="Documented 12-month estimate"><small>Enter 12 months' food, transport, utilities and personal costs. Avoid double-counting rent.</small></div>
 <div class="field"><label for="travel">Travel and arrival costs (<span class="cur">GBP</span>)</label><input id="travel" type="number" min="0" step="any" value="" placeholder="Confirmed estimate"></div>
 <div class="field"><label for="other">Other confirmed first-year costs (<span class="cur">GBP</span>)</label><input id="other" type="number" min="0" step="any" value="" placeholder="Books, deposits, etc."></div>
-<div class="field"><label for="sponsor">Family / sponsor funds (<span class="cur">GBP</span>)</label><input id="sponsor" type="number" min="0" step="any" value="" placeholder="Documented accessible funds"></div>
+<div class="field"><label for="sponsor">Family / sponsor funds (<span class="cur">GBP</span>)</label><input id="sponsor" type="number" min="0" step="any" value="" placeholder="Documented accessible funds"><small>Added separately only when the evidence-checked box is selected. Do not include these funds in the applicant budget above.</small></div>
 <div class="field wide"><label><input id="verified" type="checkbox" style="width:auto"> Sponsor funds and supporting evidence have been checked</label></div>
 </div>
 <h2 style="margin-top:24px">Separate visa financial-evidence check</h2>
