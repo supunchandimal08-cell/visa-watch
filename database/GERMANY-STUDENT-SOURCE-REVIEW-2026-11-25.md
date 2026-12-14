@@ -61,3 +61,25 @@
 9. Residence Act — Section 20 (Job search after stay): https://www.gesetze-im-internet.de/aufenthg_2004/__20.html
 
 **Important limitations:** This review is current as checked on 25 November 2026. Financial amounts, visa fees, appointments, processing times and local authority practice can change. Verify the live official instructions immediately before counselling or filing. The dashboard detects changes; it does not interpret law or approve a rule.
+
+
+## Official-source recheck — 14 December 2026
+
+The following live official pages were rechecked for the 2026 intake and Sri Lanka application route:
+
+- **Funds:** The German Embassy Colombo's current student page explicitly states EUR 11,904/year or EUR 992/month. This matches the federal “Make it in Germany” student-visa page. The separate university-place-seeking route uses EUR 1,091/month in 2026; do not mix that amount with the standard admitted-student route. Provider fees, tuition and semester contributions are additional. Confirm the amount again for the actual application date and course start year.
+- **Sri Lanka application:** The Embassy's current Students page is the country-specific checklist. It asks for two identical application sets, original certificates, authenticated O/L and A/L certificates, admission or conditional acceptance, language evidence and acceptable funding proof. It currently lists the national visa fee as EUR 75, payable in LKR at the Embassy's exchange rate; non-refundable if refused. The page says processing takes at least several weeks and may be longer due to referral to German immigration authorities.
+- **Online application:** The Embassy's 15 June 2026 Consular Services Portal notice confirms that study visa applications can be submitted online, but an in-person appointment remains necessary for biometrics, original-document checks and fee payment. Use the Embassy's own current portal instructions; an online submission does not change consular jurisdiction.
+- **Work:** Federal guidance confirms up to 140 full days or 280 half days per calendar year, or up to 20 hours/week under the applicable counting method. Certain student assistant activities are treated separately. Check the residence title and activity before advising.
+- **After graduation:** Eligible graduates of German higher-education programmes may apply for a residence permit of up to 18 months to seek qualified employment. Health insurance and secured livelihood are required; any work is permitted while seeking qualified employment. This is an application-based route, not an automatic extension or job guarantee.
+- **Important distinction:** EUR 11,904 is the 2026 student-route annual living-funds amount. EUR 1,091/month is the 2026 amount published for the separate route to seek a place in higher education. The two routes must not be merged.
+
+### Official sources rechecked 14 December 2026
+1. German Embassy Colombo — Students: https://colombo.diplo.de/lk-en/service/2702864-2702864
+2. German Embassy Colombo — Consular Services Portal notice (15 June 2026): https://colombo.diplo.de/lk-en/2775148-2775148
+3. German Embassy Colombo — National visa requirements and appointment route: https://colombo.diplo.de/lk-en/service/national-visa-1437950
+4. Federal Government — Visa for studying (2026 funds, work and post-study): https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying
+5. Federal Government — Prospects after graduation: https://www.make-it-in-germany.com/en/study-vocational-training/studying-in-germany/prospects-after
+6. Federal Foreign Office — Blocked account rules: https://www.auswaertiges-amt.de/en/visa-service/visabestimmungen-node/sperrkonto-seite
+
+**Status remains Research draft / Pending human review.** The Embassy checklist, exact financial evidence, visa fee in LKR, appointment availability, insurance coverage and processing estimate must be rechecked immediately before each filing. Do not use part-time earnings as initial proof of funds or promise employment, residence extension or visa approval.
