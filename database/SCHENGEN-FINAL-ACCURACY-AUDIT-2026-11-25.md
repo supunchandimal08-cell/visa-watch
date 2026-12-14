@@ -368,3 +368,13 @@ Updated file: `database/GERMANY-STUDENT-SOURCE-REVIEW-2026-11-25.md`.
 Official sources: https://colombo.diplo.de/lk-en/service/2702864-2702864 ; https://colombo.diplo.de/lk-en/2775148-2775148 ; https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying ; https://www.make-it-in-germany.com/en/study-vocational-training/studying-in-germany/prospects-after .
 
 **Status remains Pending human review.** Consular checklists, financial evidence, fee conversion, insurance and appointments require case-date confirmation; this is not legal approval or a visa guarantee.
+
+
+## 13. Italy official-source recheck — 14 December 2026
+Italy's country review was refreshed against the Universitaly national procedures for 2026/27 and 2027/28, MAECI's Study in Italy FAQ, Embassy Colombo's Study Visa Checklist Version 3/2026, the Embassy's direct VFS appointment instructions and the live VFS Sri Lanka fee table. The national ordinary-degree visa deadlines are 30 November 2026 for 2026/27 (now passed as at this audit) and 31 October 2027 for 2027/28. Other categories have no single national deadline but applications cannot be later than teaching start; earlier institution deadlines apply. MAECI confirms EUR 10,179.85 first-year means plus return travel for university-enrolment visa routes, while Colombo's checklist asks for evidence of funding/traceability for the entire course: this wording discrepancy requires written case-specific clarification and must not be simplified in counselling. VFS currently lists LKR 18,200 Type D student visa fee plus LKR 6,370 Colombo service charge. The Embassy says processing may take up to three months and applicants must book directly. MAECI confirms 8 working days for the residence-permit application after arrival and up to 20 hours/week / 1,040 hours/year subordinate work.
+
+Updated file: `database/ITALY-STUDENT-SOURCE-REVIEW-2026-11-25.md`.
+
+Official sources: https://www.universitaly.it/it/studenti-stranieri ; https://www.esteri.it/en/ministero/sportello_info/domandefrequenti/studiare-in-italia/ ; https://ambcolombo.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/moduli-richiesta-visti/study-visa-checklist/ ; https://visa.vfsglobal.com/one-pager/italy/srilanka/english/ .
+
+**Status remains Pending human review.** The 2026/27 ordinary-degree deadline has passed; no late filing should be promised without written confirmation. This review is not legal approval or a visa guarantee.
