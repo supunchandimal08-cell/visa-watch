@@ -94,3 +94,38 @@ This review is for non-EU/EEA/Swiss applicants resident in Sri Lanka seeking ful
 - Added source-register record pt11 for the primary legal text, Portaria n.º 1563/2007.
 - Updated pt2 source note to warn that AIMA's page still shows the 2025 €870 figure; the 2026 €920 calculation is sourced separately to Decreto-Lei n.º 139/2025 (pt3).
 - Existing Portugal rule entries remain **Pending human review**. No legal approval is implied by this source recheck.
+
+
+## Official-source recheck — 14 December 2026
+
+### D4 checklist: processing time and visa validity — important correction
+The Embassy of Portugal in New Delhi D4 checklist currently available through VFS states that the D4 residence visa is valid for four months (120 days), permits two entries, and requires the holder to apply for the residence permit with AIMA during that validity. The same D4-specific checklist states a standard processing period of **60 calendar days**, counted only once the application reaches the Embassy's Consular Section; transit from VFS to the Embassy may take up to two working days, and Embassy public holidays are excluded. The checklist warns that a face-to-face interview may be requested. Do not substitute a generic national-visa 15-day/30-day processing statement for this D4-specific 60-calendar-day estimate. It is still a stated standard, not a guarantee.
+
+### Sri Lankan documents — exact legalisation sequence
+The New Delhi D4 checklist explicitly says certificates issued in Sri Lanka (including academic and other public documents) must first be authenticated by Sri Lanka's Ministry of Foreign Affairs and then legalised by the relevant Embassy/High Commission in New Delhi. Confirm the exact document-specific sequence, appointment and accepted original/copy format with the competent consular section before processing original certificates. The checklist also requests a personal cover letter. It states original bank statements for the previous six months, issued (not merely downloaded), stamped and signed by the bank, and income tax returns (ITRs) for the previous three years as financial evidence. This is additional practical D4 checklist detail; do not reduce it to the arithmetic minimum-wage benchmark alone.
+
+### Filing channel — unresolved operational detail
+Sri Lanka's Ministry of Foreign Affairs diplomatic directory lists the Embassy of Portugal in New Delhi as Portugal's diplomatic post for Sri Lanka. The D4 checklist names the New Delhi Consular Section and lists its contact details. However, the accessible VFS checklist is not sufficient to establish that every Sri Lankan resident is eligible to submit through any VFS India centre. Obtain written confirmation from the Embassy/Consular Section about the accepted filing channel for a Sri Lankan resident, appointment route, whether direct submission is accepted, and any current VFS residence restrictions. Do not send applicants to VFS Colombo or assume Indian VFS eligibility without confirmation.
+
+### Means of subsistence — statutory calculation versus checklist evidence
+The primary Portaria n.º 1563/2007 framework requires 12 months of means (or the exchange-programme duration) and permits reductions when accommodation, or accommodation and food, are demonstrably provided. The 2026 €920 monthly minimum wage under Decreto-Lei n.º 139/2025 gives a one-adult arithmetic benchmark of €11,040 for 12 months before any accepted reduction/exemption. AIMA's general means page still displays the stale 2025 €870 figure, so use the 2026 statutory decree for the 2026 wage value and explicitly flag AIMA's stale page. The D4 checklist additionally asks for six months of original bank statements and three years of ITRs. A sponsorship/term-of-responsibility route may be accepted only if the checklist's legalisation and sponsor requirements are met; never assume a simple informal sponsor letter waives the applicant's financial evidence.
+
+### Other verified conditions
+- AIMA Article 91 continues to require the valid study residence visa, higher-education admission/enrolment, tuition payment where applicable, means, criminal record and health cover; Camões Institute scholarship beneficiaries have a specifically stated exemption, not a blanket exemption for all scholarships.
+- Current consolidated Article 97 allows holders of the relevant Article 91 study residence permit to work as employees or self-employed in addition to study; this is a residence-permit right, not permission created by an offer letter or a pending D4 visa.
+- AIMA Article 122(1)(p) remains limited to eligible former second-/third-cycle (master's/doctorate) students and research-permit holders, up to one year for work search or business creation subject to evidence. Do not promise this to every bachelor's graduate.
+- Lei n.º 62/2026 took effect on 11 September 2026 and revoked former Article 91(4). Do not advise a higher-education student to enter as a visitor and rely on the old in-country conversion route.
+
+### Official sources rechecked 14 December 2026
+1. Embassy of Portugal, New Delhi — D4 checklist (120-day validity, two entries, 60-calendar-day standard processing, Sri Lankan document legalisation and financial evidence): https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/d4-checklist.pdf
+2. Sri Lanka Ministry of Foreign Affairs — Diplomatic Corps (Embassy of Portugal, New Delhi): https://www.mfa.gov.lk/diplomatic-missions/diplomatic-corps
+3. gov.pt — Study residence visa service (updated 19 October 2026; expressly warns page may be outdated): https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-estudo-intercambio-de-estudantes-estagio-profissional-ou-voluntariado
+4. AIMA — Article 91 higher-education residence permit: https://aima.gov.pt/en/estudar/autorizacao-de-residencia-emitida-a-estudantes-do-ensino-superior-art-o-91
+5. AIMA — Means of subsistence (page still displays 2025 €870; do not use as 2026 wage): https://aima.gov.pt/pt/temas-transversais/meios-de-subsistencia
+6. Diário da República — Portaria n.º 1563/2007: https://diariodarepublica.pt/dr/detalhe/portaria/1563-2007-628798
+7. Diário da República — Decreto-Lei n.º 139/2025 (2026 minimum wage €920): https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2025-992879809
+8. Diário da República — Lei n.º 23/2007, Article 97: https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2007-67564445-200304184
+9. AIMA — Article 122(1)(p), eligible graduate route: https://aima.gov.pt/pt/trabalhar/tendo-beneficiado-de-ar-para-estudantes-do-2-o-ou-3-o-ciclos-do-ensino-superior-ou-de-ar-para-investigacao-e-concluido-os-estudo
+10. Diário da República — Lei n.º 62/2026: https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170
+
+**Status remains Research draft / Pending human review.** The D4 checklist's publication/last revision date is not clearly established by the accessible PDF result; re-confirm it is still the current checklist with the Embassy before each application. The 60-day processing time and document instructions are not guarantees. Confirm the Sri Lankan applicant's actual filing channel, current fees, insurance, appointment and legalisation requirements directly with the Embassy.
