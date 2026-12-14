@@ -426,3 +426,19 @@ Official sources: https://mzv.gov.cz/newdelhi/en/ko/visa_information/long_term_v
 The current English Embassy page for the Sri Lanka/Bangladesh/Bhutan/Maldives/Nepal group now publishes the 2027 registration calendar. The 9 December 2026 repeat window for Jan–Mar 2027 is closed. The next registration is **8 March 2027, 11:00–17:00 India local time**, for April–May submissions. Further windows: 3 May (June), 7 June (July), 7 July (August), 2 August (September), and 6 September (October–December), all 11:00–17:00 India time. Maximum 360 applications in 2027. Each window is an email registration, not an appointment guarantee; allocation is randomized. Follow the exact live page, one email per applicant, passport number only as subject, required PDF attachments, no duplicate or automated submissions.
 
 Controlling official page: https://mzv.gov.cz/newdelhi/en/ko/visa_information/long_term_visa_long_term_residence/booking_appointments_for_submission_of_1.html
+
+
+## 17. Croatia student route — official-source recheck 14 December 2026
+Croatia's 2026 Aliens Act amendment NN 55/2026 Article 16 amended Article 89: university-study temporary-stay holders may work as employees, self-employed or student workers up to **25 hours per week**, except where internship is an integral part of the study programme. The amendment entered into force 4 June 2026. Older MUP and European Commission student pages still display 20 hours/week and are stale on this specific point; the later enacted law controls.
+
+MUP's 2026 funds calculation previously recorded in the country review remains €362.25/month subsistence (25% of the €1,449 average net salary base) plus €869.40 return funds (60%), subject to any accepted scholarship evidence and current MUP salary-base updates. This is not an all-in budget and excludes tuition and actual living costs.
+
+The Croatian MFA confirms D visa is an entry document after temporary-stay approval (or the limited statutory exception), valid up to six months with approved stay up to 30 days. Personal application and fingerprints are required; the D checklist includes 30-day Schengen medical insurance with EUR 30,000 minimum, travel evidence, approved temporary stay and a EUR 93 fee. Register with the competent police station within 30 days from the visa validity start. Sri Lanka is covered by the Embassy in New Delhi; a Colombo honorary consulate is listed. Although MFA lists a Colombo VFS for visa applications, D-specific filing route must be confirmed in writing; do not infer that short-stay C visa procedures apply to D visa.
+
+The EU portal (15 Sep 2025) describes one year post-study stay renewable once, but the current MUP guidance reviewed here does not independently confirm its current statutory conditions. Retain post-study option as unconfirmed pending Croatian legal reviewer verification. Keep the country review Pending human review.
+
+Updated file: `database/CROATIA-STUDENT-SOURCE-REVIEW-2026-11-25.md`.
+
+Official sources: https://narodne-novine.nn.hr/clanci/sluzbeni/2026_05_55_692.html ; https://mvep.gov.hr/consular-information-259678/visas-264601/issuance-procedure-264602/applying-for-long-stay-visa-d-and-supporting-documents-264607/264607?big=1 ; https://mvep.gov.hr/embassies-and-consulates/embassies-of-the-republic-of-croatia-in-the-world/244601?country=130 ; https://mup.gov.hr/stranci-281595/281595 .
+
+**Status remains Pending human review.** Confirm exact D-visa filing channel, current fees, current salary base and post-study route with competent Croatian authorities before advising a client.
