@@ -1921,6 +1921,18 @@
       "verification_mode": "Official source manually rechecked 14 Dec 2026; human case review required",
       "last_verified": "2026-12-14",
       "note": "From 13 May 2026, visa issuance responsibility transferred to Ministry for Foreign Affairs under Visa Act 37/2026; Directorate no longer handles visa issuance."
+    },
+    {
+      "country": "Iceland",
+      "name": "Ísland.is — Student residence permit granted: arrival and card issuance",
+      "url": "https://island.is/en/residence-permit-students/permit-granted",
+      "source_owner": "Directorate of Immigration, Iceland",
+      "jurisdiction": "National — Iceland",
+      "category": "Post-approval entry visa, arrival and residence card issuance",
+      "source_type": "Official government guidance",
+      "verification_mode": "Official source manually rechecked 14 Dec 2026; human case review required",
+      "last_verified": "2026-12-14",
+      "note": "After approval, Directorate sends entry D-visa request to relevant embassy. Before residence card issuance, student must attend photo appointment, notify residence/legal domicile and complete medical exam within two weeks of arrival if applicable; all steps within 90 days of approval or permit may not be issued."
     }
   ]
 }
