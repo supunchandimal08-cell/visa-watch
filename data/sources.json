@@ -470,18 +470,6 @@
       "verification_note": "Official Guichet.lu page opened and checked on 10 Dec 2026; page last updated 1 Oct 2026. Third-country students need prior Visa D approval, then commune arrival declaration, medical check and student residence permit before D visa expiry. Full-time higher-education admission; funds at least 80% of current REVIS plus return travel; evidence includes grant/loan, student bank certificate, documented parental support, qualifying Luxembourg guarantor, material benefits or work contract up to 15h/week. Decision normally within 60 days for complete file; Visa D valid 6 months. Student work averages max 15h/week per month outside study time; school holidays and specified doctoral research/University assistant roles exempt. Confirm Sri Lanka lodging route separately."
     },
     {
-      "country": "Iceland",
-      "name": "Island.is — Residence permit for students",
-      "url": "https://island.is/en/residence-permit-students",
-      "note": "Official Directorate of Immigration student permit application page opened and checked 10 Dec 2026. Confirms full-time eligible study, paper submission, deadlines 1 May for fall / 1 Oct for spring, ISK 70,000 fee and entry-visa handling after permit approval. Current work and renewal rules are separately sourced to the 2026 amendment pages.",
-      "source_owner": "Directorate of Immigration, Iceland",
-      "jurisdiction": "National — Iceland",
-      "category": "Student residence permit",
-      "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10"
-    },
-    {
       "country": "Liechtenstein",
       "name": "Migration and Passport Office — Short-stay permit for study",
       "url": "https://www.llv.li/en/national-administration/migration-and-passport-office/residence-in-liechtenstein-without-employment/short-stay-permit-for-study-education-l-",
@@ -865,18 +853,6 @@
       "verification_mode": "Official MOS, Study.gov.pl and Embassy of Poland in India pages rechecked 14 Dec 2026; manual applicant-specific review required",
       "last_verified": "2026-12-14",
       "note": "14 Dec 2026 recheck: PLN 1,010/month applicant or PLN 823/month applicant plus each dependant after actual housing costs; PLN 2,500 return travel for Sri Lanka category; PLN 340 stamp duty. Check exact permit category and law in force. Work exemption depends on qualifying full-time student status and visa/permit basis; verify actual case."
-    },
-    {
-      "country": "Iceland",
-      "name": "Directorate of Immigration — 2026 student residence and work rule amendments",
-      "url": "https://island.is/en/o/directorate-of-immigration/news/new-residence-and-work-permit-rules-take-effect",
-      "source_owner": "Directorate of Immigration, Iceland",
-      "jurisdiction": "National — Iceland",
-      "category": "Student renewal, work and post-study rights",
-      "source_type": "Official government announcement",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10",
-      "note": "Official Directorate announcement dated 8 Jul 2026 opened and checked 10 Dec 2026. From 2026 amendments: student permit renewals require satisfactory progress (normally 75% of full-time course load each academic year); students may work up to 60% of full-time without separate work permit, scheduled academic breaks may allow full-time work; eligible university graduates may renew student permit for up to 18 months to seek specialist employment; family reunification restricted to full-time university degree students."
     },
     {
       "country": "Iceland",
