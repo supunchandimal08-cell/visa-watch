@@ -101,3 +101,11 @@ The Directorate of Immigration's live student requirements, application and righ
 - Visa services transferred to MFA under Visa Act 37/2026: https://island.is/en/o/directorate-of-immigration/news/visa-services-transferred-to-the-ministry-for-foreign-affairs
 
 **Remaining human checks:** confirm current bank transfer instructions and fee on filing date; Colombo Norwegian Embassy/VFS appointment and any D-entry visa handling fee; Sri Lankan police certificate, translation/legalisation and medical examination instructions; university admission/tuition and exact course eligibility. Do not count expected part-time wages as initial funds. All Iceland rules remain **Pending human review**.
+
+
+### Post-approval and arrival steps — verified 14 December 2026
+- After the Directorate approves the student residence application, it sends a request for an entry D visa to the designated embassy. The entry visa is not the residence card itself.
+- Before the residence permit card is issued, the student must attend a photo appointment (Directorate or district commissioner), submit a notification of residence/legal domicile, and undergo a medical examination within two weeks of arrival if applicable.
+- These steps must be completed within 90 days of the residence permit being granted. Failure to attend the photo appointment, register the residence, or complete a required medical examination within that period can mean the residence permit is not issued and may lead to unlawful stay, expulsion or re-entry ban.
+- Sri Lanka is listed for the Iceland entry visa route through Royal Norwegian Embassy / VFS Global in Colombo. This is specifically the post-approval entry D visa route; do not assume ordinary tourist C-visa checklist or fee rules are interchangeable.
+- Official arrival/permit-granted page: https://island.is/en/residence-permit-students/permit-granted
