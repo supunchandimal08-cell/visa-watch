@@ -244,13 +244,13 @@
       "country": "France",
       "name": "France-Visas — Student visa",
       "url": "https://france-visas.gouv.fr/en/etudiant",
-      "note": "Official national visa portal for student long-stay visa. For current maintenance threshold, note French State Prefecture update effective 1 Dec 2026: EUR 891.80/month (47% of gross SMIC); confirm filing-date threshold and checklist.",
+      "note": "Official national visa portal for student long-stay visa. France-Visas lists Sri Lanka outside the Études en France (EEF) country list; use the Sri Lanka-specific visa route. Student funds threshold is EUR 891.80/month for applications from 1 Dec 2026 under Decree 2026-526; verify filing-date SMIC and current checklist.",
       "source_owner": "France-Visas / Ministry for Europe and Foreign Affairs",
       "jurisdiction": "National — France",
       "category": "Student long-stay visa",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-12"
+      "last_verified": "2026-12-14"
     },
     {
       "country": "Spain",
@@ -1139,7 +1139,7 @@
       "category": "Student financial resources",
       "source_type": "Official government update",
       "verification_mode": "Manual review of filing-date SMIC-linked threshold required",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-14",
       "note": "Official update published 7 Dec 2026 states EUR 891.80/month from 1 Dec 2026, replacing EUR 877.50 after SMIC increase. Legal formula is 47% of gross monthly SMIC under Decree 2026-526. Recalculate if SMIC changes; tuition is separate."
     },
     {
