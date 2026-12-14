@@ -52,13 +52,13 @@
       "country": "USA",
       "name": "U.S. Department of State — Student Visa (F/M categories, SEVIS and Form I-20)",
       "url": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html",
-      "note": "Manual counsellor review required. Rechecked 12 Dec 2026 against the U.S. Department of State student-visa page: verify correct F-1 or M-1 category, SEVP-certified school/programme, SEVIS registration and signed Form I-20, DS-160, academic preparation, credible funds based on the school's I-20 estimate, intent to depart after authorised study, and current Colombo post instructions. Published fees remain USD 185 nonimmigrant visa application fee (DOS) plus separate USD 350 I-901 SEVIS fee for F/M students; verify both official fee pages immediately before payment and match I-901 receipt to the current I-20 SEVIS ID. New F/M visas may be issued up to 365 days before course start, but new students may not enter more than 30 days before start. A visa does not guarantee admission at the port of entry. Sri Lankan residents must follow current post/location guidance; do not mistake Colombo immigrant-visa checklist steps for F/M student-visa requirements. No universal government bank-balance amount. Detection is not legal interpretation.",
+      "note": "Manual counsellor review required. Rechecked 14 Dec 2026 against the U.S. Department of State student-visa page: verify F-1/M-1 category, SEVP-certified school, SEVIS and signed Form I-20, DS-160, academic preparation, credible funds based on school/I-20 cost estimate, interview and post instructions. DOS currently lists USD 185 nonimmigrant visa application fee; separate ICE I-901 fee currently USD 350 for F/M students. Verify both immediately before payment. New F/M visas may be issued up to 365 days before course start; new students may not enter more than 30 days before start. No universal government bank-balance minimum. Note: F-1 admission-period rule 91 FR 44976 effective 15 Sep 2026 changes D/S to fixed admission periods and reduces post-study departure period to 30 days; review transition provisions and EOS/OPT filing requirements.",
       "source_owner": "U.S. Department of State",
       "jurisdiction": "Federal — United States",
       "category": "F-1/M-1 student visa",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; manual legal review required",
-      "last_verified": "2026-12-12"
+      "last_verified": "2026-12-14"
     },
     {
       "country": "UAE / Dubai",
@@ -231,13 +231,13 @@
       "country": "USA",
       "name": "ICE — I-901 SEVIS Fee",
       "url": "https://www.ice.gov/sevis/i901",
-      "note": "Manual review required. Verify current F/M student SEVIS fee, exemption/re-payment cases, payment timing and matching SEVIS ID on the current Form I-20. Fee is separate from the Department of State visa application fee. Availability-only monitoring is not fee validation.",
+      "note": "Rechecked 14 Dec 2026. ICE I-901 fee information confirms USD 350 for F/M students; separate from DOS visa application fee. Verify payment timing, exemptions, re-payment cases and current SEVIS ID on Form I-20 before payment. Availability-only monitoring is not fee validation.",
       "source_owner": "U.S. Immigration and Customs Enforcement (ICE), DHS",
       "jurisdiction": "Federal — United States",
       "category": "SEVIS fee",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; manual review required",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-14"
     },
     {
       "country": "France",
@@ -724,14 +724,14 @@
     {
       "country": "USA",
       "name": "Federal Register — Fixed admission period final rule for F/J/I classifications (91 FR 44976)",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-17/pdf/2026-14439.pdf",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-17/html/2026-14439.htm",
       "source_owner": "U.S. Department of Homeland Security / U.S. Immigration and Customs Enforcement",
       "jurisdiction": "Federal — United States",
       "category": "F-1 admission period, transition, departure and OPT filing deadlines",
       "source_type": "Final rule published in the Federal Register",
-      "note": "Final rule published 17 July 2026, effective 15 September 2026 subject to congressional review. Covers fixed admission periods, 30-day F-1 departure period, OPT timing and transition treatment including 18 March 2027 deadline. Read full rule and verify current implementation notices and individual transition facts.",
+      "note": "Official GovInfo Federal Register text for final rule 91 FR 44976, published 17 July 2026; states effective date 15 September 2026. Replaces D/S with fixed admission periods for F/J/I. For F-1, admission generally up to programme length capped at four years; departure period reduced from 60 to 30 days; introduces EOS requirements and complex OPT/STEM OPT transition provisions, including 18 March 2027 deadline for qualifying I-765 filings without separate I-539. Review complete regulatory text, transition clauses, travel and any subsequent DHS notices before case-specific advice.",
       "verification_mode": "Availability/page-text monitoring; mandatory legal review for transition cases",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-14"
     },
     {
       "country": "USA",
@@ -1246,8 +1246,8 @@
       "category": "SEVIS fee and payment timing",
       "source_type": "Official government fee guidance",
       "verification_mode": "Manual review; recheck fee, exemptions and payment timing before payment",
-      "last_verified": "2026-12-12",
-      "note": "Official ICE FAQ states the I-901 SEVIS fee for F-1/M-1 students is USD 350, separate from the visa application fee. Pay after receiving the Form I-20 and before the visa interview when required; verify the receipt matches the current SEVIS ID. Check exemptions and reapplication cases on the live FAQ."
+      "last_verified": "2026-12-14",
+      "note": "Rechecked 14 Dec 2026. ICE I-901 fee information confirms USD 350 for F/M students; separate from DOS visa application fee. Verify payment timing, exemptions, re-payment cases and current SEVIS ID on Form I-20 before payment. Availability-only monitoring is not fee validation."
     },
     {
       "country": "Austria",
@@ -1668,6 +1668,18 @@
       "verification_mode": "Official INZ page checked 14 Dec 2026; manual applicant-specific review required",
       "last_verified": "2026-12-14",
       "note": "Official VAC directory for Colombo and appointment requirements for services requiring VAC attendance. Visa decisions remain with INZ; only attend or submit passport when instructed. No visa, employment or processing-time guarantee; automated detection is not legal interpretation."
+    },
+    {
+      "country": "USA",
+      "name": "U.S. Department of State — Fees for Visa Services",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html",
+      "source_owner": "U.S. Department of State",
+      "jurisdiction": "Federal — United States",
+      "category": "F/M visa application and issuance fees",
+      "source_type": "Official government fee guidance",
+      "verification_mode": "Availability-only automated check; manual fee verification required",
+      "last_verified": "2026-12-14",
+      "note": "Current fee page lists USD 185 non-petition-based nonimmigrant visa application fee, including F and M categories. Any visa issuance/reciprocity fee is separate and nationality-specific. Confirm live fee and payment instructions before quoting or payment."
     }
   ]
 }
