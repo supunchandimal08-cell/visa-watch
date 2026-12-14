@@ -456,3 +456,19 @@ Post-study: eligible graduates may apply for the job-search/business-start permi
 Updated review: `database/HUNGARY-STUDENT-SOURCE-REVIEW-2026-11-25.md`. Sources: https://oif.gov.hu/en/residence-of-the-student-pupil ; https://oif.gov.hu/en/residence-permit-for-the-purpose-of-seeking-a-job-or-starting-a-business ; https://delhi.mfa.gov.hu/en/3-d-type-long-term-resident-permit-application ; https://delhi.mfa.gov.hu/en/21-short-term-stay-in-hungary-not-exceeding-the-90-days-period .
 
 **Status remains Pending human review.** Verify current D-visa fee, appointment availability, checklist/legalisation and named programme eligibility before counselling.
+
+
+## 19. Greece student route — Law 5275/2026 and Sri Lanka D visa recheck 14 December 2026
+Government Gazette Series A Issue 17, published 6 February 2026, confirms Articles 30–32 changed the student pathway:
+- H.1 study residence permit is valid for the maximum duration of the specific programme and renewable while student status and statutory requirements continue. Programme-length permit holders must submit enrolment/exam participation and academic progress evidence every two years; permit can be revoked for failure to meet this reporting duty. An extra year for Greek-language study may be added where requested by the institution. Residence permit fee EUR150.
+- H.1 students may work only part-time, outside study hours, up to **20 hours/week**. This replaces any old claims of 15-hour minimum or 25/30-hour work ceilings.
+- Eligible H.1 graduates may obtain H.11 for one year to seek employment or start a business matching their study level. At least three months after H.11 issuance, they must demonstrate a genuine possibility of employment/business corresponding to qualification. H.5.2 college-study graduates are expressly included by the 2026 amendment, subject to conditions.
+
+Funds: Attica Decentralized Administration currently publishes EUR400/month minimum for H.1 study residence applications, with renewable-funds declaration and bank statements/transfers/scholarship evidence; it also lists EUR150 permit fee and EUR16 card fee. Record EUR400 as an official Attica checklist figure only; it is not yet independently confirmed as a uniform nationwide statutory minimum. Do not use unverified EUR650 claims as the law.
+
+Sri Lanka: Greek MFA confirms New Delhi Embassy is competent authority and links directly to GVCW Sri Lanka. GVCW National D page accepts long-stay D for study; passport validity at least 18 months; PCC no older than three months and attested by Sri Lanka MFA Colombo; processing at Embassy discretion; interview may be scheduled after application receipt; insurance must cover D visa validity with specified start date. Confirm current study-specific document checklist, D fee and insurance before client filing. Do not substitute Schengen C visa fee/timing.
+
+Updated review: `database/GREECE-STUDENT-SOURCE-REVIEW-2026-11-25.md`.
+Official sources: https://www.mfa.gr/media/2026/05/%CE%9D-5275.2026-%CE%9D%CE%9F%CE%9C%CE%99%CE%9C%CE%97-%CE%9C%CE%95%CE%A4%CE%91%CE%9D%CE%91%CE%A3%CE%A3%CE%97-1.pdf ; https://apdattikis.gov.gr/en/documents/ ; https://www.mfa.gr/missionsabroad/en/india-en/visas ; https://lk-gr.gvcworld.eu/en/visa-info-long-term-national-d-visa ; https://www.mfa.gr/en/bilateral-relations/sri-lanka/ .
+
+**Status: Pending human review.**
