@@ -1,4 +1,4 @@
-# Schengen student-route final accuracy audit — 25 November 2026
+# Schengen student-route final accuracy audit — refreshed 14 December 2026
 
 **Status:** Structural audit in progress — all country rules remain Pending human review.  
 **Scope:** The 29 Schengen countries only. Ireland and Cyprus are not part of this 29-country Schengen list; do not mix EU membership with Schengen membership.
@@ -310,3 +310,17 @@ A final dashboard review found that several country research files existed while
 - **Switzerland:** Colombo national D visa and cantonal authorisation; no universal national student funds figure; 15-hours/week after six months with cantonal approval; six-month qualified job-search period; 14-day registration and health insurance.
 
 All added dashboard rules remain **Pending human review**. Existing country research documents remain the supporting detailed record; this remediation does not constitute legal approval. The automated source validator confirms unique source IDs and all rule-source references resolve.
+
+
+## 8. Cross-border legal framework rechecked — 14 December 2026
+The European Commission confirms 29 Schengen countries, with Bulgaria and Romania joining 1 January 2025. Cyprus participates in Schengen cooperation but internal border controls have not yet been abolished; Ireland is not in Schengen and maintains its own visa/border policy. The EU common immigration framework for relevant long-stay categories including students applies in all EU countries except Denmark and Ireland. The Schengen 90/180-day rule concerns short stays only.
+
+Directive (EU) 2016/801 Articles 24 and 25 provide a baseline in participating states: student employment access subject to national rules, with a minimum 15-hours/week equivalent limit floor; and a separate post-study job-search/entrepreneurship residence permit possibility of at least nine months for eligible graduates. These are not guaranteed jobs, automatic extensions or identical national conditions. Confirm national implementation, exceptions and the exact student's permit.
+
+Official sources rechecked 14 December 2026:
+- https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en
+- https://european-union.europa.eu/live-work-study/immigration-eu_en
+- https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016L0801
+- https://education.ec.europa.eu/news/student-visas-in-europe-what-you-need-to-know
+
+The 29-country coverage table above remains a structural inventory, not proof that all 29 country rules have been fully researched or legally approved. In particular, Romania, Slovakia, Slovenia and Switzerland still require dedicated country review files in this repository audit. All country rules remain Pending human review.
