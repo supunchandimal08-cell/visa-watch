@@ -1,8 +1,8 @@
 # New Zealand Student Visa — Official Source Review
 
-**Review date:** 25 November 2026  
+**Review date:** 14 December 2026  
 **Scope:** Fee Paying Student Visa, student work conditions and post-study pathways  
-**Status:** Research draft — pending senior human review; not client advice
+**Status:** Research draft — official INZ guidance and 2026 change notices rechecked 14 December 2026; pending senior human review; not client advice
 
 ## Official Immigration New Zealand sources
 
@@ -98,3 +98,38 @@ INZ introduced a 6-month Short-Term Graduate Work Visa for eligible graduates. P
 ### Sri Lanka submission channel — 25 November 2026
 
 Most student visa applications are submitted online through Immigration New Zealand. INZ's current VAC directory lists the New Zealand Visa Application Centre operated by VFS Global at **3rd Floor, No. 675, Dr Danister de Silva Mawatha (Baseline Road), Colombo 09**. INZ states that appointments are required for services provided at a VAC. A VAC handles only specified administrative tasks and does not decide the visa or provide immigration advice. A student should attend or submit a passport only when the personalised INZ instructions require it. Confirm current VFS service availability, appointment and fee instructions before advising.
+
+
+## 14 December 2026 verification update
+
+### Student work rights and October 2026 change
+- INZ's current work-rights page confirms eligible student visa holders may work up to 25 hours per week during study and full-time during qualifying scheduled breaks, but only where the individual eVisa/visa letter grants those conditions. Tertiary eligibility depends on full-time study and qualifying course length/level; micro-credentials and training schemes do not qualify for the general tertiary work entitlement.
+- The 27 October 2026 change removes unlimited in-study work rights for new master's-by-research student visa applications lodged on or after that date. New master's students receive the same 25-hour-per-week and scheduled-holiday work conditions as other eligible students. The PhD doctoral exception remains; INZ says doctoral students at New Zealand tertiary institutions have no work-hour limit, provided they continue full-time study.
+- English-language students need to meet the specific 14- or 24-teaching-week conditions and provider/test requirements. Students aged 16–17 in relevant categories need written permission; no student-visa work conditions for those aged 15 or younger.
+- International students cannot be self-employed. Work must be for an employer under an employment agreement. Check the actual eVisa; never promise a job or use future earnings as proof of visa funds.
+
+### Funds, sponsorship and outward travel
+- INZ's current fund page continues to publish NZD 20,000 per year / NZD 1,667 per month for tertiary, English-language and other non-compulsory study, and NZD 17,000 per year / NZD 1,417 per month for compulsory schooling. Accepted prepaid accommodation can reduce the living-funds amount; tuition and outward travel are separate.
+- Funds must be genuinely available and from a source INZ can verify. Acceptable arrangements can include applicant funds, eligible sponsor or guarantor/financial undertaking. South Asia applications from Sri Lanka, India, Bangladesh, Nepal or Bhutan are subject to the immediate-family-only rule for individual sponsors/financial undertakings: partner, parents, siblings, grandparents and parents-in-law. Confirm current INZ category and evidence before relying on any sponsor.
+- Sri Lankan citizens may be eligible to use the Funds Transfer Scheme, subject to INZ instructions. FTS is not a visa guarantee.
+- If study is longer than one year, a credible plan for later-year tuition and living costs can strengthen the application. Do not rely on part-time work to satisfy initial funds requirements.
+
+### Post-study pathways and processing
+- INZ's live Post-Study Work Visa page lists cost from NZD 1,670, up to 3 years (or up to 4 years for specified Indian PhD graduates), and requires at least NZD 5,000 available funds. Exact duration and work conditions depend on the NZQCF qualification and study completed in New Zealand.
+- From 16 November 2026, eligible Level 7 Graduate Diploma graduates with a bachelor's degree (NZ or overseas) may qualify after full-duration full-time study in New Zealand; cross-crediting/RPL does not count toward that full-duration requirement. Eligible Level 8 PGDip may lead to one year; eligible Level 9 Master's may lead to up to three years, subject to the specific full-time study requirement.
+- INZ's current student wait-time page is updated weekly. Current snapshot at this review: universities average 2 weeks / 80% within 4.5 weeks; polytechnics average 4 weeks / 80% within 10.5 weeks; private training establishments average 3 weeks / 80% within 7 weeks; schools average 1 week / 80% within 2.5 weeks. These are recent processing statistics, not individual guarantees. INZ recommends applying at least 3 months before intended travel, especially for Sri Lanka and other South Asian applicants.
+- Fees depend on citizenship and application location. Use INZ's official Fees, decision times and where to apply tool on the actual application date; do not quote third-party fee totals as definitive.
+
+### VisaWatch implementation review
+- The embedded dashboard source records nz1–nz10 and rules remain available, but the separate automated data/sources.json registry had only three New Zealand entries. This update brings the automated registry into alignment with the key official INZ sources, including current work rights, 27 October changes, PSWV, Short-Term Graduate Work Visa, Colombo VAC and current wait times.
+- All New Zealand rule records remain Pending human review. Availability monitoring is not legal interpretation.
+
+## Reviewer checklist — 14 December 2026
+- [ ] Verify current INZ immigration instructions and the application-date transition for master's-by-research work rights.
+- [ ] Confirm PhD exception and English-language student work-right eligibility.
+- [ ] Confirm Sri Lanka-specific sponsor/guarantor restriction and FTS process for the applicant.
+- [ ] Check insurance policy, provider Code status, approved course and tuition.
+- [ ] Recheck live student fund amounts and acceptable source-of-funds evidence.
+- [ ] Check exact PSWV / Short-Term Graduate Work Visa qualification and application deadlines.
+- [ ] Record the live fee and processing-time page date; never promise an outcome.
+- [ ] Senior reviewer records name, evidence, date and approval before any rule is marked approved.
