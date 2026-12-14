@@ -420,3 +420,9 @@ Updated file: `database/CZECHIA-STUDENT-SOURCE-REVIEW-2026-11-25.md`.
 Official sources: https://mzv.gov.cz/newdelhi/en/ko/visa_information/long_term_visa_long_term_residence ; https://mzv.gov.cz/newdelhi/en/ko/news/important_information_repeat.html ; https://ipc.gov.cz/en/forms-and-documents/documents/proof-of-funds-for-the-residence-finances/ ; https://mpsv.gov.cz/en/living-and-subsistence-minimum ; https://ipc.gov.cz/en/visa-and-residence-permit-types/third-country-nationals/long-term-residence-permits/long-term-residence-permit-for-the-purpose-of-seeking-employment-or-starting-a-business/ .
 
 **Status remains Pending human review.** Appointment dates and consular requirements change; verify current Embassy instructions and applicant-specific eligibility before counselling.
+
+
+### Czechia appointment calendar correction — 14 December 2026
+The current English Embassy page for the Sri Lanka/Bangladesh/Bhutan/Maldives/Nepal group now publishes the 2027 registration calendar. The 9 December 2026 repeat window for Jan–Mar 2027 is closed. The next registration is **8 March 2027, 11:00–17:00 India local time**, for April–May submissions. Further windows: 3 May (June), 7 June (July), 7 July (August), 2 August (September), and 6 September (October–December), all 11:00–17:00 India time. Maximum 360 applications in 2027. Each window is an email registration, not an appointment guarantee; allocation is randomized. Follow the exact live page, one email per applicant, passport number only as subject, required PDF attachments, no duplicate or automated submissions.
+
+Controlling official page: https://mzv.gov.cz/newdelhi/en/ko/visa_information/long_term_visa_long_term_residence/booking_appointments_for_submission_of_1.html
