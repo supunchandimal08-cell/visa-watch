@@ -886,9 +886,9 @@
       "jurisdiction": "National — Iceland",
       "category": "Student employment rights",
       "source_type": "Official government announcement",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10",
-      "note": "Official Directorate announcement dated 29 Jun 2026 opened and checked 10 Dec 2026. Valid student residence permit holders may work as employees up to 60% of full-time, full-time between academic terms; self-employment prohibited. First-time applicants may not work until permit issued. Employment information required at renewal."
+      "verification_mode": "Official source manually rechecked 14 Dec 2026; human case review required",
+      "last_verified": "2026-12-14",
+      "note": "29 June 2026 notice: valid student permit holders may work as employees up to 60% full-time without separate work permit; full-time during academic breaks; no self-employment; first-time applicants cannot work until permit issued; work details at renewal."
     },
     {
       "country": "Iceland",
@@ -896,11 +896,11 @@
       "url": "https://island.is/en/residence-permit-students/residence-rights",
       "source_owner": "Directorate of Immigration, Iceland",
       "jurisdiction": "National — Iceland",
-      "category": "Student work, renewal and family rights",
+      "category": "Permit duration, renewal, work and family",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10",
-      "note": "Official Ísland.is rights page opened and checked 10 Dec 2026. Confirms permit up to one year and renewable, 60% employee work limit, full-time work during scheduled academic breaks, combined cap across employers, work reporting at renewal, family reunification limited to full-time university degree students, and employment-seeking route after degree."
+      "verification_mode": "Official source manually rechecked 14 Dec 2026; human case review required",
+      "last_verified": "2026-12-14",
+      "note": "Permit up to one year, renewable; employee work up to 60% full-time aggregate, full-time scheduled breaks, self-employment prohibited; progress and employment info at renewal; family rights restricted to full-time degree students; eligible post-study route."
     },
     {
       "country": "Poland",
@@ -1885,6 +1885,66 @@
       "note": "Greek Embassy in New Delhi is the competent authority for Sri Lanka. Colombo has an Honorary Consulate General; it is not the competent visa decision authority.",
       "verification_mode": "Official source rechecked 14 Dec 2026; human case review required",
       "last_verified": "2026-12-14"
+    },
+    {
+      "country": "Iceland",
+      "name": "Ísland.is — Residence permit for students: requirements",
+      "url": "https://island.is/en/residence-permit-students/requirements",
+      "source_owner": "Directorate of Immigration, Iceland",
+      "jurisdiction": "National — Iceland",
+      "category": "Eligibility, independent funds and insurance",
+      "source_type": "Official government guidance",
+      "verification_mode": "Official source manually rechecked 14 Dec 2026; human case review required",
+      "last_verified": "2026-12-14",
+      "note": "Current student requirements: general applicants 18+; full-time university studies 30 ECTS/semester; independent funds ISK259,951/month individual, ISK415,922 married couple, +ISK129,976 per additional adult family member; funds for full permit; spouse exception only; insurance valid 3 months from domicile registration with ISK2m minimum cover."
+    },
+    {
+      "country": "Iceland",
+      "name": "Ísland.is — Residence permit for students: application and deadlines",
+      "url": "https://island.is/en/residence-permit-students",
+      "source_owner": "Directorate of Immigration, Iceland",
+      "jurisdiction": "National — Iceland",
+      "category": "Application, paper submission, fee and deadlines",
+      "source_type": "Official government guidance",
+      "verification_mode": "Official source manually rechecked 14 Dec 2026; human case review required",
+      "last_verified": "2026-12-14",
+      "note": "Original paper application and documents sent to Directorate; complete receipt target 1 May for fall / 1 October for spring; processing fee ISK70,000 by bank transfer; after residence approval Ministry arranges entry visa request."
+    },
+    {
+      "country": "Iceland",
+      "name": "Directorate of Immigration — 8 July 2026 student and work rule changes",
+      "url": "https://island.is/en/o/directorate-of-immigration/news/new-residence-and-work-permit-rules-take-effect",
+      "source_owner": "Directorate of Immigration, Iceland",
+      "jurisdiction": "National — Iceland",
+      "category": "Student renewal, work and post-study rights",
+      "source_type": "Official government announcement",
+      "verification_mode": "Official source manually rechecked 14 Dec 2026; human case review required",
+      "last_verified": "2026-12-14",
+      "note": "From 8 July 2026 every student permit renewal requires satisfactory progress: at least 75% of full-time course load during academic year; employee work up to 60% full-time; scheduled breaks full-time; eligible university graduates up to 18 months to seek specialist employment; family reunification narrowed."
+    },
+    {
+      "country": "Iceland",
+      "name": "Ministry for Foreign Affairs — Embassies issuing entry visas to Iceland",
+      "url": "https://island.is/en/embassies-issuing-entry-visas",
+      "source_owner": "Ministry for Foreign Affairs, Iceland",
+      "jurisdiction": "Sri Lanka — entry visa after residence approval",
+      "category": "Entry D-visa embassy route",
+      "source_type": "Official government embassy list",
+      "verification_mode": "Official source manually rechecked 14 Dec 2026; human case review required",
+      "last_verified": "2026-12-14",
+      "note": "Lists Colombo, Sri Lanka — Royal Norwegian Embassy / VFS Global for Iceland entry visas. Ministry sends entry D-visa request to designated embassy after residence permit approval."
+    },
+    {
+      "country": "Iceland",
+      "name": "Ministry for Foreign Affairs — Visa services transferred under Visa Act 37/2026",
+      "url": "https://island.is/en/o/directorate-of-immigration/news/visa-services-transferred-to-the-ministry-for-foreign-affairs",
+      "source_owner": "Ministry for Foreign Affairs, Iceland",
+      "jurisdiction": "National — Iceland",
+      "category": "Visa issuing authority",
+      "source_type": "Official government announcement",
+      "verification_mode": "Official source manually rechecked 14 Dec 2026; human case review required",
+      "last_verified": "2026-12-14",
+      "note": "From 13 May 2026, visa issuance responsibility transferred to Ministry for Foreign Affairs under Visa Act 37/2026; Directorate no longer handles visa issuance."
     }
   ]
 }
