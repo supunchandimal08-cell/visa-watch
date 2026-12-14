@@ -1709,12 +1709,12 @@
     {
       "country": "Czechia",
       "name": "Czech Embassy New Delhi — Study appointment registration for Sri Lanka and listed countries",
-      "url": "https://mzv.gov.cz/newdelhi/en/ko/visa_information/long_term_visa_long_term_residence/booking_appointments_for_submission_of_1%241325.html",
+      "url": "https://mzv.gov.cz/newdelhi/en/ko/visa_information/long_term_visa_long_term_residence/booking_appointments_for_submission_of_1.html",
       "source_owner": "Ministry of Foreign Affairs of the Czech Republic — Embassy in New Delhi",
       "jurisdiction": "Sri Lankan citizens / long-term study visa and residence applications",
       "category": "Consular appointment procedure",
       "source_type": "Official Embassy instructions",
-      "note": "Rechecked 14 Dec 2026: study appointment allocation uses timed email registration windows and randomized processing; one email per applicant, passport number only in subject, required PDF passport biodata and study-purpose evidence. 2026 quota listed as 360. Check next live notice; do not reuse expired dates or automate emails.",
+      "note": "Live English page rechecked 14 Dec 2026: 9 Dec 2026 repeat registration for Jan–Mar is closed. Next Sri Lanka-group registration is 8 Mar 2027, 11:00–17:00 India time for Apr–May submissions; then 3 May (June), 7 Jun (July), 7 Jul (August), 2 Aug (September), 6 Sep (Oct–Dec). Maximum 360 applications in 2027. One email per applicant, passport number only in subject, exact PDF attachments; randomized allocation. Dates are registration windows, not guaranteed appointments.",
       "verification_mode": "Official Embassy page checked 14 Dec 2026; appointment windows change and require live recheck",
       "last_verified": "2026-12-14"
     },
@@ -1726,7 +1726,7 @@
       "jurisdiction": "Sri Lankan citizens / long-term study applications",
       "category": "Time-sensitive appointment notice",
       "source_type": "Official Embassy notice",
-      "note": "Published 7 Dec 2026, updated 10 Dec 2026; repeat registration for Jan–Mar 2027 was held 9 Dec 2026 11:00–17:00 India local time; notice expired 11 Dec 2026. As of 14 Dec the window is closed. Wait for next official registration period.",
+      "note": "The Dec 9 2026 repeat registration for Jan–Mar 2027 is closed. For the future 2027 registration calendar, use the current live Embassy study appointment page (source entry above): next 8 Mar 2027 11:00–17:00 India time for Apr–May, followed by 3 May, 7 Jun, 7 Jul, 2 Aug and 6 Sep. The Embassy's live page is controlling.",
       "verification_mode": "Official notice checked 14 Dec 2026; expired notice retained for audit history only",
       "last_verified": "2026-12-14"
     }
