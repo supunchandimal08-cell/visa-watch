@@ -1,5 +1,5 @@
 # Slovakia — Student Immigration Source Review
-**Review date:** 25 November 2026  
+**Review date:** 14 December 2026  
 **Status:** Research draft — all dashboard rules remain **Pending human review**.  
 **Scope:** Non-EU/EEA applicants, including Sri Lankan nationals; higher education and qualifying secondary/language preparation.
 
@@ -77,3 +77,19 @@ The Slovak MFA foreign-student page states that the Foreign Police decides on a 
 ### Outstanding operational verification
 - Obtain the Embassy 2026/2027 appointment calendar and confirm whether the 2025/2026 email request procedure remains in force.
 - Confirm acceptance of Sri Lankan applicants and the current BLS/VFS centre, document legalisation chain, fee/payment method and interview scheduling directly with the Embassy before taking client fees or booking travel.
+
+
+## Official-source recheck — 14 December 2026
+The Slovak MFA residence guidance currently displays an update date of 15 August 2026. It confirms the Section 24 study temporary-residence route, admission evidence, criminal-record extracts from the nationality country and qualifying prior-residence countries (documents generally no older than 90 days), and accommodation proof only for secondary-school students. University study residence may cover the expected study duration up to six years. The MFA's student page confirms that university students may work without an employment permit up to 80 hours per month; do not apply that university limit automatically to secondary or language-school students.
+
+The Ministry of Labour/IOM information records the subsistence minimum as **EUR 295.22/month from 1 July 2026**. A 12-month calculation is **EUR 3,542.64**. Treat this as the general subsistence-linked residence financial test, not tuition or a realistic living-cost budget; confirm the exact accepted evidence and calculation for the applicant's route with the competent Foreign Police/mission.
+
+The Embassy of Slovakia in New Delhi national study visa page was updated 6 October 2026 and confirms institution-arranged RegVIS appointment capacity, the university-study national visa checklist, and a EUR 90 administrative fee. It also explicitly warns that paid intermediaries cannot guarantee appointments, visas or residence permits. The Sri Lankan applicant's actual filing and document-legalisation route must still be confirmed directly with the Embassy; Colombo's Italian representation for short-stay Schengen visas is not proof of national D-visa acceptance.
+
+**Sources rechecked:**
+- Slovak MFA — Residence of Foreign Nationals: https://www.mzv.sk/en/web/en/visa-and-services/residence-of-foreign-nationals-in-slovakia
+- Slovak MFA — Foreign students in Slovakia: https://www.mzv.sk/en/web/en/visa-and-services/foreign-students-in-slovakia
+- Embassy of Slovakia, New Delhi — National visas for study/research (updated 6 October 2026): https://www.mzv.sk/en/web/dilli/sluzby/narodne-viza/studium
+- IOM Slovakia — 2026 subsistence minimum and residence changes: https://mic.iom.sk/en/news.html
+
+**Status remains Research draft / Pending human review.** Embassy jurisdiction, legalisation, appointment and current evidence must be confirmed for each Sri Lankan applicant.
