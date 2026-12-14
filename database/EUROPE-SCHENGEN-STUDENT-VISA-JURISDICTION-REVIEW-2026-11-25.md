@@ -1,4 +1,4 @@
-# Europe / Schengen Student Visa — Jurisdiction Review — 25 November 2026
+# Europe / Schengen Student Visa — Jurisdiction Review — verified 14 December 2026
 
 ## Key counsellor rule: do not describe Europe as one student visa destination
 
@@ -66,3 +66,34 @@ This document is a source and jurisdiction framework, not legal advice. The exis
 ## Official cross-country source
 
 European Commission — Who does what? (1 April 2025): https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/who-does-what_en
+
+
+## Verification refresh — 14 December 2026
+
+### Schengen membership and short-stay scope
+The European Commission's current Schengen-area page confirms that the Schengen Area has **29 countries**: 25 EU Member States plus Iceland, Norway, Switzerland and Liechtenstein. Bulgaria and Romania joined on 1 January 2025. Cyprus participates in Schengen cooperation but internal border controls have not yet been abolished; Ireland opts out of Schengen and maintains its own visa and border policy. Do not count Cyprus as one of the 29 fully participating Schengen states or Ireland as a Schengen destination.
+
+The common Schengen short-stay visa framework covers stays of up to **90 days in any 180-day period**. It is not the long-stay student permission. For study lasting longer than 90 days, the student generally needs the destination country's national long-stay visa and/or student residence permit, subject to that country's route and law.
+
+### EU long-stay student framework
+The European Commission's EU immigration overview confirms that EU countries retain decision-making authority for individual applications and applicants must apply directly to the competent national authority. The common EU immigration rules for relevant categories including students apply in all EU countries except **Denmark and Ireland**. Do not assume the EU student directive applies identically to either country.
+
+Directive (EU) 2016/801 provides a shared baseline for participating states:
+- Student work access is subject to national law and any required prior authorisation. Each participating Member State sets the limit, but the Directive provides a minimum access floor of **15 hours per week or equivalent** (Article 24). This is not a promise that every student can obtain 15 hours of work or that a job exists.
+- After completing studies, eligible students must have the possibility to apply for a separate residence permit of at least **nine months** to seek employment or establish a business (Article 25). Eligibility, qualification level, application timing and permit conditions are determined under the Directive and national implementation. It is not an automatic visa extension or a job guarantee.
+- Intra-EU student mobility can apply only where the Directive's mobility conditions are met, such as an EU/multilateral programme or an inter-institutional agreement; a national permit does not create unrestricted right to move and work in every EU state.
+
+### Counsellor instructions
+1. Confirm whether the intended destination is an EU Member State, a Schengen-associated non-EU state, Ireland, or another European country.
+2. Identify the exact national student route for the course duration and applicant's residence/nationality.
+3. Verify current national funds, sponsor rules, insurance, language, institution recognition, work conditions, post-study permit and Sri Lanka filing jurisdiction from the national authority/mission.
+4. Never use a short-stay C visa as a substitute for national long-stay study permission.
+5. Keep all dashboard country rules **Pending human review** until the named reviewer approves the exact national rule.
+
+### Official sources checked 14 December 2026
+- European Commission — Schengen Area (29-country membership; Cyprus and Ireland distinctions; 90/180 short stay): https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en
+- European Commission — Immigration to the EU (national authority decision-making; Denmark and Ireland exceptions): https://european-union.europa.eu/live-work-study/immigration-eu_en
+- EUR-Lex — Directive (EU) 2016/801, especially Articles 24–25 (student work and post-study job-search permit): https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016L0801
+- European Commission — Student visas in Europe (short vs long stay and country-by-country application): https://education.ec.europa.eu/news/student-visas-in-europe-what-you-need-to-know
+
+This is a framework update, not a substitute for the country-specific reviews. National financial thresholds, forms, fees, processing estimates and work rules must be checked individually on the application date.
