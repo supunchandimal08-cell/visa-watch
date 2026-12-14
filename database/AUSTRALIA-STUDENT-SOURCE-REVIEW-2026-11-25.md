@@ -1,8 +1,8 @@
 # Australia Student Visa Subclass 500 — Source Review
 
-**Review date:** 25 November 2026  
+**Review date:** 14 December 2026  
 **Scope:** Federal Student visa (subclass 500) guidance for counsellor reference  
-**Status:** Research draft — pending senior human/legal review; not client advice
+**Status:** Research draft — official Home Affairs pages and Federal Register sources rechecked 14 December 2026; pending senior human/legal review; not client advice
 
 ## Primary official sources checked
 
@@ -15,6 +15,23 @@
 7. [Home Affairs — visa condition 8105](https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?cno=8105&product=500) — work limitation; confirm grant notice and VEVO.
 8. [Home Affairs — Temporary Graduate visa 485, Post-Higher Education Work stream](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work) — age, recent Student visa, Australian study, English, health cover and post-study stay.
 9. [Study Australia — Student visa subclass 500 guide](https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500) — practical current guidance on work, CoE, OSHC, conditions and 2 October 2026 reforms.
+
+## 14 December 2026 verification update
+
+### Financial capacity and application charges
+- The current Home Affairs subclass 500 page continues to list minimum 12-month living-cost figures of AUD 29,710 for the student, AUD 10,394 for a partner and AUD 4,449 for each dependent child. School costs for school-age dependants are additional (published guide amount AUD 13,502 per year). Add travel and first 12 months of tuition (or pro-rata amounts for shorter stays), subtracting tuition only where payment is evidenced. For eligible parent/partner annual-income alternative, Home Affairs lists AUD 87,856 where no family members accompany and AUD 102,500 where family members accompany; use acceptable official government income documents and confirm exact current instrument. Do not treat these minimums as a realistic full living budget.
+- The subclass 500 page currently states the base visa application charge starts at AUD 2,500 for the main applicant. A separate AUD 1,500 onshore application charge commenced 28 November 2026 for certain applications lodged in Australia, subject to specified exemptions. Do not add this onshore charge to an offshore Sri Lankan application. Check the current Home Affairs fee page/estimator and the F2026L01607 instrument on the actual lodgement date; fees and exemptions are date- and applicant-dependent.
+- The current page requires valid CoE and OSHC (unless exempt); use the applicant-specific Document Checklist Tool for financial and English evidence. Home Affairs may request financial evidence even where the tool does not require it at lodgement. Prove genuine access and source of funds; a one-day bank balance alone may be inadequate.
+
+### Work conditions — exact wording
+- The general condition 8105 limit is 48 hours per fortnight while the course is in session. Work generally cannot start before the course commences. Unlimited hours may apply during scheduled course breaks. A student undertaking a master's by research or doctorate may work more than 48 hours only after the research/doctoral course has started. Mandatory registered course work placement may be excluded only to the extent it is a compulsory registered component. Check the individual grant notice and VEVO; family-member conditions differ.
+
+### Application location / family-member changes
+- The 2 October 2026 reform is a date-sensitive change. Most applicants must lodge offshore, but exceptions and transition rules depend on the applicant's visa history, category and course progression. Do not simplify this to “everyone must apply offshore”. Check the current Home Affairs changes page and F2026L01347 against the exact applicant.
+- The AUD 1,500 onshore application charge is a separate later change effective 28 November 2026. Keep it distinct from the 2 October application-location/family reforms.
+
+### Dashboard register reconciliation
+- The embedded dashboard source list contains Australia source IDs au1–au10. At the start of this review, the separate automated `data/sources.json` register contained only three Australia entries. The monitoring register is being expanded so automated availability checks and the counsellor-facing source list are not incorrectly assumed to be identical.
 
 ## Rule notes for counsellors
 
@@ -84,3 +101,14 @@ The 2026 amendment regulations commenced on 2 October 2026. The reforms narrow w
 - Added official sources au9 (subclass 485 Post-Higher Education Work) and au10 (Study Australia current subclass 500 guide).
 - Added rules for condition 8105 / 48-hour work cap, subclass 485 eligibility and duration, and live visa fee / processing-time quoting.
 - All Australia rules remain **Pending human review**. This research note does not approve legal advice.
+
+
+## 14 December 2026 reviewer actions
+
+- [ ] Senior reviewer verifies current compilation of the Migration Regulations and exact transition provisions for F2026L01347.
+- [ ] Senior reviewer checks the AUD 1,500 onshore charge and exemptions under F2026L01607; offshore applicants must not be charged this onshore component.
+- [ ] Confirm current living-cost figures, annual-income alternative and acceptable evidence against the current financial-capacity instrument.
+- [ ] Confirm English language evidence/exemptions for the applicant's passport, provider and course using the live document checklist.
+- [ ] Confirm OSHC coverage dates and exemption category, if any.
+- [ ] Confirm CoE, CRICOS course/provider/campus, work condition and VEVO for the individual.
+- [ ] All rules remain Pending human review until reviewer name, date, evidence and approval are recorded.
