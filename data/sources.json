@@ -352,13 +352,13 @@
       "country": "Poland",
       "name": "MOS — Temporary residence permit for studies",
       "url": "https://mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies",
-      "note": "Official MOS student residence formula: PLN 1,010/month after actual housing costs for a single applicant, plus return travel PLN 2,500 for a non-EU origin such as Sri Lanka unless a ticket is held; dependants PLN 823/person/month. This is in-country temporary residence, not necessarily the entry D-visa checklist.",
+      "note": "14 Dec 2026 recheck: PLN 1,010/month after actual housing costs for a single applicant, PLN 823/month for applicant plus each dependant, and PLN 2,500 return funds for Sri Lanka under the published non-neighbouring-country band. This is the in-country temporary residence assessment, not necessarily the full initial D-visa checklist. Confirm live rules at filing.",
       "source_owner": "Office for Foreigners (Urząd do Spraw Cudzoziemców)",
       "jurisdiction": "National — Poland",
       "category": "Student temporary residence",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-12"
+      "verification_mode": "Official MOS, Study.gov.pl and Embassy of Poland in India pages rechecked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14"
     },
     {
       "country": "Norway",
@@ -850,9 +850,9 @@
       "jurisdiction": "National — Poland",
       "category": "Study visa and temporary residence procedure",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-12",
-      "note": "Official Study.gov.pl page opened and checked 10 Dec 2026. Confirms electronic MOS applications for study temporary residence permits from 27 Apr 2026, university digital annex, applicant electronic signature, UPO acknowledgement, biometric/original-passport summons, PLN 340 stamp duty and PLN 100 standard card fee (PLN 50 reduction may apply). First study permit normally 15 months, subject to exceptions."
+      "verification_mode": "Official MOS, Study.gov.pl and Embassy of Poland in India pages rechecked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "14 Dec 2026 recheck: study temporary residence applications electronically through MOS from 27 Apr 2026; university digital annex, applicant e-signature and UPO required; later in-person passport/fingerprint attendance possible. PLN 340 stamp duty plus separate residence-card fee (PLN 100 standard; PLN 50 reduction may apply). Do not confuse MOS with initial D visa filing through e-Konsulat/VAC."
     },
     {
       "country": "Poland",
@@ -862,9 +862,9 @@
       "jurisdiction": "National — Poland",
       "category": "Student residence funds, fees and employment",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-12",
-      "note": "Official MOS Q&A opened and checked 10 Dec 2026. Confirms PLN 1,010/month applicant or PLN 823/month applicant plus each dependant after deducting actual housing, return travel amount PLN 2,500 for countries outside neighbouring/EU group, PLN 340 stamp duty, right to work without separate permit after obtaining study residence permit, and written notice within 15 working days after ceasing studies."
+      "verification_mode": "Official MOS, Study.gov.pl and Embassy of Poland in India pages rechecked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "14 Dec 2026 recheck: PLN 1,010/month applicant or PLN 823/month applicant plus each dependant after actual housing costs; PLN 2,500 return travel for Sri Lanka category; PLN 340 stamp duty. Check exact permit category and law in force. Work exemption depends on qualifying full-time student status and visa/permit basis; verify actual case."
     },
     {
       "country": "Iceland",
@@ -910,9 +910,9 @@
       "jurisdiction": "National — Poland",
       "category": "Electronic residence permit applications",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-12",
-      "note": "Official gov.pl Office for Foreigners page opened and checked 10 Dec 2026. MOS 2.0 launched 27 Apr 2026; temporary, permanent and EU long-term residence applications are submitted exclusively electronically, subject to listed exceptions. New account required; university must complete and sign student annex; applicant signs electronically and receives UPO; later fingerprint/original-passport appointment. Do not rely on posted paper application after transition date."
+      "verification_mode": "Official MOS, Study.gov.pl and Embassy of Poland in India pages rechecked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "14 Dec 2026 recheck: MOS 2.0 launched 27 Apr 2026; study temporary residence applications are filed electronically, with university-signed annex, applicant electronic signature and UPO; in-person biometric/original passport attendance may still be required. This does not replace national D visa registration and VAC submission."
     },
     {
       "country": "Malta",
@@ -1426,8 +1426,8 @@
       "jurisdiction": "National consular instructions — Sri Lankan applicants within New Delhi jurisdiction",
       "category": "National D study visa — financial and document checklist",
       "source_type": "Official embassy checklist",
-      "verification_mode": "Manual review of current checklist and submission location required",
-      "last_verified": "2026-12-12",
+      "verification_mode": "Official MOS, Study.gov.pl and Embassy of Poland in India pages rechecked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
       "note": "Entry D-visa checklist is distinct from in-country MOS residence rules. Check current checklist and competent mission filing location for Sri Lankan applicants; do not infer Colombo/VFS jurisdiction from New Delhi checklist alone."
     },
     {
@@ -1681,6 +1681,18 @@
       "verification_mode": "Availability-only automated check; manual fee verification required",
       "last_verified": "2026-12-14",
       "note": "Current fee page lists USD 185 non-petition-based nonimmigrant visa application fee, including F and M categories. Any visa issuance/reciprocity fee is separate and nationality-specific. Confirm live fee and payment instructions before quoting or payment."
+    },
+    {
+      "country": "Poland",
+      "name": "Embassy of Poland in India — D-Type national visa for study",
+      "url": "https://www.gov.pl/web/india/d-type-national-visa---study2",
+      "note": "Rechecked 14 Dec 2026: Sri Lanka is explicitly within New Delhi Embassy jurisdiction for national D-study visas; applicants register via e-Konsulat and attend in person at the designated VAC. The current page links the 14 May 2026 study checklist and states normal 15-day decision period, extendable to 30 days in justified cases. Verify live appointment slots, fees, VAC location and Sri Lankan document legalisation/translation requirements.",
+      "source_owner": "Ministry of Foreign Affairs of Poland — Embassy of Poland in New Delhi",
+      "jurisdiction": "National consular instructions — Sri Lankan applicants",
+      "category": "National D study visa / consular jurisdiction",
+      "source_type": "Official embassy guidance",
+      "verification_mode": "Official Embassy page checked 14 Dec 2026; applicant-specific manual review required",
+      "last_verified": "2026-12-14"
     }
   ]
 }
