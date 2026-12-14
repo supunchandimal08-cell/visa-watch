@@ -27,7 +27,7 @@ The 29 Schengen countries are 25 EU countries — Austria, Belgium, Bulgaria, Cr
 | Estonia | Dedicated review and dashboard records | Review exists |
 | Finland | Dedicated review and dashboard records | Review exists |
 | France | Dedicated review and dashboard records | Review exists |
-| Germany | Covered in Europe jurisdiction review; dashboard rules and source records exist | Needs standalone country review file for easier audit |
+| Germany | Dedicated country review file and official source records exist | Keep review refreshed against current federal and Colombo mission guidance |
 | Greece | Dedicated review exists; source objects were missing from dashboard register | Source metadata restored in this audit |
 | Hungary | Dedicated review exists; source objects were missing from dashboard register | Source metadata restored in this audit |
 | Iceland | Dedicated review exists; source objects were missing from dashboard register | Source metadata restored in this audit |
@@ -41,9 +41,9 @@ The 29 Schengen countries are 25 EU countries — Austria, Belgium, Bulgaria, Cr
 | Norway | Dedicated review and dashboard records exist | Review exists; non-EU Schengen state, national rules apply |
 | Poland | Dedicated country review file and official source records exist | Continue date refresh and confirm New Delhi jurisdiction for Sri Lankan applicants |
 | Portugal | Dedicated review and dashboard records exist | Review exists |
-| Romania | No dedicated country review or country-specific source-register group found | Research and add country record required |
-| Slovakia | No dedicated country review or country-specific source-register group found | Research and add country record required |
-| Slovenia | No dedicated country review or country-specific source-register group found | Research and add country record required |
+| Romania | Dedicated country review file exists | Refresh current minimum-wage-linked funds, D/SD process and Colombo mission route |
+| Slovakia | Dedicated country review file exists | Reconfirm New Delhi national D/temporary residence process and legalisation instructions |
+| Slovenia | Dedicated country review file exists | Resolve current sufficient-means discrepancy against enacted law and administrative practice |
 | Spain | Dedicated country review file and official source records exist | Refresh national rules and confirm Sri Lanka/New Delhi filing procedure |
 | Sweden | Dedicated review and dashboard records exist | Review exists |
 | Switzerland | Dedicated review added 14 Dec 2026; dashboard source records ch1–ch7 exist | Cantonal financial means and work authorisation must be checked for the exact canton; not a uniform national threshold |
@@ -329,4 +329,4 @@ The 29-country coverage table above remains a structural inventory, not proof th
 ## 9. Switzerland standalone review added — 14 December 2026
 A dedicated Switzerland review file has now been added at `database/SWITZERLAND-STUDENT-SOURCE-REVIEW-2026-12-14.md`. It consolidates the Colombo 2026 Student Visa D checklist, national D visa / cantonal approval route, no universal nationwide financial figure, six-month/15-hour student work authorisation conditions, six-month graduate job-search possibility, and registration/insurance checks. All rules remain Pending human review.
 
-The earlier table is corrected where a standalone Poland, Italy and Spain review file is now present in the repository tree. The remaining missing dedicated Schengen country reviews identified by this repository audit are Romania, Slovakia and Slovenia. The audit scope is structural coverage, not legal approval.
+The earlier table is corrected where a standalone Poland, Italy and Spain review file is now present in the repository tree. The repository tree contains dedicated country review files for Romania, Slovakia and Slovenia as well. The audit therefore finds that all 29 Schengen destinations now have at least a country-specific review file or country evidence record; this does not mean every rule has been freshly reverified or approved. The next work is to refresh older-dated national reviews, resolve identified discrepancies and complete human sign-off.
