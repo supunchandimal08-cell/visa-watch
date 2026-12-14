@@ -358,3 +358,13 @@ Updated files:
 Official sources: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054300340 ; https://www.cote-dor.gouv.fr/layout/set/print/Demarches/Titres-de-sejour-Asile-Parcours-d-integration-republicaine/Titres.-documents-de-sejour/Titre-de-sejour-pour-etudes-actualisation-du-montant-minimum-des-ressources-au-1er-decembre-2026 ; https://france-visas.gouv.fr/web/france-visas/etudiant ; https://www.france-visas.gouv.fr/en/web/france-visas/sri-lanka .
 
 **Status remains Pending human review.** The 2026 amount is SMIC-indexed and must be rechecked for the actual application filing date. The review does not guarantee a visa or employment.
+
+
+## 12. Germany official-source recheck — 14 December 2026
+Germany's dedicated student review was refreshed against the German Embassy Colombo and Federal Government guidance. The Embassy's current 2026 student checklist confirms EUR 11,904/year (EUR 992/month), two identical application sets, original documents, EUR 75 visa fee payable in LKR, and processing of at least several weeks. The Embassy's 15 June 2026 notice confirms online student visa submission through the Consular Services Portal while retaining an in-person appointment for biometrics, original-document checks and payment. Federal guidance confirms 140 full/280 half workdays (or up to 20 hours/week under the applicable counting method) and an application-based post-study job-search residence permit of up to 18 months for eligible graduates. The separate 2026 university-place-seeking route uses EUR 1,091/month and must not be confused with the admitted-student route's EUR 992/month.
+
+Updated file: `database/GERMANY-STUDENT-SOURCE-REVIEW-2026-11-25.md`.
+
+Official sources: https://colombo.diplo.de/lk-en/service/2702864-2702864 ; https://colombo.diplo.de/lk-en/2775148-2775148 ; https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying ; https://www.make-it-in-germany.com/en/study-vocational-training/studying-in-germany/prospects-after .
+
+**Status remains Pending human review.** Consular checklists, financial evidence, fee conversion, insurance and appointments require case-date confirmation; this is not legal approval or a visa guarantee.
