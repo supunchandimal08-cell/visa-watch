@@ -121,8 +121,10 @@ begin
      or position('new.assigned_to is distinct from old.assigned_to' in v_definition) = 0
      or position('not public.vw_is_admin()' in v_definition) = 0
      or position('new.consent_recorded_at := now()' in v_definition) = 0
-     or position('new.consent_recorded_at := old.consent_recorded_at' in v_definition) = 0 then
-    raise exception 'FAIL client-record trigger does not protect creator, id, assignment and consent timestamp provenance';
+     or position('new.consent_recorded_at := old.consent_recorded_at' in v_definition) = 0
+     or position('new.created_at := now()' in v_definition) = 0
+     or position('client record creation timestamp cannot be changed' in v_definition) = 0 then
+    raise exception 'FAIL client-record trigger does not protect creator, id, assignment, creation time and consent timestamp provenance';
   end if;
 
   v_definition := lower(pg_get_functiondef('public.vw_guard_client_checklist_changes()'::regprocedure));
@@ -130,8 +132,10 @@ begin
      or position('new.created_by is distinct from old.created_by' in v_definition) = 0
      or position('new.client_record_id is distinct from old.client_record_id' in v_definition) = 0
      or position('new.checked_by := auth.uid()' in v_definition) = 0
-     or position('new.checked_at := now()' in v_definition) = 0 then
-    raise exception 'FAIL checklist trigger does not protect creator, parent linkage and verification provenance';
+     or position('new.checked_at := now()' in v_definition) = 0
+     or position('new.created_at := now()' in v_definition) = 0
+     or position('checklist creation timestamp cannot be changed' in v_definition) = 0 then
+    raise exception 'FAIL checklist trigger does not protect creator, parent linkage, creation time and verification provenance';
   end if;
 
   v_definition := lower(pg_get_functiondef('public.vw_set_client_updated_at()'::regprocedure));
