@@ -1,7 +1,7 @@
 # VisaWatch — UK Student Route Source Review
 
 **Review date:** 14 December 2026  
-**Scope:** Seven UK sources currently listed in `data/sources.json`  
+**Scope:** Seven original UK Student-route sources plus the HC 791 Statement of Changes entry added on 14 December 2026  
 **Review status:** Source identity and purpose reviewed; legal rule entries still require named human approval before client advice.
 
 ## Executive findings
@@ -10,10 +10,10 @@
 2. HC 791 was published on 10 December 2026. Its APP ST1 amendment is scheduled for 31 December 2026 and narrows the Erasmus+ Student-route wording to specified 16–17-year-old participants studying at independent/state-funded schools or academies. It is a future change as at 14 December, not yet in force, and is unlikely to affect ordinary adult Sri Lankan higher-education cases. Do not apply it early.
 3. HC 791's APP V1 change took effect on 10 December 2026 but is in Appendix V: Visitor, not Appendix Student; do not mislabel it as a Student-route change.
 
-4. The seven links are relevant official UK government / Home Office sources for the Student route.
-5. The Student sponsor register was last updated on **24 November 2026** when checked on 25 November 2026. The source note has been refreshed to reflect this. The register can change frequently; check it again close to CAS and application.
+4. The seven original links are relevant official UK government / Home Office sources for the Student route; HC 791 is an additional change instrument tracked separately.
+5. The Student sponsor register showed a 24 November 2026 update when checked on 25 November 2026. This is a dated observation, not a confirmation of its current latest version on 14 December; check the live register again close to CAS and application.
 6. HC 584 was published on 3 September 2026. Its Appendix Student maintenance amendments APP ST8–ST10 take effect on **30 November 2026**. The specified monthly maintenance figures change from £1,529 to £1,570 for London and from £1,171 to £1,203 outside London. The statement says applications made before 30 November 2026 are decided under the rules in force on 29 November 2026 for these changes.
-7. The GOV.UK financial-evidence guidance page still displays the pre-change amounts and says it was last updated 31 December 2025. Do not copy its displayed figures into advice for applications on or after 30 November without checking the amended Immigration Rules and updated guidance.
+7. The earlier 25 November review observed that the GOV.UK financial-evidence guidance page displayed pre-change amounts and showed a last-updated date of 31 December 2025. Its live state was not independently rechecked on 14 December; where it conflicts with the current Appendix Student, use the current Rules and escalate the discrepancy.
 8. This review does not approve every individual legal interpretation. Work conditions, evidence details, course eligibility and applicant-specific exceptions still require case-by-case review.
 
 ## Source-by-source register
