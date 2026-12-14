@@ -487,3 +487,6 @@ Official Directorate of Immigration guidance remains current for the 2026 amende
 Official sources: https://island.is/en/residence-permit-students/requirements ; https://island.is/en/residence-permit-students ; https://island.is/en/residence-permit-students/residence-rights ; https://island.is/en/o/directorate-of-immigration/news/new-residence-and-work-permit-rules-take-effect ; https://island.is/en/o/directorate-of-immigration/news/student-residence-permits-work-permits-no-longer-required ; https://island.is/en/embassies-issuing-entry-visas .
 
 **Status: Pending human review.** Confirm current bank transfer instructions, Norwegian Embassy/VFS D-visa appointment/fees, Sri Lankan PCC legalisation, insurance and course eligibility for each applicant.
+
+
+Iceland post-approval step verified 14 Dec 2026: after approval the Directorate sends an entry D-visa request to the designated embassy. The student must then attend a photo appointment, submit domicile notification, and complete a medical examination within two weeks of arrival if applicable. These steps must be completed within 90 days of approval or the residence permit may not be issued; serious consequences may include unlawful stay, expulsion or re-entry ban. Official page: https://island.is/en/residence-permit-students/permit-granted .
