@@ -1,4 +1,4 @@
-# USA F-1 Student Visa Source Review — 25 November 2026
+# USA F-1 Student Visa Source Review — verified 14 December 2026
 
 ## Purpose and review status
 
@@ -39,18 +39,31 @@ The State Department currently states that a new F/M student visa may be issued 
 - A qualifying STEM graduate may have a separate 24-month STEM OPT extension, subject to the designated STEM degree/CIP code, eligible E-Verify employer, Form I-983 and filing deadlines.
 - M-1 practical training is a separate regime; do not apply F-1 CPT/OPT rules to M-1 students.
 
-### Caution about 2026 OPT timing claims
+## 6. Fixed admission period rule effective 15 September 2026 — critical update
 
-A prior source inventory note referred to a reported 2026 final rule changing post-completion OPT filing deadlines. The official source evidence retrieved for this review did not conclusively establish the final regulatory text, effective date and transition rules. Therefore, the dashboard does **not** state the reported change as settled law. Before advising on any OPT deadline, the reviewer must check the current USCIS/ICE rule text and the student's DSO/SEVIS record, including whether any transitional provision applies.
+DHS/ICE published the final rule **Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media**, 91 FR 44976 (17 July 2026). The rule states an effective date of **15 September 2026**. The official Federal Register text says F/J/I admission changes from duration of status (D/S) to a fixed admission period.
 
-## 6. Sri Lanka applicant checks
+Key F-1 changes in the final rule include:
+- F-1 admission/extension is generally tied to the programme length, but not more than **four years per admission period**; longer programmes or further stay can require an Extension of Stay (EOS) with USCIS.
+- The post-programme / post-authorised practical training departure period is reduced from **60 days to 30 days**.
+- Students who end study or training early must depart or take action to maintain lawful status within the applicable 30-day period.
+- The rule includes new restrictions on changing educational objectives, transferring schools and moving between education levels. Graduate-level transfers/objective changes are particularly restricted, subject to the rule's exceptions and any SEVP implementation action.
+- English-language training students have an aggregate 24-month stay limit under the rule.
+- For post-completion OPT and STEM OPT, the rule generally introduces an EOS filing requirement alongside the employment authorisation process after the transition window. The final rule provides a temporary transition: qualifying F-1 students who timely file Form I-765 for post-completion OPT or STEM OPT on or before **18 March 2027** do not need a separate Form I-539 EOS filing for that request. The rule has additional provisions for pending cases and travel; do not simplify these into a blanket rule.
+- A student who leaves the United States before filing, or while a filing is pending, can face different consequences. Obtain case-specific advice from the DSO and qualified immigration counsel before travel or filing.
+
+**Transition caution:** Students already in F-1 status before 15 September 2026 may be covered by transition provisions. Do not assume every existing student's admission date, programme end date or OPT filing path changed identically. Review the student's admission record, current Form I-20, SEVIS record, entry/exit history and the complete rule's transition clauses. The rule is legally complex and requires human legal review.
+
+This replaces the earlier uncertainty note: the 2026 final rule and its published effective date are now located in the official GovInfo Federal Register text. It is not safe to use the older generic “duration of status + 60 days” explanation for all cases after the effective date.
+
+## 7. Sri Lanka applicant checks
 
 - Follow the current U.S. Embassy/Consulate appointment instructions for the location where the applicant is applying.
 - The Department of State's 15 July 2026 instruction says nonimmigrant applicants should generally schedule in their country of nationality or residence; applicants relying on residence must be able to demonstrate it. Applying elsewhere may make qualification harder.
 - Check the Sri Lanka reciprocity schedule separately for visa validity/entries and any issuance fee. Do not confuse reciprocity validity with the duration of authorised stay or programme length.
 - Appointment availability and processing time change; do not promise an interview date or visa turnaround.
 
-## 7. Counsellor intake and review checklist
+## 8. Counsellor intake and review checklist
 
 - [ ] Passport identity and expiry checked.
 - [ ] Correct F-1 versus M-1 category confirmed with the institution.
@@ -76,7 +89,15 @@ A prior source inventory note referred to a reported 2026 final rule changing po
 5. ICE — SEVIS employment / practical training: https://www.ice.gov/sevis/employment
 6. ICE — I-901 fee information: https://www.ice.gov/sevis/i901
 7. USCIS — OPT for F-1 students: https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students
+8. GovInfo — official Federal Register text, 91 FR 44976 (17 July 2026): https://www.govinfo.gov/content/pkg/FR-2026-07-17/html/2026-14439.htm
 
 ## Audit note
 
 This review is a dated source check, not a legal opinion. Official web pages and fee amounts can change. The automated monitor may only test availability for some sources; a successful URL check is not confirmation that the law is unchanged. Human approval is mandatory before client-facing reliance.
+
+
+## Verification log — 14 December 2026
+
+Rechecked the Department of State student visa page, visa fee page, USCIS Policy Manual practical-training/eligibility pages, ICE I-901 fee information and the official GovInfo Federal Register text for 91 FR 44976. The DOS page currently displays USD 185 for the F/M nonimmigrant visa application; ICE I-901 fee is separately USD 350 for F/M students. Treat both as live, date-sensitive amounts and verify payment instructions immediately before payment. The fixed-admission-period final rule is a material change: the previous generic D/S and 60-day departure-period text is not suitable for all post-15 September 2026 cases.
+
+All records remain Pending human review. This update is a source-based counsellor working note, not an individual legal opinion.
