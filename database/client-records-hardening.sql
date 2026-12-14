@@ -14,12 +14,17 @@ begin
     if new.created_by is distinct from auth.uid() then
       raise exception 'created_by must match the signed-in user';
     end if;
+    -- Do not accept client-supplied creation timestamps.
+    new.created_at := now();
   else
     if new.created_by is distinct from old.created_by then
       raise exception 'created_by cannot be changed';
     end if;
     if new.id is distinct from old.id then
       raise exception 'client record id cannot be changed';
+    end if;
+    if new.created_at is distinct from old.created_at then
+      raise exception 'client record creation timestamp cannot be changed';
     end if;
     if new.assigned_to is distinct from old.assigned_to
        and not public.vw_is_admin() then
@@ -90,9 +95,13 @@ begin
     if new.checked_by is not null and new.checked_by is distinct from auth.uid() then
       raise exception 'checked_by must match the signed-in user';
     end if;
+    new.created_at := now();
   else
     if new.id is distinct from old.id then
       raise exception 'Checklist item id cannot be changed';
+    end if;
+    if new.created_at is distinct from old.created_at then
+      raise exception 'Checklist creation timestamp cannot be changed';
     end if;
     if new.created_by is distinct from old.created_by then
       raise exception 'Checklist created_by cannot be changed';
