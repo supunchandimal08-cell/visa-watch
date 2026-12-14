@@ -539,8 +539,8 @@
       "jurisdiction": "EU portal — Hungary country guidance",
       "category": "Student visa and residence permit country guidance",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual national-authority verification required",
-      "last_verified": "2026-12-10"
+      "verification_mode": "Official NDGAP/Embassy source checked 14 Dec 2026; manual case review required",
+      "last_verified": "2026-12-14"
     },
     {
       "country": "Croatia",
@@ -1776,6 +1776,54 @@
       "source_type": "Embassy-linked VAC checklist",
       "note": "Checklist requests accommodation, PCC legalisation/apostille as applicable, Schengen insurance min EUR 30,000, return travel reservation, 3 months bank statements, 3 years ITRs, and sponsor affidavit/relationship proof. Embassy may request more; confirm correct checklist and filing route for Sri Lankan D applicants.",
       "verification_mode": "2026 checklist rechecked 14 Dec 2026; applicability to Sri Lankan D applications requires Embassy confirmation",
+      "last_verified": "2026-12-14"
+    },
+    {
+      "country": "Hungary",
+      "name": "NDGAP — Residence of the student, pupil",
+      "url": "https://oif.gov.hu/en/residence-of-the-student-pupil",
+      "source_owner": "National Directorate-General for Aliens Policing (NDGAP)",
+      "jurisdiction": "National — Hungary",
+      "category": "Study residence eligibility, application, funds, work, dependants and permit duration",
+      "source_type": "Official immigration authority guidance",
+      "note": "Rechecked 14 Dec 2026. Full-time state-recognised higher-education route; language, admission and tuition payment evidence; no universal fixed monthly funds amount in factsheet; accommodation, healthcare and return travel; decision up to 60 days; study permit up to 3 years; work up to 30h/week during term and full-time up to 90 days/year outside term; no general family reunification.",
+      "verification_mode": "Official NDGAP/Embassy source checked 14 Dec 2026; manual case review required",
+      "last_verified": "2026-12-14"
+    },
+    {
+      "country": "Hungary",
+      "name": "Hungarian Embassy New Delhi — D visa application, Sri Lanka-specific process",
+      "url": "https://delhi.mfa.gov.hu/en/3-d-type-long-term-resident-permit-application",
+      "source_owner": "Ministry of Foreign Affairs and Trade of Hungary — Embassy New Delhi",
+      "jurisdiction": "National D visa — Sri Lanka",
+      "category": "Sri Lanka D visa application channel",
+      "source_type": "Official Embassy consular guidance",
+      "note": "Rechecked 14 Dec 2026. Sri Lankan applicants request D visa appointment at appointment.del@mfa.gov.hu; on Embassy-allocated appointment submit D application and biometrics at VFS Colombo, 675 Dr Danister De Silva Mawatha, Colombo 09; Embassy may conduct online interview. D visa is entry visa following positive residence decision; do not confuse with C-visa representation.",
+      "verification_mode": "Official NDGAP/Embassy source checked 14 Dec 2026; manual case review required",
+      "last_verified": "2026-12-14"
+    },
+    {
+      "country": "Hungary",
+      "name": "Hungarian Embassy New Delhi — Sri Lanka consular jurisdiction and C visa representation",
+      "url": "https://delhi.mfa.gov.hu/en/21-short-term-stay-in-hungary-not-exceeding-the-90-days-period",
+      "source_owner": "Ministry of Foreign Affairs and Trade of Hungary — Embassy New Delhi",
+      "jurisdiction": "Sri Lanka consular district",
+      "category": "Consular jurisdiction and short-stay C visa distinction",
+      "source_type": "Official Embassy consular guidance",
+      "note": "New Delhi consular district includes Sri Lanka. Germany represents Hungary for Sri Lankan residents only for short-stay C Schengen visas; this does not handle national study D visas. D visa appointment and VFS Colombo route is separately specified on Embassy D page.",
+      "verification_mode": "Official NDGAP/Embassy source checked 14 Dec 2026; manual case review required",
+      "last_verified": "2026-12-14"
+    },
+    {
+      "country": "Hungary",
+      "name": "NDGAP — Residence permit for seeking a job or starting a business",
+      "url": "https://oif.gov.hu/en/residence-permit-for-the-purpose-of-seeking-a-job-or-starting-a-business",
+      "source_owner": "National Directorate-General for Aliens Policing (NDGAP)",
+      "jurisdiction": "National — Hungary",
+      "category": "Post-study job-search / business-start permit",
+      "source_type": "Official immigration authority guidance",
+      "note": "Rechecked 14 Dec 2026. Study graduates must successfully complete studies, apply while study permit remains valid, intended job/business must match qualification level; apply in Hungary via Enter Hungary at least 15 days before expiry; max 9 months, non-extendable.",
+      "verification_mode": "Official NDGAP/Embassy source checked 14 Dec 2026; manual case review required",
       "last_verified": "2026-12-14"
     }
   ]
