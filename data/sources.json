@@ -412,13 +412,13 @@
       "country": "Czechia",
       "name": "Information Portal for Foreigners — Long-term residence for studies",
       "url": "https://ipc.gov.cz/en/visa-and-residence-permit-types/third-country-nationals/long-term-residence-permits/long-term-residence-permit-in-the-czech-republic-for-the-purpose-of-studies/",
-      "note": "Official Czech IPC study residence page opened 10 Dec 2026. Section 64 eligible study residence categories include accredited university study and specified qualifying preparation/exchange routes; permit generally up to one year and renewable, in certain cases up to two years; valid study residence permits for qualifying full-time accredited study provide free access to labour market. Verify course legal classification.",
+      "note": "14 Dec 2026 recheck: Section 64 programme eligibility, full-time accredited university student labour-market access, residence validity up to 1 year (up to 2 where law permits), documents and 60-day processing confirmed. Distinguish residence permit from separate long-term study visa.",
       "source_owner": "Czech Ministry of the Interior",
       "jurisdiction": "National — Czechia",
       "category": "Student long-term residence",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-12"
+      "verification_mode": "Official Czech IPC, MPSV and Embassy New Delhi pages rechecked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14"
     },
     {
       "country": "Slovenia",
@@ -682,9 +682,9 @@
       "jurisdiction": "National — Czechia",
       "category": "Student visa/residence financial evidence",
       "source_type": "Official government immigration guidance",
-      "note": "IPC formula: 15 x CZK 3,130 for first month + 2 x CZK 3,130 for each full month thereafter; 12-month example CZK 115,810. Study-purpose legal-person/public-body commitment, school cost coverage and eligible scholarship may substitute under conditions; under-18 half amount.",
-      "verification_mode": "Availability/page-text monitoring; manual statutory threshold verification required",
-      "last_verified": "2026-12-12"
+      "note": "14 Dec 2026 recheck: formula remains 15 × CZK 3,130 first month + 2 × CZK 3,130 for each full month thereafter; 6 months CZK 78,250; 12 months CZK 115,810. MPSV updated 1 Oct 2026 confirms CZK 3,130. Study sponsorship/school coverage/grant alternatives have conditions; accommodation and tuition are separate budget items.",
+      "verification_mode": "Official Czech IPC, MPSV and Embassy New Delhi pages rechecked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14"
     },
     {
       "country": "Czechia",
@@ -694,9 +694,9 @@
       "jurisdiction": "National — Czechia",
       "category": "Long-term study visa",
       "source_type": "Official government immigration guidance",
-      "note": "Official Czech IPC long-term study visa page opened 10 Dec 2026. Long-term study visa covers stays over 90 days, valid up to one year; fee CZK 2,500 and normal processing 60 days, subject to suspension/additional-document requests. Check exact Section 64 eligibility and consular appointment before lodging.",
-      "verification_mode": "Availability/page-text monitoring; manual case-specific verification required",
-      "last_verified": "2026-12-12"
+      "note": "14 Dec 2026 recheck: separate long-term study visa route; published IPC processing 60 days and fee CZK 2,500, with personal consular submission and insurance/registration requirements. Confirm correct route, current local fee and appointment.",
+      "verification_mode": "Official Czech IPC, MPSV and Embassy New Delhi pages rechecked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14"
     },
     {
       "country": "Czechia",
@@ -706,9 +706,9 @@
       "jurisdiction": "National — Czechia",
       "category": "Statutory subsistence minimum used in student financial evidence formula",
       "source_type": "Official government statutory threshold guidance",
-      "note": "Official Czech Ministry of Labour and Social Affairs page opened 10 Dec 2026; last updated 1 Oct 2026. From 1 Oct 2026 the existential/subsistence minimum remains CZK 3,130/month; living minimum is separate and not interchangeable. This supports the CZK 3,130 value used in the IPC immigration funds formula.",
-      "verification_mode": "Availability/page-text monitoring; manual statutory and case-specific verification required",
-      "last_verified": "2026-12-12"
+      "note": "14 Dec 2026 recheck: MPSV page updated 1 Oct 2026; subsistence minimum remains CZK 3,130/month. This is not the same as the living minimum.",
+      "verification_mode": "Official Czech IPC, MPSV and Embassy New Delhi pages rechecked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14"
     },
     {
       "country": "UAE / Dubai",
@@ -946,9 +946,9 @@
       "jurisdiction": "National — Czechia",
       "category": "Student visa, residence and work rights",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-12",
-      "note": "Official Czech IPC graduate job-seeking residence page opened 10 Dec 2026. Eligible holders of a study long-term residence permit who complete a university-accredited programme may apply for a long-term residence permit to seek employment/start a business; it is non-extendable, with free labour-market access after grant. Check validity and filing deadline on the detailed application page for the case."
+      "verification_mode": "Official Czech IPC, MPSV and Embassy New Delhi pages rechecked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "14 Dec 2026 recheck: qualifying holder of study long-term residence who completes a Czech university-accredited programme may apply for up to 9 months, non-extendable, to seek work/start business; free labour-market access after grant. Apply before current permit expires."
     },
     {
       "country": "Lithuania",
@@ -1704,6 +1704,30 @@
       "category": "Consular jurisdiction reference",
       "source_type": "Official government directory",
       "verification_mode": "Official Sri Lanka MFA directory checked 14 Dec 2026; confirm visa procedure with Embassy",
+      "last_verified": "2026-12-14"
+    },
+    {
+      "country": "Czechia",
+      "name": "Czech Embassy New Delhi — Study appointment registration for Sri Lanka and listed countries",
+      "url": "https://mzv.gov.cz/newdelhi/en/ko/visa_information/long_term_visa_long_term_residence/booking_appointments_for_submission_of_1%241325.html",
+      "source_owner": "Ministry of Foreign Affairs of the Czech Republic — Embassy in New Delhi",
+      "jurisdiction": "Sri Lankan citizens / long-term study visa and residence applications",
+      "category": "Consular appointment procedure",
+      "source_type": "Official Embassy instructions",
+      "note": "Rechecked 14 Dec 2026: study appointment allocation uses timed email registration windows and randomized processing; one email per applicant, passport number only in subject, required PDF passport biodata and study-purpose evidence. 2026 quota listed as 360. Check next live notice; do not reuse expired dates or automate emails.",
+      "verification_mode": "Official Embassy page checked 14 Dec 2026; appointment windows change and require live recheck",
+      "last_verified": "2026-12-14"
+    },
+    {
+      "country": "Czechia",
+      "name": "Czech Embassy New Delhi — Repeat study appointment notice for Jan–Mar 2027",
+      "url": "https://mzv.gov.cz/newdelhi/en/ko/news/important_information_repeat.html",
+      "source_owner": "Ministry of Foreign Affairs of the Czech Republic — Embassy in New Delhi",
+      "jurisdiction": "Sri Lankan citizens / long-term study applications",
+      "category": "Time-sensitive appointment notice",
+      "source_type": "Official Embassy notice",
+      "note": "Published 7 Dec 2026, updated 10 Dec 2026; repeat registration for Jan–Mar 2027 was held 9 Dec 2026 11:00–17:00 India local time; notice expired 11 Dec 2026. As of 14 Dec the window is closed. Wait for next official registration period.",
+      "verification_mode": "Official notice checked 14 Dec 2026; expired notice retained for audit history only",
       "last_verified": "2026-12-14"
     }
   ]
