@@ -40,13 +40,13 @@
       "country": "New Zealand",
       "name": "Immigration New Zealand — Fee Paying Student Visa",
       "url": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
-      "note": "Official INZ Fee Paying Student Visa page reviewed 12 Dec 2026. Require an offer from an approved education provider, tuition evidence, sufficient living funds or acceptable sponsor, genuine study intentions, outward-travel funds and acceptable medical/travel insurance. Current published living-fund amount: NZD 20,000 per year or NZD 1,667 per month for tertiary/English/non-compulsory study; school Years 1–13: NZD 17,000/year or NZD 1,417/month. Tuition is additional. INZ says eligible student visa holders may work up to 25 hours/week and full-time in scheduled holidays depending on exact visa conditions; 16–17-year-olds need required written permissions. South Asia applicants from Sri Lanka have immediate-family-only sponsor/guarantor restrictions (partner, parents, siblings, grandparents and parents-in-law). Sri Lankan citizens may be able to use the Funds Transfer Scheme. Verify eVisa conditions, course/qualification and application-date rules; no work, job, visa or residence guarantee. Automated detection is not legal interpretation.",
+      "note": "Official INZ Fee Paying Student Visa page rechecked 14 Dec 2026. Offer from approved provider, tuition evidence, genuine study intentions, adequate living funds, outward travel and acceptable insurance required. Current published funds: NZD 20,000/year or NZD 1,667/month for tertiary/English/non-compulsory study; school Years 1–13: NZD 17,000/year or NZD 1,417/month. Tuition and outward travel are additional. Prepaid accommodation may reduce living funds where accepted. Sri Lanka applicants may be eligible for FTS; South Asia individual sponsor/financial undertaking restricted to immediate family. Check visa-specific evidence and eVisa conditions.",
       "source_owner": "Immigration New Zealand (INZ)",
       "jurisdiction": "National — New Zealand",
       "category": "Fee Paying Student Visa — eligibility",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Official INZ page reviewed; verify exact eVisa conditions, sponsor eligibility and application-date rules",
-      "last_verified": "2026-12-12"
+      "last_verified": "2026-12-14"
     },
     {
       "country": "USA",
@@ -135,13 +135,13 @@
       "country": "New Zealand",
       "name": "Immigration New Zealand — Working on a student visa",
       "url": "https://www.immigration.govt.nz/study/once-you-have-a-student-visa/working-on-a-student-visa/",
-      "note": "Official INZ student work-rights guidance. Verify the exact eVisa conditions, eligible course and commencement date; monitoring detects changes only.",
+      "note": "Official INZ work-rights page rechecked 14 Dec 2026. Eligible students may work up to 25 hours/week during study and full-time in qualifying scheduled breaks only if eVisa/visa letter permits. Tertiary eligibility depends on full-time course level/duration; English students have separate 14/24-week rules; 16–17-year-olds need written permission. From 27 Oct 2026 new master's-by-research applications no longer have unlimited in-study work rights; PhD doctoral students retain no-hour-limit exception while continuing full-time study. No self-employment; work must be for employer. Check individual eVisa.",
       "source_owner": "Immigration New Zealand (INZ)",
       "jurisdiction": "National — New Zealand",
       "category": "Student visa work rights",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; verify exact eVisa conditions, eligible course and commencement date",
-      "last_verified": "2026-12-12"
+      "last_verified": "2026-12-14"
     },
     {
       "country": "Germany",
@@ -1018,7 +1018,8 @@
       "category": "Student visa financial evidence",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; manually verify amount, evidence, sponsor eligibility and application-date rules",
-      "last_verified": "2026-12-12"
+      "last_verified": "2026-12-14",
+      "note": "Official INZ fund page rechecked 14 Dec 2026. Living funds: NZD 20,000/year or 1,667/month for tertiary/English/non-compulsory study; NZD 17,000/year or 1,417/month for Years 1–13 compulsory schooling. Accepted prepaid accommodation may be deducted; tuition and outward travel are separate. Funds must be genuinely accessible and verifiable. South Asia applications from Sri Lanka, India, Bangladesh, Nepal or Bhutan have immediate-family-only sponsor/financial undertaking restrictions. Sri Lankan citizens may be eligible for FTS. Do not rely on future employment income."
     },
     {
       "country": "Australia",
@@ -1583,6 +1584,90 @@
       "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
       "last_verified": "2026-12-14",
       "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation."
+    },
+    {
+      "country": "New Zealand",
+      "name": "Immigration New Zealand — Changes to student visas (27 October 2026)",
+      "url": "https://www.immigration.govt.nz/about-us/news-centre/changes-to-student-visas/",
+      "source_owner": "Immigration New Zealand",
+      "jurisdiction": "National — New Zealand",
+      "category": "Student visa rule changes",
+      "source_type": "Official government immigration guidance",
+      "verification_mode": "Official INZ page checked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "Changes effective 27 Oct 2026: new master's-by-research applicants lose unlimited in-study work rights; English ability emphasized in compliance; broader processing suspension grounds; course-end expiry extended to 2 months in relevant cases. Check transition and eVisa. No visa, employment or processing-time guarantee; automated detection is not legal interpretation."
+    },
+    {
+      "country": "New Zealand",
+      "name": "Immigration New Zealand — Post-Study Work Visa",
+      "url": "https://www.immigration.govt.nz/visas/post-study-work-visa/",
+      "source_owner": "Immigration New Zealand",
+      "jurisdiction": "National — New Zealand",
+      "category": "Post-study work pathway",
+      "source_type": "Official government immigration guidance",
+      "verification_mode": "Official INZ page checked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "Official PSWV criteria, duration by qualification, NZD 5,000 minimum support funds and live fees. Up to 3 years for qualifying graduates (special extension for specified Indian PhD graduates); exact NZQCF level, study duration and eligibility must be checked. No visa, employment or processing-time guarantee; automated detection is not legal interpretation."
+    },
+    {
+      "country": "New Zealand",
+      "name": "Immigration New Zealand — Post-Study Work Visa eligibility extended from 16 November 2026",
+      "url": "https://www.immigration.govt.nz/about-us/news-centre/post-study-work-visa-eligibility-extended-from-16-november-2026/",
+      "source_owner": "Immigration New Zealand",
+      "jurisdiction": "National — New Zealand",
+      "category": "Post-study rule change",
+      "source_type": "Official government immigration guidance",
+      "verification_mode": "Official INZ page checked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "From 16 Nov 2026, specified Level 7 Graduate Diploma graduates with a bachelor's degree may qualify after full-duration full-time NZ study without cross-credit/RPL. Confirm exact qualification and transition criteria. No visa, employment or processing-time guarantee; automated detection is not legal interpretation."
+    },
+    {
+      "country": "New Zealand",
+      "name": "Immigration New Zealand — Short-Term Graduate Work Visa",
+      "url": "https://www.immigration.govt.nz/visas/short-term-graduate-work-visa/",
+      "source_owner": "Immigration New Zealand",
+      "jurisdiction": "National — New Zealand",
+      "category": "Graduate work pathway",
+      "source_type": "Official government immigration guidance",
+      "verification_mode": "Official INZ page checked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "Official visa-specific criteria for 6-month graduate route; check eligible Level 5–7 qualification, full-time NZ study, exclusions, application deadline, NZD 5,000 funds and employer-specific work conditions. No visa, employment or processing-time guarantee; automated detection is not legal interpretation."
+    },
+    {
+      "country": "New Zealand",
+      "name": "Immigration New Zealand — Student visa wait times",
+      "url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/student-visa-wait-times/",
+      "source_owner": "Immigration New Zealand",
+      "jurisdiction": "National — New Zealand",
+      "category": "Processing time statistics",
+      "source_type": "Official government immigration guidance",
+      "verification_mode": "Official INZ page checked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "Weekly updated recent processing statistics by provider type. Current snapshot on 14 Dec 2026: universities average 2 weeks / 80% within 4.5 weeks; polytechnics 4 / 10.5; PTEs 3 / 7; schools 1 / 2.5. Not an individual guarantee; INZ recommends applying 3 months ahead, especially South Asia. No visa, employment or processing-time guarantee; automated detection is not legal interpretation."
+    },
+    {
+      "country": "New Zealand",
+      "name": "Immigration New Zealand — Fees, decision times and where to apply",
+      "url": "https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/fees-processing-times-and-refunds/how-much-visa-applications-cost-and-when-to-pay/",
+      "source_owner": "Immigration New Zealand",
+      "jurisdiction": "National — New Zealand",
+      "category": "Visa fees and levies",
+      "source_type": "Official government immigration guidance",
+      "verification_mode": "Official INZ page checked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "Official fee and levy guidance; costs vary by citizenship and application location. Use the live Fees, decision times and where to apply tool on application date; fee not refunded if declined. No visa, employment or processing-time guarantee; automated detection is not legal interpretation."
+    },
+    {
+      "country": "New Zealand",
+      "name": "Immigration New Zealand — Offices outside New Zealand / Visa Application Centres",
+      "url": "https://www.immigration.govt.nz/contact-us/offices-outside-of-new-zealand-visa-application-centres/",
+      "source_owner": "Immigration New Zealand",
+      "jurisdiction": "National — New Zealand",
+      "category": "Sri Lanka application process",
+      "source_type": "Official government immigration guidance",
+      "verification_mode": "Official INZ page checked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "Official VAC directory for Colombo and appointment requirements for services requiring VAC attendance. Visa decisions remain with INZ; only attend or submit passport when instructed. No visa, employment or processing-time guarantee; automated detection is not legal interpretation."
     }
   ]
 }
