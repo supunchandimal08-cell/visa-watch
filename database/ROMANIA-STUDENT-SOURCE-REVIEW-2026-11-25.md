@@ -1,5 +1,5 @@
 # Romania — Student Immigration Source Review
-**Review date:** 25 November 2026  
+**Review date:** 14 December 2026  
 **Status:** Research draft — all dashboard rules remain **Pending human review**.  
 **Scope:** Non-EU/EEA applicants, including Sri Lankan nationals; full-time higher education and doctoral study.
 
@@ -51,3 +51,13 @@ IGI's 7 July 2026 information states that study-residence time is counted at hal
 11. European Commission — Student in Romania: https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-romania_en
 
 **Limitations:** The IGI English pages are not a substitute for the current Romanian-language law and local IGI instructions. Financial thresholds and visa fees can change. The IGI English pages contain inconsistent 4-hour/6-hour work wording; the current dedicated “Studies” page states 6 hours/day, but the discrepancy must be resolved with IGI before client advice.
+
+
+## Official-source recheck — 14 December 2026
+The current IGI “Studies” page was re-opened on 14 December 2026. It confirms that the residence-permit application must be made personally (or through the IGI online portal where available) at least 30 days before the visa/right of stay expires. For the first extension, the Letter of Acceptance is required; subsequent evidence includes full-time enrolment at an accredited or provisionally authorised institution, proof of means at least equal to the national gross minimum salary for at least six months, legal accommodation, medical certificate and fees. The same current page confirms the 6-hours-per-day part-time employment ceiling and a 9-month post-graduation extension for job search/employment or business formalities. This supports the 6-hour figure as the currently displayed dedicated IGI “Studies” rule; older IGI wording still needs written reconciliation before client-specific advice.
+
+**Important amount control:** Do not hard-code a RON amount for the Romanian funds test. It is linked to the national gross minimum salary in force at the relevant time, and the visa-stage and residence-stage evidence periods are distinct. Confirm the current salary amount and the mission's checklist at the date of filing.
+
+**Current source:** IGI — Studies, accessed 14 December 2026: https://igi.mai.gov.ro/en/studies/ . Study in Romania's government portal independently states 6 hours/day: https://www.studyinromania.gov.ro/working .
+
+**Status remains Research draft / Pending human review.** No visa outcome, job or settlement guarantee is implied.
