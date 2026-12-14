@@ -31,7 +31,7 @@ The 29 Schengen countries are 25 EU countries — Austria, Belgium, Bulgaria, Cr
 | Greece | Dedicated review exists; source objects were missing from dashboard register | Source metadata restored in this audit |
 | Hungary | Dedicated review exists; source objects were missing from dashboard register | Source metadata restored in this audit |
 | Iceland | Dedicated review exists; source objects were missing from dashboard register | Source metadata restored in this audit |
-| Italy | Official sources and dashboard rules exist; standalone review file not found in repository tree | Full dedicated review required |
+| Italy | Dedicated country review file and official sources exist | Refresh the dated country review and verify current application-year thresholds |
 | Latvia | Dedicated review exists; source objects were missing from dashboard register | Source metadata restored in this audit |
 | Liechtenstein | Dedicated review exists; source objects were missing from dashboard register | Source metadata restored in this audit |
 | Lithuania | Dedicated review exists; source objects were missing from dashboard register | Source metadata restored in this audit |
@@ -39,14 +39,14 @@ The 29 Schengen countries are 25 EU countries — Austria, Belgium, Bulgaria, Cr
 | Malta | Dedicated review exists; source objects were missing from dashboard register | Source metadata restored in this audit |
 | Netherlands | Dedicated review and dashboard records exist | Review exists |
 | Norway | Dedicated review and dashboard records exist | Review exists; non-EU Schengen state, national rules apply |
-| Poland | No dedicated country review or country-specific source-register group found | Research and add country record required |
+| Poland | Dedicated country review file and official source records exist | Continue date refresh and confirm New Delhi jurisdiction for Sri Lankan applicants |
 | Portugal | Dedicated review and dashboard records exist | Review exists |
 | Romania | No dedicated country review or country-specific source-register group found | Research and add country record required |
 | Slovakia | No dedicated country review or country-specific source-register group found | Research and add country record required |
 | Slovenia | No dedicated country review or country-specific source-register group found | Research and add country record required |
-| Spain | Dashboard sources/rules exist; standalone review file not found in repository tree | Full dedicated review required |
+| Spain | Dedicated country review file and official source records exist | Refresh national rules and confirm Sri Lanka/New Delhi filing procedure |
 | Sweden | Dedicated review and dashboard records exist | Review exists |
-| Switzerland | No dedicated country review or source-register group found | Research and add country record required; non-EU Schengen state |
+| Switzerland | Dedicated review added 14 Dec 2026; dashboard source records ch1–ch7 exist | Cantonal financial means and work authorisation must be checked for the exact canton; not a uniform national threshold |
 
 ## 5. High-risk audit checks required for every country
 1. Long-stay route and threshold: D visa, residence permit, direct residence application, or special route; exact 90-day / six-month distinction.
@@ -324,3 +324,9 @@ Official sources rechecked 14 December 2026:
 - https://education.ec.europa.eu/news/student-visas-in-europe-what-you-need-to-know
 
 The 29-country coverage table above remains a structural inventory, not proof that all 29 country rules have been fully researched or legally approved. In particular, Romania, Slovakia, Slovenia and Switzerland still require dedicated country review files in this repository audit. All country rules remain Pending human review.
+
+
+## 9. Switzerland standalone review added — 14 December 2026
+A dedicated Switzerland review file has now been added at `database/SWITZERLAND-STUDENT-SOURCE-REVIEW-2026-12-14.md`. It consolidates the Colombo 2026 Student Visa D checklist, national D visa / cantonal approval route, no universal nationwide financial figure, six-month/15-hour student work authorisation conditions, six-month graduate job-search possibility, and registration/insurance checks. All rules remain Pending human review.
+
+The earlier table is corrected where a standalone Poland, Italy and Spain review file is now present in the repository tree. The remaining missing dedicated Schengen country reviews identified by this repository audit are Romania, Slovakia and Slovenia. The audit scope is structural coverage, not legal approval.
