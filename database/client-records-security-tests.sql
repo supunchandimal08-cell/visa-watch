@@ -151,6 +151,31 @@ begin
     raise exception 'FAIL client audit function must store changed field names, not old/new values';
   end if;
 
+  -- Assert the named client and checklist access policies are present with
+  -- the expected commands. A generic policy count alone can hide a missing rule.
+  if not exists(select 1 from pg_policies where schemaname='public' and tablename='team_members'
+      and policyname='Members can read own membership or admins all' and cmd='SELECT')
+     or not exists(select 1 from pg_policies where schemaname='public' and tablename='team_members'
+      and policyname='Admins manage team membership' and cmd='ALL')
+     or not exists(select 1 from pg_policies where schemaname='public' and tablename='client_records'
+      and policyname='Active team read assigned or created cases' and cmd='SELECT')
+     or not exists(select 1 from pg_policies where schemaname='public' and tablename='client_records'
+      and policyname='Active counsellors create own cases' and cmd='INSERT')
+     or not exists(select 1 from pg_policies where schemaname='public' and tablename='client_records'
+      and policyname='Assigned counsellor creator or admin update cases' and cmd='UPDATE')
+     or not exists(select 1 from pg_policies where schemaname='public' and tablename='client_records'
+      and policyname='Only admins delete cases' and cmd='DELETE')
+     or not exists(select 1 from pg_policies where schemaname='public' and tablename='client_checklist_items'
+      and policyname='Team read checklist for accessible cases' and cmd='SELECT')
+     or not exists(select 1 from pg_policies where schemaname='public' and tablename='client_checklist_items'
+      and policyname='Team add checklist for accessible cases' and cmd='INSERT')
+     or not exists(select 1 from pg_policies where schemaname='public' and tablename='client_checklist_items'
+      and policyname='Team update checklist for accessible cases' and cmd='UPDATE')
+     or not exists(select 1 from pg_policies where schemaname='public' and tablename='client_checklist_items'
+      and policyname='Only admins delete checklist items' and cmd='DELETE') then
+    raise exception 'FAIL one or more expected team, client-record or checklist RLS policies are missing';
+  end if;
+
   raise notice 'PASS: RLS, grants, audit restrictions, policies and integrity triggers configured.';
 end $$;
 
