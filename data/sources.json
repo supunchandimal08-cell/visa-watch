@@ -22,7 +22,7 @@
       "category": "Study permit eligibility",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; manual legal review required",
-      "last_verified": "2026-12-12"
+      "last_verified": "2026-12-14"
     },
     {
       "country": "Australia",
@@ -111,25 +111,25 @@
       "country": "Canada",
       "name": "IRCC — Work off campus as an international student",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html",
-      "note": "Official IRCC guidance on eligibility and off-campus work-hour limits. Automated monitoring checks page availability/text only; counsellor must verify current study-permit conditions and term/scheduled-break status.",
+      "note": "Official IRCC work-off-campus guidance rechecked 14 Dec 2026. Eligible students may work up to 24 hours/week during regular academic sessions and unlimited hours during scheduled breaks. Verify full-time DLI enrolment (with limited final-semester exception), qualifying programme of at least six months leading to degree/diploma/certificate, studies started, valid study permit work condition and SIN. ESL/FSL-only, general-interest, prerequisite-only, authorised leave and not-currently-studying school-transfer situations are not covered by this authorisation. Check exact permit conditions; no job guarantee. Detection is not legal interpretation.",
       "source_owner": "Immigration, Refugees and Citizenship Canada (IRCC)",
       "jurisdiction": "Federal — Canada",
       "category": "Study permit work rights",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; verify current permit conditions and term/scheduled-break status",
-      "last_verified": "2026-12-12"
+      "last_verified": "2026-12-14"
     },
     {
       "country": "Canada",
       "name": "IRCC — Proof of financial support for study permit",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
-      "note": "Official IRCC financial-support guidance reviewed 12 Dec 2026. For study permit applications made on or after 1 Sep 2026, the published annual living-expense amount for one applicant outside Quebec is CAD 23,448; this excludes tuition and transportation. Add first-year tuition and travel, account for accompanying family members and Quebec's separate rules, and explain the source and availability of funds. For programmes longer than one year, also explain how the full duration will be funded. IRCC expressly requires funds without relying on work in Canada. Recheck amount against application date and family size; detection is not legal interpretation.",
+      "note": "Official IRCC financial-support page rechecked 14 Dec 2026. For applications on or after 1 Sep 2026, annual living funds outside Quebec are CAD 23,448 for one applicant; CAD 29,192 for two; CAD 35,888 for three; CAD 43,572 for four; CAD 49,419 for five; CAD 55,736 for six; CAD 62,054 for seven; +CAD 6,318 per additional person. Excludes tuition and transportation. Applicant must show first-year funds and plan for full programme if longer than one year; funds must be available without relying on Canadian work. Quebec uses separate provincial requirements. Verify family size, application date, source/access and local instructions. Detection is not legal interpretation.",
       "source_owner": "Immigration, Refugees and Citizenship Canada (IRCC)",
       "jurisdiction": "Federal — Canada",
       "category": "Study permit financial evidence",
       "source_type": "Official government guidance",
       "verification_mode": "Official page reviewed; manually recheck application-date, family-size and Quebec rules",
-      "last_verified": "2026-12-12"
+      "last_verified": "2026-12-14"
     },
     {
       "country": "New Zealand",
@@ -1451,6 +1451,54 @@
       "verification_mode": "Manual review; distinguish published amendments from effective dates",
       "last_verified": "2026-12-14",
       "note": "Checked 14 Dec 2026. APP ST1 is scheduled to take effect on 31 Dec 2026 and changes the Erasmus+ Student-route age/school scope; do not apply before commencement. APP V1 took effect 10 Dec 2026 but belongs to Appendix V: Visitor, not Appendix Student. Recheck the live Appendix Student after 31 Dec 2026. Detection is not legal interpretation."
+    },
+    {
+      "country": "Canada",
+      "name": "IRCC Designated Learning Institutions list — including PAL/TAL-exempt graduate programmes",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html",
+      "source_owner": "Immigration, Refugees and Citizenship Canada (IRCC)",
+      "jurisdiction": "Federal — Canada",
+      "category": "Study permit — DLI and programme eligibility",
+      "source_type": "Official government guidance",
+      "verification_mode": "Official page rechecked 14 Dec 2026; case-specific/manual rule review required",
+      "last_verified": "2026-12-14",
+      "note": "Official IRCC source rechecked 14 Dec 2026. Check exact applicant circumstances, programme, institution, application date and current permit conditions. This source is not a guarantee of study permit approval, work eligibility or PGWP. Detection is not legal interpretation."
+    },
+    {
+      "country": "Canada",
+      "name": "IRCC 2026 provincial and territorial allocations / PAL-TAL exemptions",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2026-provincial-territorial-allocations-under-international-student-cap.html",
+      "source_owner": "Immigration, Refugees and Citizenship Canada (IRCC)",
+      "jurisdiction": "Federal — Canada",
+      "category": "Study permit — PAL/TAL exemptions",
+      "source_type": "Official government guidance",
+      "verification_mode": "Official page rechecked 14 Dec 2026; case-specific/manual rule review required",
+      "last_verified": "2026-12-14",
+      "note": "Official IRCC source rechecked 14 Dec 2026. Check exact applicant circumstances, programme, institution, application date and current permit conditions. This source is not a guarantee of study permit approval, work eligibility or PGWP. Detection is not legal interpretation."
+    },
+    {
+      "country": "Canada",
+      "name": "IRCC co-op work permit changes for post-secondary students",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/simplifying-co-op-work-permit-requirement-post-secondary-international-students.html",
+      "source_owner": "Immigration, Refugees and Citizenship Canada (IRCC)",
+      "jurisdiction": "Federal — Canada",
+      "category": "Student work placement — co-op permit exemption",
+      "source_type": "Official government guidance",
+      "verification_mode": "Official page rechecked 14 Dec 2026; case-specific/manual rule review required",
+      "last_verified": "2026-12-14",
+      "note": "Official IRCC source rechecked 14 Dec 2026. Check exact applicant circumstances, programme, institution, application date and current permit conditions. This source is not a guarantee of study permit approval, work eligibility or PGWP. Detection is not legal interpretation."
+    },
+    {
+      "country": "Canada",
+      "name": "IRCC Post-Graduation Work Permit eligibility",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html",
+      "source_owner": "Immigration, Refugees and Citizenship Canada (IRCC)",
+      "jurisdiction": "Federal — Canada",
+      "category": "Post-graduation work permit eligibility",
+      "source_type": "Official government guidance",
+      "verification_mode": "Official page rechecked 14 Dec 2026; case-specific/manual rule review required",
+      "last_verified": "2026-12-14",
+      "note": "Official IRCC source rechecked 14 Dec 2026. Check exact applicant circumstances, programme, institution, application date and current permit conditions. This source is not a guarantee of study permit approval, work eligibility or PGWP. Detection is not legal interpretation."
     }
   ]
 }
