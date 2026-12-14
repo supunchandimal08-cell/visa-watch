@@ -551,8 +551,8 @@
       "jurisdiction": "National — Croatia",
       "category": "Student temporary stay",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10"
+      "verification_mode": "Official Croatian MFA, MUP and Narodne novine rechecked 14 Dec 2026; manual case review required",
+      "last_verified": "2026-12-14"
     },
     {
       "country": "Greece",
@@ -1728,6 +1728,54 @@
       "source_type": "Official Embassy notice",
       "note": "The Dec 9 2026 repeat registration for Jan–Mar 2027 is closed. For the future 2027 registration calendar, use the current live Embassy study appointment page (source entry above): next 8 Mar 2027 11:00–17:00 India time for Apr–May, followed by 3 May, 7 Jun, 7 Jul, 2 Aug and 6 Sep. The Embassy's live page is controlling.",
       "verification_mode": "Official notice checked 14 Dec 2026; expired notice retained for audit history only",
+      "last_verified": "2026-12-14"
+    },
+    {
+      "country": "Croatia",
+      "name": "Croatian MFA — Current long-stay D visa procedure and fee",
+      "url": "https://mvep.gov.hr/consular-information-259678/visas-264601/issuance-procedure-264602/applying-for-long-stay-visa-d-and-supporting-documents-264607/264607?big=1",
+      "source_owner": "Ministry of Foreign and European Affairs of Croatia",
+      "jurisdiction": "National D visa — visa-required third-country nationals",
+      "category": "D visa entry and supporting documents",
+      "source_type": "Official MFA guidance",
+      "note": "Rechecked 14 Dec 2026: D visa follows approved temporary stay (or specific statutory exception); up to six-month validity, approved stay up to 30 days; in-person/fingerprints; 30-day Schengen insurance min EUR 30,000; transport evidence; EUR 93 fee; register with police within 30 days from visa validity start. VFS fee extra.",
+      "verification_mode": "Official Croatian MFA page rechecked 14 Dec 2026; confirm exact local submission channel and current fee",
+      "last_verified": "2026-12-14"
+    },
+    {
+      "country": "Croatia",
+      "name": "Croatian MFA — Embassy of Croatia in New Delhi covering Sri Lanka",
+      "url": "https://mvep.gov.hr/embassies-and-consulates/embassies-of-the-republic-of-croatia-in-the-world/244601?country=130",
+      "source_owner": "Ministry of Foreign and European Affairs of Croatia",
+      "jurisdiction": "Sri Lanka consular coverage",
+      "category": "Diplomatic jurisdiction",
+      "source_type": "Official MFA directory",
+      "note": "14 Dec 2026: New Delhi Embassy covers Sri Lanka; Colombo honorary consulate also listed. Confirm visa category-specific D application procedure with Consular Section.",
+      "verification_mode": "Official MFA directory checked 14 Dec 2026",
+      "last_verified": "2026-12-14"
+    },
+    {
+      "country": "Croatia",
+      "name": "Narodne novine — Aliens Act amendment NN 55/2026",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_05_55_692.html",
+      "source_owner": "Narodne novine — Official Gazette of the Republic of Croatia",
+      "jurisdiction": "Croatian national immigration law",
+      "category": "Student work rights / Aliens Act Article 89",
+      "source_type": "Official legislation",
+      "note": "Article 16 amended Article 89: university-study temporary-stay holders may work as employees, self-employed or student workers up to 25 hours/week, except internship integral to study. Effective 4 June 2026. Older MUP/EU portal 20-hour text is superseded.",
+      "verification_mode": "Official Gazette text checked 14 Dec 2026",
+      "last_verified": "2026-12-14"
+    },
+    {
+      "country": "Croatia",
+      "name": "VFS Global — Croatian Student Checklist 2026",
+      "url": "https://visa.vfsglobal.com/one-pager/croatia/india/english/pdf/student-checklist-2026.pdf",
+      "source_owner": "VFS Global / Croatian Embassy New Delhi application channel",
+      "jurisdiction": "Student visa checklist — confirm Sri Lankan applicant applicability",
+      "category": "Student application supporting evidence",
+      "source_type": "Embassy-linked VAC checklist",
+      "note": "Checklist requests accommodation, PCC legalisation/apostille as applicable, Schengen insurance min EUR 30,000, return travel reservation, 3 months bank statements, 3 years ITRs, and sponsor affidavit/relationship proof. Embassy may request more; confirm correct checklist and filing route for Sri Lankan D applicants.",
+      "verification_mode": "2026 checklist rechecked 14 Dec 2026; applicability to Sri Lankan D applications requires Embassy confirmation",
       "last_verified": "2026-12-14"
     }
   ]
