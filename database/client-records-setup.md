@@ -44,7 +44,8 @@ These policies are a starting point and must be tested in the actual project. Th
 9. Add each authorised counsellor as `role = 'counsellor'`. Deactivate access promptly when staff leave or change roles.
 10. Run `client-records-security-tests.sql` in the Supabase SQL Editor as a project administrator after all four schema/hardening SQL files above. A PASS checks database configuration only; it does not prove row-level isolation between real Auth sessions.
 11. Test with at least: an admin account, two counsellors assigned different cases, and a signed-out/incognito browser. Confirm the signed-out user sees no client data; counsellor A cannot read counsellor B's unassigned case; counsellors cannot manage members or delete cases; only admins can read audit entries.
-12. Arrange and test backups and restoration, account recovery, MFA, session expiry, incident response, retention/deletion, and periodic access reviews before launch.
+12. In the Supabase project, enforce SSL for database connections and configure network restrictions where compatible with the company hosting model. Review Database Security Advisor findings and resolve or document each item. Enable email confirmation, use a company-controlled SMTP sender, set short OTP/link expiry (one hour or less where suitable), require MFA for project administrators and staff where supported, and review Auth rate limits and recovery settings.
+13. Arrange and test backups and restoration, account recovery, MFA, session expiry, incident response, retention/deletion, and periodic access reviews before launch.
 
 ## Data minimisation rules
 
