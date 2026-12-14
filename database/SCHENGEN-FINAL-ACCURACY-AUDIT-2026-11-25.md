@@ -472,3 +472,18 @@ Updated review: `database/GREECE-STUDENT-SOURCE-REVIEW-2026-11-25.md`.
 Official sources: https://www.mfa.gr/media/2026/05/%CE%9D-5275.2026-%CE%9D%CE%9F%CE%9C%CE%99%CE%9C%CE%97-%CE%9C%CE%95%CE%A4%CE%91%CE%9D%CE%91%CE%A3%CE%A3%CE%97-1.pdf ; https://apdattikis.gov.gr/en/documents/ ; https://www.mfa.gr/missionsabroad/en/india-en/visas ; https://lk-gr.gvcworld.eu/en/visa-info-long-term-national-d-visa ; https://www.mfa.gr/en/bilateral-relations/sri-lanka/ .
 
 **Status: Pending human review.**
+
+
+## 20. Iceland student residence and Sri Lanka entry-visa route — rechecked 14 December 2026
+Official Directorate of Immigration guidance remains current for the 2026 amended framework:
+- Maintenance funds: ISK259,951/month individual; ISK415,922/month married couple; +ISK129,976/month per additional adult family member. The revised individual/couple amounts apply to applications received from 18 May 2026. Student applicants must demonstrate independent funds for the entire permit period; third-party support is generally not accepted except a legally resident marital spouse supporting both. Cash, real estate and uncertain investment income are not accepted.
+- Student application: 18+; 30 ECTS per semester for full-time university study; original paper application and supporting documents sent to Directorate of Immigration. Receipt deadline 1 May for fall and 1 October for spring. Processing fee ISK70,000, non-refundable, by bank transfer.
+- Insurance: valid in Iceland for at least three months from domicile registration; minimum cover ISK2,000,000. National health insurance generally starts after three months of registered domicile.
+- Renewal: up to one year at a time; every renewal requires at least 75% of a full-time course load during academic year.
+- Work: valid permit holders may work as employees up to 60% of full-time across all employers; full-time during scheduled academic breaks; no self-employment. First-time applicants cannot work until permit issued; report employment at renewal. Do not invent weekly hour conversion.
+- Post-study: eligible Bachelor's/Master's/Doctoral graduates of Icelandic universities may renew student permit up to 18 months to seek specialist employment. Doctoral graduates may qualify for a separate 12-month specialist job-seeking permit.
+- Sri Lanka: official entry visa list routes Colombo through Royal Norwegian Embassy / VFS Global. MFA sends entry D-visa request after student residence approval. Do not confuse this with short-stay Schengen C-visa filing.
+
+Official sources: https://island.is/en/residence-permit-students/requirements ; https://island.is/en/residence-permit-students ; https://island.is/en/residence-permit-students/residence-rights ; https://island.is/en/o/directorate-of-immigration/news/new-residence-and-work-permit-rules-take-effect ; https://island.is/en/o/directorate-of-immigration/news/student-residence-permits-work-permits-no-longer-required ; https://island.is/en/embassies-issuing-entry-visas .
+
+**Status: Pending human review.** Confirm current bank transfer instructions, Norwegian Embassy/VFS D-visa appointment/fees, Sri Lankan PCC legalisation, insurance and course eligibility for each applicant.
