@@ -1439,6 +1439,18 @@
       "verification_mode": "Manual check of live AVATS payment availability required",
       "last_verified": "2026-12-12",
       "note": "Official November 2026 country-coverage PDF includes Sri Lanka among countries whose residents can pay Irish visa fees online as part of AVATS. This confirms payment availability only; it does not determine where physical documents/passport must be submitted. Follow the individual AVATS summary and current NDVO/Consulate instructions."
+    },
+    {
+      "country": "UK",
+      "name": "Home Office — Statement of Changes to the Immigration Rules HC 791 (10 December 2026)",
+      "url": "https://www.gov.uk/government/publications/statement-of-changes-in-immigration-rules-hc-791-10-december-2026",
+      "source_owner": "UK Home Office / UK Visas and Immigration",
+      "jurisdiction": "National — United Kingdom",
+      "category": "Statement of Changes — future Student route amendment",
+      "source_type": "Official Statement of Changes to Immigration Rules",
+      "verification_mode": "Manual review; distinguish published amendments from effective dates",
+      "last_verified": "2026-12-14",
+      "note": "Checked 14 Dec 2026. APP ST1 is scheduled to take effect on 31 Dec 2026 and changes the Erasmus+ Student-route age/school scope; do not apply before commencement. APP V1 took effect 10 Dec 2026 but belongs to Appendix V: Visitor, not Appendix Student. Recheck the live Appendix Student after 31 Dec 2026. Detection is not legal interpretation."
     }
   ]
 }
