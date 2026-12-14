@@ -49,3 +49,35 @@ The MOS page lists PLN 340 stamp duty for the study temporary residence permit. 
 5. Study.gov.pl — Visa application and temporary residence overview: https://study.gov.pl/visa-application
 
 **Limitations:** The MOS portal itself notes that its information is not a source of law and may contain automated translation. Financial amounts, fee schedules, application channels and consular operations must be rechecked against current legislation and competent authority instructions before client advice.
+
+
+## Official-source recheck — 14 December 2026
+
+### Sri Lankan national D-study visa jurisdiction — confirmed
+The live Embassy of Poland in India D-Type national visa — study page explicitly lists Sri Lanka among the countries whose applicants are handled by the Embassy in New Delhi (not the Mumbai consular district). It directs study applicants to register through e-Konsulat, attend personally at the designated Visa Application Centre and submit the study checklist. The page lists appointment allocation for New Delhi on Monday, Tuesday and Wednesday at 10:00, but this is operational information and may change. Check the live e-Konsulat/VFS flow, VAC address and available appointment before booking. Do not tell applicants to lodge their long-stay study D visa at the Embassy of Switzerland in Colombo: that Colombo representation is stated for Polish Schengen C visas, not the national D-study visa.
+
+### Study D visa checklist and processing
+The New Delhi mission currently links a study checklist dated 14 May 2026. The mission states national visa decisions are normally issued/refused within 15 days, extendable to 30 days in justified cases; this is not a guaranteed service standard and may be affected by additional checks. Applicants should use the exact current checklist and not assume Indian-document apostille requirements apply to Sri Lankan academic records. Verify Sri Lankan education-document legalisation/translation requirements directly with the Embassy before filing.
+
+### Funds — distinguish visa checklist from residence-permit assessment
+The current MOS/Office for Foreigners study permit guidance continues to state that after deducting actual accommodation costs the monthly amount must exceed PLN 1,010 for a single student, or PLN 823 for the student and each dependant. The published return-travel amount for applicants from countries outside the specified neighbouring/European groups is PLN 2,500; Sri Lanka falls in this band. Actual housing costs are additional, and tuition must be covered separately. The New Delhi 14 May 2026 D-study checklist is the controlling mission-specific document for the initial visa; do not assume a later residence-permit calculation alone fully describes every D-visa evidence requirement. Do not include expected part-time wages as initial proof of funds.
+
+### Work and post-study route — scope matters
+The official Study.gov.pl guidance confirms non-EU students enrolled in full-time studies and holding a Polish national study visa or study temporary residence permit may work without a separate work permit. Part-time studies or another residence basis may differ. Eligible graduates of full-time Polish higher education may apply once for a nine-month temporary residence permit to seek work or prepare a business. This graduate permit is not automatic, not renewable as a graduate permit and does not guarantee employment; a valid basis to stay must be maintained.
+
+### Temporary residence application — MOS electronic system
+From 27 April 2026, study-purpose temporary residence applications are filed electronically through MOS. The university must complete and electronically sign its annex; the applicant must electronically sign and submit the application and retain the UPO. The authority may still require in-person passport presentation and fingerprints. This digital process is for the in-country study residence permit and must not be confused with the initial D visa registration/submission process through e-Konsulat and the VAC.
+
+### Current statutory fees / budget caution
+Study.gov.pl currently lists PLN 340 stamp duty for a study temporary residence permit and a separate residence-card fee of PLN 100 (with a possible PLN 50 reduced fee for eligible students). These are residence-permit fees, not the national D-visa fee or VFS service fee. Confirm the current consular fee schedule and VAC service charge at filing. The official Study.gov.pl cost guide says student living costs may start around PLN 1,500/month and vary significantly by city and accommodation; this is a budgeting guide, not the statutory minimum.
+
+### Official sources rechecked 14 December 2026
+1. Embassy of Poland in India — D-Type national visa, study (Sri Lanka jurisdiction, appointment and checklist): https://www.gov.pl/web/india/d-type-national-visa---study2
+2. Embassy of Poland in India — general visa jurisdiction and C/D distinction: https://www.gov.pl/web/india/visas---general-information
+3. Office for Foreigners / MOS — study temporary residence and financial means: https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies/
+4. Study.gov.pl — visa application and MOS electronic residence application from 27 April 2026: https://study.gov.pl/visa-application
+5. Study.gov.pl — work during studies and graduate route: https://study.gov.pl/work-and-internships
+6. Study.gov.pl — cost of living: https://study.gov.pl/cost-living-poland
+7. Embassy of Poland in India — appointment registration and warning against intermediaries: https://www.gov.pl/web/india/notice-on-visa-procedure-and-appointment-registration-system2
+
+**Status remains Research draft / Pending human review.** Confirm the current D-study checklist, e-Konsulat/VAC appointment, insurance wording, tuition and funds evidence, legalisation/translation requirements and fees for each applicant. The MOS information portal itself warns that its content is informational and not a source of law. No work, residence or visa outcome is guaranteed.
