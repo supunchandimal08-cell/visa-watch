@@ -28,13 +28,13 @@
       "country": "Australia",
       "name": "Department of Home Affairs — Student visa subclass 500",
       "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
-      "note": "Official Home Affairs Student visa page reviewed 12 Dec 2026. Verify exact CRICOS provider/course/campus and valid CoE for every intended course; assess Genuine Student responses and the applicant's academic history, course rationale, circumstances, employment and immigration history. Use the personalised Home Affairs Document Checklist Tool based on passport country and provider; financial/English evidence depends on the checklist and may still be requested. Published 12-month living costs: AUD 29,710 student, AUD 10,394 partner, AUD 4,449 child; add first 12 months tuition (or pro rata), travel and applicable school costs. Evidence must show genuine access and source of funds; an unsupported one-day balance may be insufficient. Maintain OSHC unless exempt. Most students may work up to 48 hours per fortnight while course is in session; master's by research and doctoral students and their family members have no work-hour limit after the course starts. Always verify individual visa grant/VEVO conditions. From 28 Nov 2026 a new AUD 1,500 onshore application charge applies to certain Student visa applications lodged in Australia, in addition to the base VAC; exemptions apply. Do not apply this onshore charge to offshore applications. No job, visa, processing time or post-study outcome guarantees. Automated detection is not legal interpretation.",
+      "note": "Official Home Affairs subclass 500 page rechecked 14 Dec 2026. Verify current CoE, CRICOS provider/course/campus, OSHC or exemption, Genuine Student requirement and applicant-specific Document Checklist Tool. Published 12-month living costs: AUD 29,710 student, AUD 10,394 partner, AUD 4,449 dependent child; school-age dependant schooling costs currently AUD 13,502/year. Add travel and first 12 months tuition/pro-rata. Parent/partner annual-income alternative currently AUD 87,856 without accompanying family or AUD 102,500 with family; confirm acceptable official government income evidence. Main applicant base VAC starts AUD 2,500. Separate AUD 1,500 onshore charge from 28 Nov 2026 applies only to certain onshore applications and has exemptions; do not apply to offshore applicants. General work cap 48 hours per fortnight while course in session; check research/doctoral and mandatory placement exceptions, visa grant and VEVO. Home Affairs may request evidence even if checklist does not require upload. Fees and thresholds must be rechecked on lodgement date. Detection is not legal interpretation.",
       "source_owner": "Australian Department of Home Affairs",
       "jurisdiction": "Federal — Australia",
       "category": "Student visa subclass 500 — eligibility and evidence",
       "source_type": "Official government guidance",
       "verification_mode": "Official page reviewed; manual case-specific checklist, charge and visa-condition review required",
-      "last_verified": "2026-12-12"
+      "last_verified": "2026-12-14"
     },
     {
       "country": "New Zealand",
@@ -99,13 +99,13 @@
       "country": "Australia",
       "name": "Department of Home Affairs — Student visa work condition 8105",
       "url": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?cno=8105",
-      "note": "Official condition 8105 source for student visa work limits. Automated check detects page availability only; counsellor must verify current legal instrument, individual visa grant/VEVO conditions and exemptions. Detection is not legal interpretation.",
+      "note": "Official condition 8105 page rechecked 14 Dec 2026. General limit: no more than 48 hours per fortnight while course is in session; generally cannot work before course starts. Unlimited work may apply during scheduled breaks. A student in a master's by research or doctoral degree may work over the cap only after the course has started. Mandatory work placement is excluded only when it is a compulsory component specified in the CRICOS course registration, and only for the registered required period. Check individual grant notice and VEVO; family-member work rights differ. Detection is not legal interpretation.",
       "source_owner": "Australian Department of Home Affairs",
       "jurisdiction": "Federal — Australia",
       "category": "Student visa condition 8105 — work limitation",
       "source_type": "Official government visa-condition guidance",
       "verification_mode": "Availability-only automated check; verify current law and individual VEVO/grant conditions",
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-14"
     },
     {
       "country": "Canada",
@@ -1024,13 +1024,13 @@
       "country": "Australia",
       "name": "Migration Amendment (Onshore Application Charge and Other Measures) Regulations 2026 — student visa charge",
       "url": "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/epub/OEBPS/document_1/document_1.html",
-      "note": "Official legislative instrument and Home Affairs Student visa page reviewed 12 Dec 2026. From 28 Nov 2026 an additional AUD 1,500 onshore application charge applies per eligible applicant to certain Student subclass 500 applications made in Australia, in addition to the ordinary Visa Application Charge. Home Affairs currently lists no onshore charge for Student visa applications lodged in Australia by Pacific Island or ASEAN citizens; applicants who meet an exemption to apply onshore and are enrolled in ELICOS or a Non-Award course; and applicants not required to pay a VAC. Nil-VAC groups include specified Commonwealth-funded scholarship holders, DFAT/Defence-supported students and family, secondary exchange students, qualifying replacement applications after provider default, and family members of postgraduate research students. Standard main applicant starting total is AUD 4,000 before other charges when the AUD 2,500 base charge and AUD 1,500 onshore charge both apply. Charge is per eligible applicant in a combined application. Confirm current official rules and individual eligibility; do not assume exemptions or apply this charge to offshore applications.",
+      "note": "Federal Register instrument F2026L01607 and Home Affairs subclass 500 page rechecked 14 Dec 2026. A separate AUD 1,500 onshore application charge commenced 28 Nov 2026 for certain Student subclass 500 applications lodged in Australia, in addition to the base Visa Application Charge. Exemptions include specified Pacific Island/ASEAN citizens, eligible ELICOS/Non-Award applicants who meet onshore eligibility, and other nil-VAC categories listed by Home Affairs. Do not apply this onshore charge to offshore Sri Lankan applications. Check exact applicant, combined family members, exemption and live fee estimator at lodgement. Manual legal review required; detection is not legal interpretation.",
       "source_owner": "Australian Government — Federal Register of Legislation",
       "jurisdiction": "Federal — Australia",
       "category": "Student visa subclass 500 — onshore application charge",
       "source_type": "Official legislative instrument",
       "verification_mode": "Manual legal review required; automated monitoring does not interpret legislation",
-      "last_verified": "2026-12-12"
+      "last_verified": "2026-12-14"
     },
     {
       "country": "USA",
@@ -1499,6 +1499,90 @@
       "verification_mode": "Official page rechecked 14 Dec 2026; case-specific/manual rule review required",
       "last_verified": "2026-12-14",
       "note": "Official IRCC source rechecked 14 Dec 2026. Check exact applicant circumstances, programme, institution, application date and current permit conditions. This source is not a guarantee of study permit approval, work eligibility or PGWP. Detection is not legal interpretation."
+    },
+    {
+      "country": "Australia",
+      "name": "Home Affairs — Genuine Student requirement",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500/genuine-student-requirement",
+      "source_owner": "Australian Department of Home Affairs",
+      "jurisdiction": "Federal — Australia",
+      "category": "Genuine Student criterion",
+      "source_type": "Official government guidance",
+      "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation."
+    },
+    {
+      "country": "Australia",
+      "name": "Home Affairs — Student visa Document Checklist Tool",
+      "url": "https://immi.homeaffairs.gov.au/visas/web-evidentiary-tool",
+      "source_owner": "Australian Department of Home Affairs",
+      "jurisdiction": "Federal — Australia",
+      "category": "Applicant-specific financial and English evidence",
+      "source_type": "Official government guidance",
+      "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation."
+    },
+    {
+      "country": "Australia",
+      "name": "Australian Government — CRICOS registration",
+      "url": "https://www.education.gov.au/esos-framework/registration-cricos",
+      "source_owner": "Australian Government — Department of Education",
+      "jurisdiction": "Federal — Australia",
+      "category": "Provider and course registration",
+      "source_type": "Official government guidance",
+      "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation."
+    },
+    {
+      "country": "Australia",
+      "name": "Home Affairs — Student visa application rule changes (subclass 500/590)",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-student-visa-application-rules-500-590",
+      "source_owner": "Australian Department of Home Affairs",
+      "jurisdiction": "Federal — Australia",
+      "category": "Application location and family-member rule changes",
+      "source_type": "Official government guidance",
+      "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation."
+    },
+    {
+      "country": "Australia",
+      "name": "Home Affairs — Visa fees and charges",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges",
+      "source_owner": "Australian Department of Home Affairs",
+      "jurisdiction": "Federal — Australia",
+      "category": "Current Visa Application Charge and fee estimator",
+      "source_type": "Official government guidance",
+      "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation."
+    },
+    {
+      "country": "Australia",
+      "name": "Home Affairs — Temporary Graduate visa 485, Post-Higher Education Work stream",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work",
+      "source_owner": "Australian Department of Home Affairs",
+      "jurisdiction": "Federal — Australia",
+      "category": "Post-study work pathway",
+      "source_type": "Official government guidance",
+      "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation."
+    },
+    {
+      "country": "Australia",
+      "name": "Study Australia — Student visa subclass 500 guide",
+      "url": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500",
+      "source_owner": "Australian Department of Home Affairs",
+      "jurisdiction": "Federal — Australia",
+      "category": "Official practical student visa guidance",
+      "source_type": "Official government guidance",
+      "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
+      "last_verified": "2026-12-14",
+      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation."
     }
   ]
 }
