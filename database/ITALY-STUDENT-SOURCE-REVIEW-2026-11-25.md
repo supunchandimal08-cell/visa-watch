@@ -83,3 +83,32 @@ Distinguish two separate routes:
 8. European Commission — Student in Italy (general procedure): https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-italy_en
 
 **Important limitations:** Checked 25 November 2026. Fees, appointment slots, financial thresholds, checklist versions, local residence-permit practice and legal requirements can change. Verify the live official instructions immediately before counselling or filing. VisaWatch detects source changes; it does not interpret law or approve an application.
+
+
+## Official-source recheck — 14 December 2026
+
+### 2026/27 and 2027/28 intake deadlines — urgent timing check
+The current Universitaly national procedures for academic years 2026/27 and 2027/28 set the final visa-application submission date for ordinary degree courses (Laurea, Laurea Magistrale and first-/second-level AFAM diploma routes, including single-cycle courses) as **30 November 2026 for 2026/27** and **31 October 2027 for 2027/28**. As this review is dated 14 December 2026, the 2026/27 national deadline has passed. Do not advise a new ordinary degree applicant that a visa can still be lodged for 2026/27 without written confirmation from the university and competent Embassy that a valid extension or applicable exception exists. For other course categories (including university Masters, PhD, Erasmus, single courses and foundation courses), the national procedure says there is no single fixed national deadline, but the visa application cannot be later than the start of teaching activities; institution-specific earlier deadlines may apply. The competent institution's published course deadline and the Embassy's ability to process the application must be checked.
+
+### Funds — reconcile a wording discrepancy
+MAECI's current Study in Italy FAQ states that for university-enrolment study visas in academic years 2026/27 and 2027/28, the minimum means are **EUR 10,179.85 for the first year**, plus return-ticket costs; where the course lasts multiple years, the FAQ says proof for the first year is sufficient at the visa stage. The Embassy Colombo Study Visa Checklist Version 3/2026 also quotes EUR 10,179.85/year but asks for evidence of funds and traceability for the entire study period. Because the Embassy checklist's wording is more extensive than the MAECI FAQ, counsellors must not promise that first-year funds alone will always satisfy Colombo. Ask the Embassy/University for written case-specific clarification and document the full course funding plan, scholarships, sponsor income and traceability.
+
+### Sri Lanka submission, fees and processing
+The Embassy Colombo's current checklist is Version 3/2026 dated 3 September 2026 and says processing may take up to three months, not expedited. Appointment must be booked directly by the applicant through the VFS portal; the Embassy says not to use intermediaries or select a false category. VFS Colombo currently lists the Type D Student Long Term visa fee as **LKR 18,200** and a Colombo submission service charge of **LKR 6,370**. Fees are non-refundable and may change; recheck at appointment/payment. VFS Colombo is at 675 Dr Danister De Silva Mawatha, Colombo 05.
+
+### Route and arrival formalities
+For non-EU applicants resident abroad seeking Italian university enrolment, Universitaly is the official pre-enrolment portal. University validation supports the visa application but is not a visa approval or guarantee of an appointment. For stays over three months, non-EU students must apply for the residence permit within **8 working days** after arrival; the Study in Italy portal describes the postal KIT route and renewal at least 60 days before expiry. Confirm local Questura instructions and exact costs at filing.
+
+### Work and conversion
+MAECI confirms a study residence permit allows subordinate part-time work up to **20 hours/week and 1,040 hours/year**. MAECI says a still-valid study permit can be converted to work with the required work contract and Sportello Unico process. The Government Integration Portal explains that the Cutro reform removed the annual quota requirement for qualifying conversions, but eligibility and procedure remain conditional. No job or conversion is guaranteed.
+
+### Official sources rechecked 14 December 2026
+1. Universitaly — 2026/27 and 2027/28 international student procedures and visa deadlines: https://www.universitaly.it/it/studenti-stranieri
+2. MAECI — Study in Italy FAQ (funds, Universitaly, eight-working-day residence application, 20-hour/1,040-hour work cap): https://www.esteri.it/en/ministero/sportello_info/domandefrequenti/studiare-in-italia/
+3. Embassy of Italy in Colombo — Study Visa Checklist Version 3/2026: https://ambcolombo.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/moduli-richiesta-visti/study-visa-checklist/
+4. Embassy of Italy in Colombo — Where to apply and direct VFS appointment: https://ambcolombo.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/
+5. VFS Global Italy Sri Lanka — live visa fees and Colombo service charge: https://visa.vfsglobal.com/one-pager/italy/srilanka/english/
+6. Study in Italy — residence permit within 8 working days and renewal: https://studyinitaly.esteri.it/Static/InformazioniSoggiorno
+7. Government Portal for Migrant Integration — study-to-work conversion: https://www.integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/3301/Conversione-del-permesso-di-soggiorno-da-studio-a-lavoro-Cosa-e-cambiato-con-il-decreto-Cutro
+
+**Status remains Research draft / Pending human review.** The 2026/27 ordinary degree deadline has passed as of 14 December 2026. Confirm any extension/exception in writing. Recheck live fees, appointment availability, financial evidence and institution-specific deadlines before counselling or filing.
