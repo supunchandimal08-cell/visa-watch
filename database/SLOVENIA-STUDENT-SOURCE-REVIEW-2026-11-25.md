@@ -1,5 +1,5 @@
 # Slovenia — Student Immigration Source Review
-**Review date:** 25 November 2026  
+**Review date:** 14 December 2026  
 **Status:** Research draft — all dashboard rules remain **Pending human review**.  
 **Scope:** Third-country (non-EU/EEA) applicants, especially Sri Lankan applicants.
 
@@ -34,3 +34,17 @@ The Slovenian Embassy in New Delhi is accredited to Sri Lanka. GOV.SI lists the 
 4. Confirm insurance, police certificate, translation and legalisation requirements.
 5. Determine whether work is student-referral work or ordinary employment requiring the Employment Service process.
 6. Explain the nine-month post-study route as job-search only, not a job or work-permit guarantee.
+
+## Official-source recheck — 14 December 2026
+The current InfoTujci study-permit page confirms that third-country nationals generally need a temporary residence permit for study for stays over 90 days, for publicly recognised education programmes, recognised exchange programmes or authorised training. The permit is issued for the programme duration up to one year and may be extended. The current document list includes passport, health insurance, sufficient means, criminal-record certificate and enrolment evidence. Where parents are legally obliged to support the student under the law of the student's country, a certified and translated parental support statement is listed as acceptable evidence.
+
+**Funds — do not publish the proposed increase as enacted law.** The University of Ljubljana's 2026/2027 student guidance gives **EUR 507.43/month** as the current sufficient-means figure. The Slovenian Government's 22 October 2026 announcement describes an adopted *proposal* to amend the Foreigners Act and increase the general sufficient-means requirement to twice the basic amount (EUR 1,014.86). The announcement alone does not establish that the amendment was enacted, commenced, or that this general figure applies identically to student cases. Keep EUR 507.43 as the currently published student-facing reference, clearly date-stamped and subject to confirmation by the competent Administrative Unit; do not replace it with EUR 1,014.86 unless the enacted law and commencement date are verified.
+
+Student residence holders may work through the student employment service or take up employment alongside studies, subject to the separate legal conditions. Do not invent a universal weekly hours cap. The post-study job-seeking permit remains a separate route and does not itself authorise employment.
+
+**Sources rechecked:**
+- InfoTujci — Temporary residence permit for study: https://infotujci.si/en/vsebina/drzavljani-izven-eu/temporary-residence-permit/based-on-studies/dovoljenje-za-zacasno-prebivanje-zaradi-studija/
+- University of Ljubljana — 2026/2027 student residence guidance and EUR 507.43/month: https://www.uni-lj.si/en/study/international-students/temporary-residence-permit/non-eu-citizens/temporary-residence-permit-for-studies
+- GOV.SI — 17th regular Government session, 22 October 2026 (proposal, not proof of enactment): https://www.gov.si/en/news/2026-10-22-17th-regular-session-of-the-government-of-the-republic-of-slovenia/
+
+**Status remains Research draft / Pending human review.** Before a client filing, confirm the currently enacted text, effective date and exact student calculation with the competent Administrative Unit and Slovenian Embassy in New Delhi.
