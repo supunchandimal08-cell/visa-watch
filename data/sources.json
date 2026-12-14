@@ -285,8 +285,8 @@
       "jurisdiction": "National — Portugal",
       "category": "Student residence permit",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-12"
+      "verification_mode": "Official legal text, AIMA and Embassy D4 checklist rechecked 14 Dec 2026; applicant-specific manual confirmation required",
+      "last_verified": "2026-12-14"
     },
     {
       "country": "Belgium",
@@ -1692,6 +1692,18 @@
       "category": "National D study visa / consular jurisdiction",
       "source_type": "Official embassy guidance",
       "verification_mode": "Official Embassy page checked 14 Dec 2026; applicant-specific manual review required",
+      "last_verified": "2026-12-14"
+    },
+    {
+      "country": "Portugal",
+      "name": "Sri Lanka MFA — Diplomatic Corps: Embassy of Portugal in New Delhi",
+      "url": "https://www.mfa.gov.lk/diplomatic-missions/diplomatic-corps",
+      "note": "Rechecked 14 Dec 2026: Sri Lanka MFA diplomatic directory lists the Embassy of Portugal at 4 Panchsheel Marg, New Delhi. Confirms diplomatic post listing, not by itself the exact D4 visa filing channel or VFS India eligibility for each Sri Lankan resident.",
+      "source_owner": "Ministry of Foreign Affairs, Foreign Employment & Tourism — Sri Lanka",
+      "jurisdiction": "Sri Lanka / Portugal diplomatic representation",
+      "category": "Consular jurisdiction reference",
+      "source_type": "Official government directory",
+      "verification_mode": "Official Sri Lanka MFA directory checked 14 Dec 2026; confirm visa procedure with Embassy",
       "last_verified": "2026-12-14"
     }
   ]
