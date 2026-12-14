@@ -392,3 +392,17 @@ Updated file: `database/POLAND-STUDENT-SOURCE-REVIEW-2026-11-25.md`.
 Official sources: https://www.gov.pl/web/india/d-type-national-visa---study2 ; https://www.mos.cudzoziemcy.gov.pl/en/categories-information/possibilities-legalization/non-eu-continued-stay/permit-temporary/study/permit-studies/ ; https://study.gov.pl/visa-application ; https://study.gov.pl/work-and-internships .
 
 **Status remains Pending human review.** Confirm current consular appointment, VAC, checklist, funds, insurance and fees for each applicant. This is not legal approval or a visa guarantee.
+
+
+## 15. Portugal D4 student route — official-source recheck 14 December 2026
+Portugal's New Delhi Embassy D4 checklist has been rechecked. It states a four-month (120-day), two-entry residence visa and a standard processing period of 60 calendar days counted from receipt by the Embassy Consular Section; an interview may be requested. Do not substitute a generic 15-day/30-day national visa processing estimate for the D4-specific period. The D4 checklist explicitly requires Sri Lankan-issued certificates to be authenticated by Sri Lanka's Ministry of Foreign Affairs and then legalised by the relevant Embassy/High Commission in New Delhi. It also asks for six months of original bank-issued, stamped and signed bank statements and three years of ITRs. Reconfirm checklist currency with the Embassy.
+
+The Sri Lanka MFA diplomatic directory lists the Embassy of Portugal in New Delhi. This confirms the diplomatic post listing but does not by itself prove VFS India residence eligibility or the accepted D4 filing channel for a Sri Lankan resident. Obtain written confirmation from the Consular Section before directing an applicant to VFS or arranging legalisation. Do not assume VFS Colombo accepts national D4 applications.
+
+The 2026 financial benchmark remains a calculated €11,040 (12 × €920) under Portaria 1563/2007 and Decreto-Lei 139/2025, subject to evidenced accommodation/food reductions and any specifically applicable exemption. AIMA's generic means page still displays €870 for 2025; do not quote it as the 2026 amount. Separate this statutory calculation from the D4 checklist's bank-statement/ITR evidence. Eligible Article 91 permit holders may work under Article 97; the up-to-one-year Article 122(1)(p) post-study route is limited to eligible master's/doctoral graduates and research-permit holders. Lei 62/2026 effective 11 September 2026 revoked the former Article 91(4) in-country route.
+
+Updated file: `database/PORTUGAL-STUDENT-SOURCE-REVIEW-2026-11-25.md`.
+
+Official sources: https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/d4-checklist.pdf ; https://www.mfa.gov.lk/diplomatic-missions/diplomatic-corps ; https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2025-992879809 ; https://diariodarepublica.pt/dr/detalhe/portaria/1563-2007-628798 ; https://aima.gov.pt/en/estudar/autorizacao-de-residencia-emitida-a-estudantes-do-ensino-superior-art-o-91 .
+
+**Status remains Pending human review.** D4 appointment, VFS eligibility, document legalisation, current checklist and fee must be confirmed per applicant. No visa or employment outcome is guaranteed.
