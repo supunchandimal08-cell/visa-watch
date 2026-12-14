@@ -99,3 +99,35 @@ The automated SQL assertion suite also checks course_verification_records: anon 
 ## Trigger-only helper functions
 
 The migrations revoke direct browser-role execution from timestamp, audit and provenance trigger helpers. The automated SQL configuration assertion checks these execute privileges and confirms that membership helper functions are executable by authenticated users but not by anon. Triggers still invoke their functions as part of the protected table operation.
+
+## Manual test execution record (complete in the company-owned test project)
+
+Do not mark a test PASS based only on the SQL Editor result. Run each row below from a separate authenticated browser session using the publishable key and synthetic data. Record the test project reference (never credentials), operator, date/time and evidence location in the company's approved internal record.
+
+| Test ID | Session / action | Expected result | Actual result (PASS/FAIL/NOT RUN) | Evidence / issue reference |
+|---|---|---|---|---|
+| AUTH-01 | Signed-out session opens client workspace | No client data is shown; writes are denied | NOT RUN | |
+| AUTH-02 | Unlisted or inactive Auth user signs in and queries client records | No client data; writes are denied | NOT RUN | |
+| RLS-01 | Counsellor A creates a synthetic case assigned to A | Insert succeeds; creator and assignment are A | NOT RUN | |
+| RLS-02 | Counsellor A queries Counsellor B's unrelated case by list and exact UUID | No row is returned | NOT RUN | |
+| RLS-03 | Counsellor A attempts to assign a new or existing case to B | Denied by policy/trigger | NOT RUN | |
+| RLS-04 | Admin assigns a case to active Counsellor B | Update succeeds | NOT RUN | |
+| RLS-05 | A (creator) and B (assignee) query the reassigned case | Both can read under the documented creator-or-assignee rule | NOT RUN | |
+| RLS-06 | Counsellor attempts to delete a case or checklist item | Denied | NOT RUN | |
+| AUD-01 | Counsellor attempts direct audit read/write; admin reads audit | Counsellor denied; admin can read; direct writes denied | NOT RUN | |
+| TEAM-01 | Counsellor attempts to list/change team membership | Denied except own membership read | NOT RUN | |
+| TEAM-02 | Admin tries to remove/demote the last active admin | Denied | NOT RUN | |
+| TEAM-03 | Admin manages another approved member | Allowed and recorded | NOT RUN | |
+| DATA-01 | Browser submits fake created_at / created_by / checked_by values | Database controls provenance; spoofing is rejected or overwritten as designed | NOT RUN | |
+| COURSE-01 | Unlisted user and active counsellor access shared course records | Unlisted denied; active counsellor allowed per policy | NOT RUN | |
+| SESSION-01 | Staff signs out, then uses browser back/reloads workspace | Client data remains hidden; authenticated session is ended | NOT RUN | |
+
+### Sign-off
+
+- Technical owner: NOT APPROVED
+- Management/service owner: NOT APPROVED
+- Privacy/legal review: NOT APPROVED
+- Backup and restore test: NOT RUN
+- Incident response and offboarding review: NOT RUN
+
+Change each status only after the named reviewer has checked the evidence. Any FAIL or NOT RUN means the client-record module remains test-only; do not enter real client information.
