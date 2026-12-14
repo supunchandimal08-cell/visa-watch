@@ -1,7 +1,17 @@
 # Canada Student Permit — Official Source Review
-**Review date:** 25 November 2026  
+**Review date:** 14 December 2026  
 **Scope:** Sri Lankan applicants seeking a Canadian study permit, including DLI/PAL checks, funds, work during studies, placements, and PGWP.  
-**Status:** Research update only. All VisaWatch rules remain **Pending human review**.
+**Status:** Research update only. Live IRCC pages were rechecked on 14 December 2026 for the financial threshold, PAL/TAL graduate exemption, off-campus work conditions, co-op placements and PGWP eligibility. All VisaWatch rules remain **Pending human review**.
+
+## 14 December 2026 verification update
+
+- **Funds confirmed:** IRCC's live financial-support page specifies CAD 23,448 for one person applying on or after 1 September 2026, outside Quebec. The amount is annual living costs only; tuition and transportation are additional. Family-size amounts are listed below. IRCC requires proof of first-year resources and a credible plan for the full programme if it exceeds one year. Funds must be available without relying on work in Canada.
+- **PAL/TAL exemption confirmed:** From 1 January 2026, degree-granting master's and doctoral students at public DLIs do not need a PAL/TAL. They still need a valid LOA and other application documents. Quebec provincial requirements remain separate. Check the current IRCC list of public DLIs and eligible graduate programmes; do not infer exemption from a school's marketing description.
+- **Off-campus work confirmed:** Eligible students may work up to 24 hours per week during regular academic sessions and unlimited hours during scheduled breaks. Eligibility includes full-time enrolment at a DLI, a qualifying programme of at least six months leading to a degree/diploma/certificate, studies having started, valid permit conditions and a SIN. ESL/FSL-only, general-interest and prerequisite-only students cannot use this authorisation. Authorised leave or a school transfer while not studying also stops off-campus work eligibility.
+- **Co-op placements confirmed:** Since 1 April 2026, eligible post-secondary students do not need a separate co-op work permit for a placement required by the programme and approved by the DLI. This is not blanket permission for optional internships or unrelated jobs. Secondary students still need a co-op work permit.
+- **PGWP remains programme- and date-dependent:** Current IRCC criteria include an eligible DLI/programme, generally at least 8 months (900 hours for Quebec programmes), required full-time status with a final-semester exception, and application within 180 days. Language and field-of-study requirements vary by credential and study permit application date. A DLI listing alone does not prove that every programme is PGWP-eligible.
+
+**Data handling note:** The earlier 25 November source review is retained as historical context; the above dated check is the newer verification record. This is not a legal approval or guarantee of a permit, work, or PGWP.
 
 ## Key current requirements
 
@@ -56,6 +66,9 @@ PGWP is not automatic. Check exact DLI and programme eligibility, credential, pr
 9. IRCC fees: https://www.ircc.canada.ca/english/information/fees/fees.asp
 10. IRCC VAC locator: https://www.canada.ca/en/immigration-refugees-citizenship/corporate/contact-ircc/offices/find-visa-application-centre.html
 11. VFS Canada Sri Lanka Colombo VAC: https://visa.vfsglobal.com/lka/en/can/attend-centre/colombo
+12. IRCC Designated Learning Institutions and PAL/TAL-exempt graduate programme list: https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html
+13. IRCC 2026 PAL/TAL exemption and allocation notice: https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2026-provincial-territorial-allocations-under-international-student-cap.html
+14. IRCC co-op work permit changes (effective 1 April 2026): https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/simplifying-co-op-work-permit-requirement-post-secondary-international-students.html
 
 ## Human reviewer checklist
 - Confirm current IRCC DLI and exact programme PGWP eligibility before enrolment advice.
