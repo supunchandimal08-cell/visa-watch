@@ -345,3 +345,16 @@ Country files refreshed:
 - `database/SLOVENIA-STUDENT-SOURCE-REVIEW-2026-11-25.md`
 
 **Audit status:** country-specific research exists and was refreshed; all country rules remain **Pending human review**. These updates do not establish that every visa checklist, consular appointment channel, fee, or legal amendment has been independently confirmed for every applicant.
+
+
+## 11. France official-source recheck — 14 December 2026
+France's student source review and dashboard rule were refreshed. Decree No. 2026-526 of 22 June 2026 sets the student sufficient-means threshold at 47% of gross monthly SMIC and entered into force on 1 August 2026. Following the SMIC revaluation on 1 December 2026, official State Prefecture notices and Service-Public confirm **EUR 891.80/month** for applications filed from that date, superseding EUR 877.50. The France-Visas published EEF country list does not include Sri Lanka; use the country-specific France-Visas route and do not assert EEF is mandatory for Sri Lanka. The Sri Lanka page confirms Embassy of France in Colombo decision authority and VFS Global Colombo 9 submission; normal processing is 15 calendar days and may extend up to 60. General student work limit is 964 hours/year, subject to nationality exceptions and status conditions.
+
+Updated files:
+- `database/FRANCE-STUDENT-SOURCE-REVIEW-2026-11-25.md`
+- `data/sources.json`
+- `index.html` France financial rule fr-FR entry
+
+Official sources: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054300340 ; https://www.cote-dor.gouv.fr/layout/set/print/Demarches/Titres-de-sejour-Asile-Parcours-d-integration-republicaine/Titres.-documents-de-sejour/Titre-de-sejour-pour-etudes-actualisation-du-montant-minimum-des-ressources-au-1er-decembre-2026 ; https://france-visas.gouv.fr/web/france-visas/etudiant ; https://www.france-visas.gouv.fr/en/web/france-visas/sri-lanka .
+
+**Status remains Pending human review.** The 2026 amount is SMIC-indexed and must be rechecked for the actual application filing date. The review does not guarantee a visa or employment.
