@@ -406,3 +406,17 @@ Updated file: `database/PORTUGAL-STUDENT-SOURCE-REVIEW-2026-11-25.md`.
 Official sources: https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/d4-checklist.pdf ; https://www.mfa.gov.lk/diplomatic-missions/diplomatic-corps ; https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2025-992879809 ; https://diariodarepublica.pt/dr/detalhe/portaria/1563-2007-628798 ; https://aima.gov.pt/en/estudar/autorizacao-de-residencia-emitida-a-estudantes-do-ensino-superior-art-o-91 .
 
 **Status remains Pending human review.** D4 appointment, VFS eligibility, document legalisation, current checklist and fee must be confirmed per applicant. No visa or employment outcome is guaranteed.
+
+
+## 16. Czechia student route — official-source recheck 14 December 2026
+The Embassy of the Czech Republic in New Delhi's long-stay page explicitly lists Sri Lanka within its jurisdiction for long-term visa and long-term residence applications. Study appointments use timed email-registration windows and randomized allocation. The Embassy's repeat notice for January–March 2027 was published 7 December and updated 10 December 2026; the repeat registration took place on 9 December 2026 from 11:00 to 17:00 India local time and the notice expired on 11 December. That window is closed as of this audit. Do not advise applicants to send a registration email now or reuse historic dates. The Embassy's 2026 study notice listed 360 applications for the year; the next registration period must be checked on the live Embassy website.
+
+IPC confirms the proof-of-funds formula based on CZK 3,130 subsistence minimum: 15 × CZK 3,130 for the first month plus 2 × CZK 3,130 for each full month thereafter; six months CZK 78,250 and 12 months CZK 115,810. MPSV's 1 October 2026 update confirms CZK 3,130/month. This is not an all-in budget; accommodation, tuition, travel and insurance remain separate unless covered by accepted evidence. Study-related public/legal-person support, school coverage or eligible grants may substitute only under the IPC conditions.
+
+Eligible full-time students in accredited university programmes have free access to the labour market; do not generalise this to all private, part-time, language or non-accredited programmes. Eligible graduates holding a study long-term residence permit who complete a Czech university-accredited programme may apply for a non-extendable residence permit of up to nine months to seek employment/start a business. This is not automatic and must be applied for before the current permit expires.
+
+Updated file: `database/CZECHIA-STUDENT-SOURCE-REVIEW-2026-11-25.md`.
+
+Official sources: https://mzv.gov.cz/newdelhi/en/ko/visa_information/long_term_visa_long_term_residence ; https://mzv.gov.cz/newdelhi/en/ko/news/important_information_repeat.html ; https://ipc.gov.cz/en/forms-and-documents/documents/proof-of-funds-for-the-residence-finances/ ; https://mpsv.gov.cz/en/living-and-subsistence-minimum ; https://ipc.gov.cz/en/visa-and-residence-permit-types/third-country-nationals/long-term-residence-permits/long-term-residence-permit-for-the-purpose-of-seeking-employment-or-starting-a-business/ .
+
+**Status remains Pending human review.** Appointment dates and consular requirements change; verify current Embassy instructions and applicant-specific eligibility before counselling.
