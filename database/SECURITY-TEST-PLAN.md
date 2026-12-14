@@ -66,7 +66,8 @@ Additional reassignment test:
 5. Confirm MFA policy, session expiry, password recovery, staff offboarding, backups and a successful restore test.
 6. Confirm audit events are created for insert/update/delete and are readable only by admins. Verify audit entries do not contain old/new field values or document content.
 7. Review retention/deletion and incident-response procedures with management.
-8. Obtain privacy/legal approval for the selected provider, hosting region, data-processing terms and the company's obligations before collecting real client data.
+8. Enforce SSL for database connections, configure network restrictions where appropriate, review Supabase Security Advisor findings, require MFA for project administrators and staff where supported, and verify email confirmation, recovery, OTP expiry and Auth rate limits.
+9. Obtain privacy/legal approval for the selected provider, hosting region, data-processing terms and the company's obligations before collecting real client data.
 
 ## Release gate
 
