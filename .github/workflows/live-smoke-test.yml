@@ -222,7 +222,7 @@ jobs:
           grep -Fq "no single nationwide dollar minimum" /tmp/country-budget.html
           grep -Fq "documented funding must meet or exceed those estimated expenses" /tmp/country-budget.html
           grep -Fq "CPT requires prior DSO authorisation" /tmp/country-budget.html
-          grep -Fq "https://fam.state.gov/fam/09FAM/09FAM040205.html" /tmp/country-budget.html
+          grep -Fq "https://fam.state.gov/fam/09FAM/09FAM040205.html" /tmp/country-rules-review.html
           grep -Fq "Türkiye — student financial evidence checked 1 Dec 2026" /tmp/country-budget.html
           grep -Fq "does not give one universal current TRY minimum balance" /tmp/country-budget.html
           grep -Fq "https://en.goc.gov.tr/frequently-asked-questions-about-foreigners" /tmp/country-budget.html
