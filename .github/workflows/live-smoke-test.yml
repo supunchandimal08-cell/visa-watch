@@ -30,7 +30,7 @@ jobs:
           for expected in "VisaWatch" "Detection is not confirmation" "Client document checklist" "Next follow-up date" 'id="caRef"' 'id="caAge"'; do
             grep -Fqi "$expected" /tmp/home.html || { echo "FAIL: homepage missing $expected"; exit 1; }
           done
-          # Cloudflare's Git-connected static asset deployment can lag the GitHub push.
+          # GitHub Pages can take a short time to publish updated static assets after a push.
           # Wait for the latest country-rule additions before asserting page content.
           for attempt in $(seq 1 18); do
             if curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/country-rules-review.html?rev=$GITHUB_SHA" -o /tmp/country-rules-review.html \
@@ -79,7 +79,7 @@ jobs:
             echo "Waiting for latest static assets deployment ($attempt/18)"
             sleep 10
           done
-          grep -Fqi "Liechtenstein — short-stay residence permit for study" /tmp/country-rules-review.html || { echo "FAIL: latest country-rules page not deployed to Worker"; exit 1; }
+          grep -Fqi "Liechtenstein — short-stay residence permit for study" /tmp/country-rules-review.html || { echo "FAIL: latest country-rules page not deployed to GitHub Pages"; exit 1; }
           grep -Fqi "Country Rules Review" /tmp/country-rules-review.html
           grep -Fqi "HUMAN REVIEW REQUIRED" /tmp/country-rules-review.html
           # Guard Spain New Delhi consular checklist details for Sri Lankan applicants.
@@ -159,7 +159,7 @@ jobs:
           curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/client-guide.html" -o /tmp/client-guide.html
           grep -Fqi "Plan your study abroad journey" /tmp/client-guide.html
           grep -Fqi "Clear information. Better decisions." /tmp/client-guide.html
-          # Wait for Cloudflare static assets to serve the updated Dubai calculator.
+          # Wait for GitHub Pages to serve the updated Dubai calculator.
           for attempt in $(seq 1 18); do
             if curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/dubai-budget.html" -o /tmp/dubai-budget.html \
               && grep -Fqi 'id="rateDate"' /tmp/dubai-budget.html \
@@ -180,7 +180,7 @@ jobs:
           grep -Fqi "Exclude rent if it is already included in accommodation" /tmp/dubai-budget.html
           grep -Fq 'el("verified").addEventListener("change",calc)' /tmp/dubai-budget.html
           grep -Fq "https://www.cbsl.gov.lk/en/node/146" /tmp/dubai-budget.html
-          # Wait for the latest international calculator footer/source to reach the Worker.
+          # Wait for the latest international calculator footer/source to reach GitHub Pages.
           for attempt in $(seq 1 18); do
             if curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/country-budget.html" -o /tmp/country-budget.html \
               && grep -Fq "https://www.cbsl.gov.lk/en/node/146" /tmp/country-budget.html \
@@ -226,8 +226,7 @@ jobs:
           grep -Fq "Türkiye — student financial evidence checked 1 Dec 2026" /tmp/country-budget.html
           grep -Fq "does not give one universal current TRY minimum balance" /tmp/country-budget.html
           grep -Fq "https://en.goc.gov.tr/frequently-asked-questions-about-foreigners" /tmp/country-budget.html
-          # Wait for the JSON assets too: the Worker deployment and static-asset propagation
-          # can complete after the page HTML becomes available.
+          # Wait for the JSON assets too: GitHub Pages may publish them after page HTML becomes available.
           for attempt in $(seq 1 18); do
             if curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/data/sources.json" -o /tmp/sources.json \
               && curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/data/updates.json" -o /tmp/updates.json \
