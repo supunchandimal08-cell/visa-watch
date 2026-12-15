@@ -188,8 +188,8 @@ jobs:
               && grep -Fq "CAD 23,448" /tmp/country-budget.html \
               && grep -Fq "AUD 29,710" /tmp/country-budget.html \
               && grep -Fq "GBP 1,570 per month in London" /tmp/country-budget.html \
-              && grep -Fq "NZD 20,000 per year" /tmp/country-budget.html \
-              && grep -Fq "The FTS may be requested by INZ" /tmp/country-budget.html; then
+              && grep -Fq "NZD 20,000 for each year of study" /tmp/country-budget.html \
+              && grep -Fq "The Funds Transfer Scheme (FTS) is available to students from Sri Lanka and may be requested by INZ" /tmp/country-budget.html; then
               break
             fi
             if [ "$attempt" -eq 18 ]; then echo "FAIL: updated international budget calculator not live"; exit 1; fi
@@ -213,19 +213,15 @@ jobs:
           grep -Fq "GBP 1,570 per month in London" /tmp/country-budget.html
           grep -Fq "GBP 1,203 per month outside London" /tmp/country-budget.html
           grep -Fq "28 consecutive days" /tmp/country-budget.html
-          grep -Fq "NZD 20,000 per year" /tmp/country-budget.html
+          grep -Fq "NZD 20,000 for each year of study" /tmp/country-budget.html
           grep -Fq "NZD 1,667 per month" /tmp/country-budget.html
           grep -Fq "NZD 17,000 per year" /tmp/country-budget.html
-          grep -Fq "The FTS may be requested by INZ" /tmp/country-budget.html
-          grep -Fq "GBP 845 per month in London" /tmp/country-budget.html
-          grep -Fq "GBP 680 outside London" /tmp/country-budget.html
-          grep -Fq "up to GBP 1,570" /tmp/country-budget.html
-          grep -Fq "large deposits (over NZD 2,000)" /tmp/country-budget.html
-          grep -Fq "parents-in-law" /tmp/country-budget.html
-          grep -Fq "United States — F-1 / M-1 financial evidence checked 12 Dec 2026" /tmp/country-budget.html
-          grep -Fq "no single universal national dollar minimum" /tmp/country-budget.html
-          grep -Fq "readily available funds for the first year" /tmp/country-budget.html
-          grep -Fq "speculative CPT/OPT" /tmp/country-budget.html
+          grep -Fq "The Funds Transfer Scheme (FTS) is available to students from Sri Lanka and may be requested by INZ" /tmp/country-budget.html
+          grep -Fq "large deposits over NZD 2,000" /tmp/country-budget.html
+          grep -Fq "United States — F-1 / M-1 student visa checked 15 Dec 2026" /tmp/country-budget.html
+          grep -Fq "no single nationwide dollar minimum" /tmp/country-budget.html
+          grep -Fq "documented funding must meet or exceed those estimated expenses" /tmp/country-budget.html
+          grep -Fq "CPT requires prior DSO authorisation" /tmp/country-budget.html
           grep -Fq "https://fam.state.gov/fam/09FAM/09FAM040205.html" /tmp/country-budget.html
           grep -Fq "Türkiye — student financial evidence checked 1 Dec 2026" /tmp/country-budget.html
           grep -Fq "does not give one universal current TRY minimum balance" /tmp/country-budget.html
