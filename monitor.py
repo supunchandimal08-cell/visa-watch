@@ -78,7 +78,13 @@ def load_sources():
 
 def check_source(source, previous):
     last_error = None
-    for attempt in range(2):
+    # A few government portals (notably Canada and Czechia) intermittently
+    # respond slowly to automated requests. Give those hosts a bounded longer
+    # window and one extra retry; never interpret a timeout as a policy change.
+    url = source.get("url", "").lower()
+    slow_host = ("canada.ca" in url or "ipc.gov.cz" in url or "u.ae/" in url)
+    max_attempts = 3 if slow_host else 2
+    for attempt in range(max_attempts):
         request = Request(source["url"], headers={
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
@@ -87,7 +93,7 @@ def check_source(source, previous):
         }, method="GET")
         try:
             # Keep each source check bounded so one slow site does not delay the full run.
-            request_timeout = 25 if "u.ae/" in source.get("url", "") else (20 if source.get("country") == "Canada" else 10)
+            request_timeout = 25 if slow_host else 10
             with urlopen(request, timeout=request_timeout) as response:
                 status_code = response.status
                 content_type = response.headers.get("Content-Type", "")
@@ -153,15 +159,25 @@ def check_source(source, previous):
                     "content_compared": False, "change_detected": False,
                     "note": "Official source returned HTTP " + str(e.code) + "; review manually. No page comparison was possible."}
         except (URLError, TimeoutError, OSError, ValueError) as e:
+            # TLS trust-store failures can be specific to the automation runner.
+            # Keep the official link available for browser verification; do not
+            # label the government site itself as broken.
+            error_text = str(e)
+            reason = getattr(e, "reason", None)
+            if "CERTIFICATE_VERIFY_FAILED" in error_text or "certificate verify failed" in str(reason).lower():
+                return {**source, "checked_at": datetime.now(timezone.utc).isoformat(),
+                        "status": "manual_review", "http_status": None,
+                        "content_compared": False, "change_detected": False,
+                        "note": "The automated runner could not validate the TLS certificate chain. This may be an environment trust-store issue, not a broken official website. Open the official page in a browser and verify manually; no policy text comparison was possible."}
             if source.get("compare_text") is False:
                 return {**source, "checked_at": datetime.now(timezone.utc).isoformat(),
                         "status": "manual_review", "http_status": None,
                         "content_compared": False, "change_detected": False,
                         "note": "Automated availability check timed out or was blocked (" + str(e)[:120] + "). Open the official source page (" + source.get("name", source.get("country", "source")) + ") in a browser and verify manually; no policy text comparison was possible."}
             last_error = str(e)
-            if attempt < 1:
-                time.sleep(1)
-    note = ("Failed after 2 attempts: " + str(last_error or "unknown connection error"))[:250]
+            if attempt < max_attempts - 1:
+                time.sleep(1.5 * (attempt + 1))
+    note = ("Failed after " + str(max_attempts) + " attempts: " + str(last_error or "unknown connection error"))[:250]
     result = {**source, "checked_at": datetime.now(timezone.utc).isoformat(),
               "status": "unreachable", "http_status": None,
               "content_compared": False, "change_detected": False, "note": note}
@@ -212,7 +228,7 @@ def main():
             {"country": item["country"], "source": item["url"], "reason": item["note"]}
             for item in results if item["status"] == "manual_review" or item.get("content_compared") is False
         ],
-        "disclaimer": "The monitor checks official-source availability and compares visible page text where enabled. Canada is availability-only because the page read times out; manual review is required. A detected page-text difference is only a candidate for human review, not a confirmed immigration rule change."
+        "disclaimer": "The monitor checks official-source availability and compares visible page text where enabled. Some government portals may block automated access, time out, or present TLS trust-store issues; these results require browser-based manual review. A detected page-text difference is only a candidate for human review, not a confirmed immigration rule change."
     }
     state = {
         "last_checked_at": output["generated_at"],
