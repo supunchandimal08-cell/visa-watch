@@ -354,7 +354,7 @@ jobs:
           guide_required = [
               "Plan your study abroad journey",
               "United Kingdom", "Canada", "Australia", "Dubai",
-              "New Zealand", "Schengen", "United States",
+              "New Zealand", "Malta", "Finland", "Ireland", "Switzerland", "Germany", "Russia", "United States",
               "visa approval", "part-time", "official"
           ]
           missing = [item for item in guide_required if item.casefold() not in guide.casefold()]
