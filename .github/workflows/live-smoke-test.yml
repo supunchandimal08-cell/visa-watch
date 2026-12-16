@@ -81,6 +81,8 @@ jobs:
           done
           grep -Fqi "Liechtenstein — short-stay residence permit for study" /tmp/country-rules-review.html || { echo "FAIL: latest country-rules page not deployed to GitHub Pages"; exit 1; }
           grep -Fqi "Country Rules Review" /tmp/country-rules-review.html
+          grep -Fqi "12 selected VisaWatch destinations" /tmp/country-rules-review.html
+          grep -Fqi "RUSSIA · MANUAL REVIEW REQUIRED" /tmp/country-rules-review.html
           grep -Fqi "HUMAN REVIEW REQUIRED" /tmp/country-rules-review.html
           # Guard Spain New Delhi consular checklist details for Sri Lankan applicants.
           for expected in "EUR 450/month for the first accompanying family member" "EUR 300/month for each additional accompanying family member" "six months of original bank statements" "TIE) within one month of entry into Spain" "confirm in writing the exact VAC/location" "police clearance certificates for relevant countries of residence"; do
@@ -197,6 +199,9 @@ jobs:
           done
           curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/country-budget.html" -o /tmp/country-budget.html
           grep -Fqi "International Student Budget Calculator" /tmp/country-budget.html
+          for expected in 'value="UK"' 'value="Canada"' 'value="Australia"' 'value="New Zealand"' 'value="UAE"' 'value="USA"' 'value="Malta"' 'value="Finland"' 'value="Ireland"' 'value="Switzerland"' 'value="Germany"' 'value="Russia"' 'Russia:"RUB"'; do
+            grep -Fq "$expected" /tmp/country-budget.html || { echo "FAIL: selected 12-country calculator scope missing $expected"; exit 1; }
+          done
           grep -Fqi "visa financial-evidence check" /tmp/country-budget.html
           grep -Fqi "Verified sponsor funds counted" /tmp/country-budget.html
           grep -Fq 'el("verified").addEventListener("change",calc)' /tmp/country-budget.html
