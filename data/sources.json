@@ -594,13 +594,13 @@
       "country": "Cyprus",
       "name": "Department of Labour — Employment of third-country students (2026 decree)",
       "url": "https://www.gov.cy/mlsi-dl/documents/apascholisi-foititon-triton-choron/",
-      "note": "Official Department of Labour notice dated 17 November 2026 describing Decree K.D.P.126/2026, eligible sectors/occupations, first-semester eligibility condition and employment-contract submission. Automated monitoring is a change-detection signal only; manually verify the current decree and occupation list.",
+      "note": "Official Cyprus Department of Labour service page for Decree K.D.P.126/2026. Current official instructions state that third-country students must complete the first academic semester and register for the second (Foundation and High School students excluded); separate winter, spring and summer contracts are required, and work must not begin before the first Labour Department approval. Maximum 20 hours/week in winter/spring and 38 hours/week in summer break. The occupation list, required evidence and employer online submission must be checked for the actual case. Official source rechecked 16 Dec 2026; monitoring detects page-text changes only and does not confirm legal interpretation.",
       "source_owner": "Cyprus Ministry of Labour and Social Insurance — Department of Labour",
       "jurisdiction": "National — Cyprus",
       "category": "Student employment authorisation",
       "source_type": "Official government labour guidance",
       "verification_mode": "Automated availability/page-text detection; manual decree and occupation-list verification required",
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-16"
     },
     {
       "country": "Malta",
@@ -1421,14 +1421,14 @@
     {
       "country": "UK",
       "name": "Home Office — Statement of Changes to the Immigration Rules HC 791 (10 December 2026)",
-      "url": "https://www.gov.uk/government/publications/statement-of-changes-in-immigration-rules-hc-791-10-december-2026",
+      "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026",
       "source_owner": "UK Home Office / UK Visas and Immigration",
       "jurisdiction": "National — United Kingdom",
       "category": "Statement of Changes — future Student route amendment",
       "source_type": "Official Statement of Changes to Immigration Rules",
       "verification_mode": "Manual review; distinguish published amendments from effective dates",
       "last_verified": "2026-12-14",
-      "note": "Checked 14 Dec 2026. APP ST1 is scheduled to take effect on 31 Dec 2026 and changes the Erasmus+ Student-route age/school scope; do not apply before commencement. APP V1 took effect 10 Dec 2026 but belongs to Appendix V: Visitor, not Appendix Student. Recheck the live Appendix Student after 31 Dec 2026. Detection is not legal interpretation."
+      "note": "Official GOV.UK publication for HC 791, published 10 Dec 2026 and updated 15 Dec 2026. The checker previously used an incorrect URL slug and received HTTP 404; this corrected URL was verified against the official GOV.UK publication listing on 16 Dec 2026. APP ST1 is scheduled to take effect on 31 Dec 2026 and changes Erasmus+ Student-route age/school scope; do not apply before commencement. APP V1 took effect 10 Dec 2026 but belongs to Appendix V: Visitor, not Appendix Student. Review the accessible rule text and effective dates before client advice. Detection is not legal interpretation."
     },
     {
       "country": "Canada",
