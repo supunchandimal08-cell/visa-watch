@@ -1332,7 +1332,7 @@ async function loadMonitoredData(){
    const updateStat=document.getElementById("reviewStat");
    if(updateStat)updateStat.textContent=String(live.filter(x=>x.status==="Needs review").length);
    const sourceStat=document.getElementById("sourceStat");
-   if(sourceStat)sourceStat.textContent=String(sources.length);
+   if(sourceStat)sourceStat.textContent=String(sources.filter(s=>countries.some(c=>c.name===s.country)).length);
    const sourceStatNote=document.getElementById("sourceStatNote");
    if(sourceStatNote)sourceStatNote.textContent="Official reference links · "+(Array.isArray(monitoredSources.sources)?monitoredSources.sources.filter(s=>countries.some(c=>c.name===s.country)).length:0)+" automated monitoring sources";
    renderCountries();
@@ -1362,7 +1362,7 @@ async function loadMonitoredData(){
   const monitorNote=document.querySelector('.sidebar-bottom p');
   if(monitorNote)monitorNote.textContent="Live monitor data unavailable — refresh and verify the JSON assets.";
  }
- fillSelect('sourceCountry',[...countries.map(c=>c.name),...schengenRuleCountries]);
+ fillSelect('sourceCountry',countries.map(c=>c.name));
  renderSources();renderUpdates();renderRules();renderCourseTools();
 }
 const checks=[
