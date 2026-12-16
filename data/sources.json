@@ -930,13 +930,13 @@
       "country": "Lithuania",
       "name": "Migration Department — Study TRP fees and exemptions",
       "url": "https://migracija.lrv.lt/en/services/state-fees-for-services/residence-permits/",
-      "note": "Official Migration Department fee schedule checked 10 Dec 2026. Lists study TRP application processing at EUR 80 and a separate personalisation fee; confirm the exact fee category and any exemption before payment.",
+      "note": "Manually rechecked 16 Dec 2026. Official fee table lists EUR 80 study TRP processing and EUR 75 standard card personalisation (EUR 150 urgent). The same official page lists exemption from document-administration and permit-issuance fees for eligible full-time students admitted to a higher-education institution. Confirm course/status eligibility and whether personalisation remains payable before quoting a fee.",
       "source_owner": "Lithuanian Migration Department",
       "jurisdiction": "National — Lithuania",
       "category": "Student temporary residence permit fees",
       "source_type": "Official government fee schedule",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10"
+      "last_verified": "2026-12-16"
     },
     {
       "country": "Lithuania",
@@ -966,13 +966,13 @@
       "country": "Lithuania",
       "name": "Migration Department — 1 November 2026 study TRP application procedure change",
       "url": "https://migracija.lrv.lt/lt/naujienos/keiciasi-prasymu-isduoti-leidima-laikinai-gyventi-darbo-ir-studiju-pagrindais-priemimo-tvarka-QJL/",
-      "note": "Official Migration Department notice on the 1 Nov 2026 change to where first-cycle bachelor study TRP applications can be lodged from inside Lithuania. The notice is in Lithuanian; use official translation and check the applicant's exact legal status and authorised VFS route.",
+      "note": "Manually rechecked 16 Dec 2026. Official Migration Department notice: from 1 Nov 2026, for first-cycle (bachelor's) study TRP applications, a person legally in Lithuania may apply directly only if holding a valid Lithuanian TRP, Lithuanian national visa, another Schengen/EU residence permit, or lawful visa-free status. A person entering on a Schengen C visa or another country's national visa cannot lodge the first bachelor's TRP directly with Migration Department and must apply through an authorised VFS Global external service provider abroad. This is not a blanket restriction for all study categories; verify exact study basis and Sri Lankan applicant route through MIGRIS.",
       "source_owner": "Lithuanian Migration Department",
       "jurisdiction": "National — Lithuania",
       "category": "Study TRP application channel changes",
       "source_type": "Official government announcement",
       "verification_mode": "Manual review required; check current application route before filing",
-      "last_verified": "2026-12-10"
+      "last_verified": "2026-12-16"
     },
     {
       "country": "Slovakia",
@@ -1933,6 +1933,18 @@
       "verification_mode": "Official source manually rechecked 14 Dec 2026; human case review required",
       "last_verified": "2026-12-14",
       "note": "After approval, Directorate sends entry D-visa request to relevant embassy. Before residence card issuance, student must attend photo appointment, notify residence/legal domicile and complete medical exam within two weeks of arrival if applicable; all steps within 90 days of approval or permit may not be issued."
+    },
+    {
+      "country": "Lithuania",
+      "name": "Migration Department — 22 May 2026 student work and study TRP amendments",
+      "url": "https://migracija.lrv.lt/lt/naujienos/aktualiausi-uzsienieciu-teisines-padeties-istatymo-pasikeitimai-mGl/",
+      "source_owner": "Lithuanian Migration Department",
+      "jurisdiction": "National — Lithuania",
+      "category": "Student work rights and study residence permit validity",
+      "source_type": "Official government legal-change announcement",
+      "verification_mode": "Manual review of official announcement; verify legislation and individual permit cohort",
+      "last_verified": "2026-12-16",
+      "note": "Manually reviewed 16 Dec 2026. Changes effective 22 May 2026: first- and second-year bachelor's students may work max 20 hours/week (holidays and institution-specified practical training excluded); third- and fourth-year bachelor's, master's, doctoral and medical residency students may work up to 40 hours/week. Study-based TRP total duration capped at 8 years for permits newly issued from 22 May 2026. Confirm exact permit issue date, level/year and statutory text."
     }
   ]
 }
