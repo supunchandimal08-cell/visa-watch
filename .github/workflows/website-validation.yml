@@ -569,7 +569,7 @@ jobs:
               raise SystemExit("Official source records missing provenance fields: " + "; ".join(missing[:20]))
           if invalid_urls:
               raise SystemExit("Official source records contain invalid/non-HTTPS URLs: " + "; ".join(invalid_urls[:20]))
-          required_countries = ["UK", "Canada", "Australia", "New Zealand", "USA", "UAE / Dubai", "Europe / Schengen"]
+          required_countries = ["UK", "Canada", "Australia", "New Zealand", "USA", "UAE / Dubai", "Malta", "Finland", "Ireland", "Switzerland", "Germany", "Russia"]
           present = {source["country"] for source in sources}
           absent = [country for country in required_countries if country not in present]
           if absent:
