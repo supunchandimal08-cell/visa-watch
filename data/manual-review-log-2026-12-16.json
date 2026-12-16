@@ -155,6 +155,21 @@
         "The 2026 student living-funds calculation remains 0.5 of the 2026 minimum monthly wage (EUR 1,153), or EUR 576.50 per month; funds should cover the requested permit period or at least one year where the requested permit period exceeds one year, and return-travel funds may be separately required if the institution's mediation letter does not certify them."
       ],
       "counsellor_action": "Before counselling, identify exact programme level and study year, permit issue date and legal basis. Apply 20h/week only to first/second-year bachelor's permits in the relevant post-22 May 2026 cohort; do not give a blanket 20h cap to master's/doctoral students. For first bachelor's TRP applications after 1 Nov 2026, verify the applicant's entry basis and authorised VFS route in MIGRIS. Check full-time higher-education fee exemption eligibility and any card personalisation charge. Never treat work income as initial visa funds."
+    },
+    {
+      "country": "Estonia",
+      "source": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-long-stay-d-visa ; https://newdelhi.mfa.ee/for-bangladesh-nepal-sri-lanka-citizens/ ; https://newdelhi.mfa.ee/documents-to-apply-for-a-d-visa/ ; https://www.artun.ee/en/studies/for-international-students/ ; https://studyinestonia.ee/working",
+      "result": "manual_review_confirms_EUR_880_current_MFA_D_visa_amount_identifies_embassy_EUR_800_conflict_and_corrects_Sri_Lanka_submission_route",
+      "verified_facts": [
+        "Current Estonian MFA D-visa guidance lists EUR 880/month for studies and doctoral studies, requires evidence of income for the three months immediately preceding application showing amount, regularity and source, and lists a EUR 120 D-visa processing fee (children 6–11 EUR 60; exemptions apply).",
+        "Estonian Embassy New Delhi's D-visa checklist still lists EUR 800/month for studies and doctoral studies, creating a direct conflict with the current central MFA page. Use EUR 880/month as the prudent planning figure and obtain written confirmation of accepted evidence and period from the Embassy.",
+        "Sri Lankan residents cannot lodge Estonian D-visa applications at the German Embassy in Colombo, which represents Estonia for Schengen C visas only. Estonian D-visa applications may be lodged at the Estonian Embassy in New Delhi by personally booked appointment; VFS Global cannot accept Estonian D-visa applications.",
+        "The New Delhi Embassy appointment booking requires the pre-filled application number and purpose/study institution details in the comments; application must be lodged in person.",
+        "Estonian Academy of Arts 2026 guidance also uses EUR 880/month for student D-visa/TRP planning and states third-party support can be documented; this is institutional guidance, not a binding PBGB ruling.",
+        "National Study in Estonia guidance states international students may work without a fixed statutory hours cap when studying full-time and employment does not interfere with studies; students must maintain full-time study and satisfactory progress.",
+        "National Study in Estonia guidance states non-EU graduates may stay an additional nine months to seek employment; eligibility and filing steps must be reconfirmed with PBGB."
+      ],
+      "counsellor_action": "For Sri Lankan applicants, direct long-stay D-visa cases to the Estonian Embassy in New Delhi, not German Embassy Colombo or VFS Global. Budget EUR 880/month rather than the stale EUR 800 Embassy checklist figure, plus tuition, travel and insurance. Obtain written confirmation of acceptable funds/sponsor evidence and proof period. For work, explain there is no fixed weekly hours cap only while full-time study and satisfactory progress continue; never promise work or count expected earnings as visa funds."
     }
   ]
 }
