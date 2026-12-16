@@ -2005,6 +2005,30 @@
       "verification_mode": "Manual review; confirm fee in Enter Finland at submission",
       "last_verified": "2026-12-16",
       "note": "Current page displays first study residence permit fee EUR 600 for electronic application and EUR 750 for paper application. Fees may change; check Enter Finland before payment."
+    },
+    {
+      "country": "Russia",
+      "name": "Study in Russia — Official international student portal: visa and arrival",
+      "url": "https://studyinrussia.ru/en/online-admission/",
+      "note": "Official study-in-Russia portal explains that visa-required students need a university-issued invitation and apply for a study visa at a Russian MFA consular office in their country. It also describes passport validity and medical-document requirements. Treat exact document lists, visa duration, extension, migration registration and work permission as applicant- and route-specific; confirm with the Russian Embassy in Colombo and the admitting university before advising. No fixed financial-maintenance amount is asserted here.",
+      "source_owner": "Russian Federation — official Study in Russia international student portal",
+      "jurisdiction": "Federal — Russian Federation",
+      "category": "International student admission and study visa",
+      "source_type": "Official government education portal",
+      "verification_mode": "Availability-only automated check; manual confirmation of current consular requirements required",
+      "last_verified": "2026-12-16"
+    },
+    {
+      "country": "Russia",
+      "name": "Russian Embassy in Sri Lanka — Consular appointment system",
+      "url": "https://colombo.kdmid.ru/queue-en/rules.aspx",
+      "note": "Official consular appointment system for the Embassy of the Russian Federation in Sri Lanka. Use it to confirm current appointment process and consular instructions. The appointment page is not a complete student-visa checklist; confirm the correct study-visa category and required documents directly with the Consular Section.",
+      "source_owner": "Consular Section — Embassy of the Russian Federation in Sri Lanka",
+      "jurisdiction": "Consular — Sri Lanka",
+      "category": "Student visa application and consular appointment",
+      "source_type": "Official embassy consular service",
+      "verification_mode": "Availability-only automated check; visa checklist requires manual confirmation",
+      "last_verified": "2026-12-16"
     }
   ]
 }
