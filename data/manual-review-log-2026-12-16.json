@@ -117,6 +117,19 @@
         "First-time student permit applicants cannot begin working until the student residence permit has been issued; work details must be reported at renewal and exceeding the limit may result in loss of work rights."
       ],
       "counsellor_action": "Use the exact application-received date for the 2026 funds threshold. Check independent funds and permitted spouse exception carefully; do not assume parent sponsorship qualifies. Do not advise work before permit issuance or self-employment. Confirm current application deadlines and entry-visa route for Sri Lankan applicants."
+    },
+    {
+      "country": "Malta",
+      "source": "https://identita.gov.mt/central-visa-unit-student-visa-employment/ ; https://identita.gov.mt/wp-content/uploads/2025/09/FORM-N.01.pdf ; https://identita.gov.mt/frequently-asked-questions/expatriates/non-eu-non-employment/study/",
+      "result": "manual_review_confirms_official_15_vs_20_hour_conflict_and_distinct_course_categories",
+      "verified_facts": [
+        "Identità Central Visa Unit's current student-employment page says third-country nationals on a full-time MQRIC-recognised higher-education qualification may work up to 20 hours per week from the first year, after a residence permit is issued and with the required Jobsplus employment licence.",
+        "The same Central Visa Unit page says students who do not qualify under Subsidiary Legislation 217.22 and follow courses exceeding 90 days may work up to 20 hours per week only after their first three months of study, subject to Jobsplus sector conditions and a labour-market test.",
+        "The live Identità Form N.01 PDF linked from the official study FAQ still says students holding a study residence permit may work a maximum of 15 hours per week with an employment licence. The PDF identifies itself as Version 2.2 dated 20 September 2024, so it is an older official checklist and conflicts with the current web guidance.",
+        "Identità's study FAQ says study-residence funds require the previous three months of bank statements or transfer receipts, at least 60% of the national equivalised income threshold calculated by household size and pro-rated for shorter courses; the exact amount is assessed individually.",
+        "Identità's main study page says the standard higher-education residence route is for a full-time course at an MFHEA-licensed institution with an MQRIC-recognised MQF Level 5 qualification; the applicant must follow the exact route and permit condition."
+      ],
+      "counsellor_action": "Do not quote a universal 15-hour or 20-hour rule. Separate MQF Level 5+ higher-education students from other D-visa course categories, confirm the current Jobsplus employment licence and the student's issued residence-card condition in writing with Identità/Jobsplus before giving a number. Retain Needs review for the unresolved conflict between current web guidance and the older Form N.01 Version 2.2. Do not advise work before the required permit/licence is issued."
     }
   ]
 }
