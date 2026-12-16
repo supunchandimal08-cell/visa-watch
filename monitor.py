@@ -181,9 +181,15 @@ def check_source(source, previous):
     result = {**source, "checked_at": datetime.now(timezone.utc).isoformat(),
               "status": "unreachable", "http_status": None,
               "content_compared": False, "change_detected": False, "note": note}
-    # For sources that block automated requests or intermittently time out,
-    # keep the official link visible and explicitly direct staff to manual review.
-    if source["country"] == "USA" and "403" in note:
+    # For slow government hosts, a runner timeout is not evidence that the
+    # public website is unavailable. Keep the official link visible and route
+    # the result to browser-based manual review instead.
+    if slow_host:
+        result["status"] = "manual_review"
+        result["note"] = ("Automated checker timed out after " + str(max_attempts) +
+                          " attempts (" + str(last_error or "connection timeout")[:120] +
+                          "). This does not prove the official website is unavailable. Open the official page in a browser and verify manually; no policy text comparison was possible.")
+    elif source["country"] == "USA" and "403" in note:
         result["status"] = "manual_review"
         result["note"] = "Automated access was denied. Open the official page in a browser and verify manually; no page comparison was possible."
     return result
