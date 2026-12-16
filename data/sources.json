@@ -898,6 +898,30 @@
       "source_type": "Official government education portal",
       "verification_mode": "Manual review of published official guidance; applicant-specific and consular details still require confirmation",
       "last_verified": "2026-12-16"
+    },
+    {
+      "country": "Malta",
+      "name": "Jobsplus — Third-country national student employment licences",
+      "url": "https://jobsplus.gov.mt/find-candidates/non-eu-nationals-tcns",
+      "source_owner": "Jobsplus Malta",
+      "jurisdiction": "National — Malta",
+      "category": "Student employment licence",
+      "source_type": "Official employment authority guidance",
+      "note": "Manually reviewed 16 Dec 2026. Jobsplus confirms third-country national students need an Employment Licence before working; employer submits the application and employment must be registered after licence issuance. Exact hours and eligibility depend on the student's permit/course category; do not infer work permission from student status alone.",
+      "verification_mode": "Manual review; check current Jobsplus checklist and issued licence",
+      "last_verified": "2026-12-16"
+    },
+    {
+      "country": "Malta",
+      "name": "Employment Licences Unit — TCN student worker conditions",
+      "url": "https://eltcouncil.gov.mt/wp-content/uploads/2025/12/Employment-Licences-Unit-TCN-Student-Workers.pdf",
+      "source_owner": "Employment Licences Unit / Government of Malta",
+      "jurisdiction": "National — Malta",
+      "category": "Student employment eligibility and work hours",
+      "source_type": "Official government guidance PDF",
+      "note": "Manually reviewed 16 Dec 2026; PDF published December 2025. Distinguishes students with residence cards under S.L.217.09 (MQF Level 5+ recognised courses; employment licence required; 15-hour minimum wording) from English/MQF 1–4 students on Type D visas (up to 20 hours/week after 12 weeks; labour-market test; employment licence required). Reconcile with Identità Central Visa Unit 20-hour wording and Form N.01 15-hour wording against the exact permit category.",
+      "verification_mode": "Manual review; conflicting official instructions flagged for written authority confirmation",
+      "last_verified": "2026-12-16"
     }
   ]
 }
