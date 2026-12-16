@@ -316,7 +316,7 @@
       "country": "Finland",
       "name": "Finnish Immigration Service — Residence permit for studies",
       "url": "https://migri.fi/en/residence-permit-for-studies",
-      "note": "Manually rechecked 16 Dec 2026. First permit: EUR 800/month; EUR 9,600 for first year if course lasts at least one year, plus unpaid tuition separately. Current 2026 fee shown: EUR 600 online / EUR 750 paper. Applicant needs eligible study place, sufficient funds for entire permit, and compliant insurance. No future job earnings can secure first-permit funds. Recheck live fee in Enter Finland at filing.",
+      "note": "Manually rechecked 16 Dec 2026. First permit: EUR 800/month; EUR 9,600 for first year if course lasts at least one year, plus unpaid tuition separately. Current 2026 fee shown: EUR 600 online / EUR 750 paper. Applicant needs eligible study place, sufficient funds for entire permit, and compliant insurance. No future job earnings can secure first-permit funds. Recheck live fee in Enter Finland at filing. Separate fee review confirmed the same page displays EUR 600 for an electronic first-permit application and EUR 750 for paper; these are merged here to avoid duplicate monitor URLs. Confirm the amount in Enter Finland at payment.",
       "source_owner": "Finnish Immigration Service (Migri)",
       "jurisdiction": "National — Finland",
       "category": "Student residence permit",
@@ -1993,18 +1993,6 @@
       "verification_mode": "Manual review; policy terms assessed individually by Migri",
       "last_verified": "2026-12-16",
       "note": "Manually rechecked 16 Dec 2026. Student insurance must be valid on arrival and for the required stay; excess max EUR 300. If studies last less than 2 years, medical expense cover at least EUR 120,000. If studies last at least 2 years, pharmaceutical expense cover at least EUR 40,000. Ordinary travel insurance limited to trips up to 90 days is not sufficient. Migri assesses policy terms individually."
-    },
-    {
-      "country": "Finland",
-      "name": "Finnish Immigration Service — 2026 study residence permit processing fees",
-      "url": "https://migri.fi/en/residence-permit-for-studies",
-      "source_owner": "Finnish Immigration Service (Migri)",
-      "jurisdiction": "National — Finland",
-      "category": "Study residence permit fees",
-      "source_type": "Official government application guidance",
-      "verification_mode": "Manual review; confirm fee in Enter Finland at submission",
-      "last_verified": "2026-12-16",
-      "note": "Current page displays first study residence permit fee EUR 600 for electronic application and EUR 750 for paper application. Fees may change; check Enter Finland before payment."
     },
     {
       "country": "Russia",
