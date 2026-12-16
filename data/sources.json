@@ -22,7 +22,7 @@
       "category": "Study permit eligibility",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; manual legal review required",
-      "last_verified": "2026-12-14"
+      "last_verified": "2026-12-16"
     },
     {
       "country": "Australia",
@@ -118,7 +118,7 @@
       "category": "Study permit work rights",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; verify current permit conditions and term/scheduled-break status",
-      "last_verified": "2026-12-14"
+      "last_verified": "2026-12-16"
     },
     {
       "country": "Canada",
@@ -130,7 +130,7 @@
       "category": "Study permit financial evidence",
       "source_type": "Official government guidance",
       "verification_mode": "Official page reviewed; manually recheck application-date, family-size and Quebec rules",
-      "last_verified": "2026-12-14"
+      "last_verified": "2026-12-16"
     },
     {
       "country": "New Zealand",
