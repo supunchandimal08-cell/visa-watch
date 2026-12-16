@@ -130,6 +130,18 @@
         "Identità's main study page says the standard higher-education residence route is for a full-time course at an MFHEA-licensed institution with an MQRIC-recognised MQF Level 5 qualification; the applicant must follow the exact route and permit condition."
       ],
       "counsellor_action": "Do not quote a universal 15-hour or 20-hour rule. Separate MQF Level 5+ higher-education students from other D-visa course categories, confirm the current Jobsplus employment licence and the student's issued residence-card condition in writing with Identità/Jobsplus before giving a number. Retain Needs review for the unresolved conflict between current web guidance and the older Form N.01 Version 2.2. Do not advise work before the required permit/licence is issued."
+    },
+    {
+      "country": "Latvia",
+      "source": "https://www.pmlp.gov.lv/en/necessary-subsistence-0 ; https://www.pmlp.gov.lv/en/studies-accredited-higher-educational-establishment ; https://www.lu.lv/en/admission/for-international-students/degree/visas-and-residence-permits/",
+      "result": "manual_review_supports_EUR_780_month_planning_figure_and_identifies_EUR_620_student_page_as_stale",
+      "verified_facts": [
+        "OCMA's necessary-subsistence table was updated 16 March 2026 and states that from 1 April 2026 the default residence-permit subsistence amount, for cases not assigned one of the specifically listed categories, is EUR 780 per month; the table states EUR 234 per month for a minor child.",
+        "OCMA's separate student page for studies at an accredited higher-education establishment remains dated 21 February 2023 and still states EUR 620 per month for an adult and EUR 150 for a minor.",
+        "The University of Latvia's current international-student visa and residence guidance states at least EUR 780 per month for the student residence process.",
+        "The later current OCMA subsistence table and current University of Latvia guidance support using EUR 780/month as the prudent planning figure rather than the stale EUR 620/month value. The OCMA table's default category wording does not, by itself, document every student case's evidence period, accepted sponsor evidence or individual classification."
+      ],
+      "counsellor_action": "For budgeting, do not use the stale EUR 620/month page; plan at EUR 780/month as the prudent current figure. Before filing, obtain written confirmation from OCMA or the Latvian Embassy for the student's precise residence-permit category, required funding period, acceptable bank/sponsor evidence and any special case conditions. Do not count anticipated part-time earnings as initial funds."
     }
   ]
 }
