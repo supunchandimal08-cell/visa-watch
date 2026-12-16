@@ -5,14 +5,16 @@
 - Rules Library, official-source registry, counsellor checklist, Sinhala/English interface controls and a first-year budget calculator for the 12 selected destinations.
 - Python script checks visible text on listed official pages and records monitoring results.
 - GitHub Actions workflow is scheduled daily at **09:00 Sri Lanka time (03:30 UTC)**. You can also run it manually from the Actions tab.
-- The deployed Cloudflare Worker serves the dashboard and its JSON data files.
+- The public Version 1 website is published through GitHub Pages. The Cloudflare Worker configuration is retained separately and should not be treated as the primary public link unless independently re-verified.
 
 ## Live website and automated checks
-- Website: https://visa-watch.supunchandimal08.workers.dev/
+- Primary website: https://supunchandimal08-cell.github.io/visa-watch/
+- Country budget calculator: https://supunchandimal08-cell.github.io/visa-watch/country-budget.html
+- Country rules review: https://supunchandimal08-cell.github.io/visa-watch/country-rules-review.html
 - Repository: https://github.com/supunchandimal08-cell/visa-watch
 - Daily monitoring workflow: `.github/workflows/daily-monitor.yml`
 - Website validation checks JSON structure, required source entries, Python syntax, data paths and required safety labels.
-- Live smoke test checks that the deployed dashboard, `/data/sources.json` and `/data/updates.json` respond and have the expected structure.
+- Latest GitHub Pages deployment and live smoke test completed successfully on 16 December 2026. The smoke test checks the homepage, country budget calculator (12 selected destinations), country rules review, client guide, training page, Dubai calculator and monitoring JSON.
 
 ## Client records — pre-deployment only
 
@@ -23,7 +25,7 @@ A proposed Supabase database foundation and security setup guide are in:
 - `database/client-records-hardening.sql`
 - `database/client-records-setup.md`
 
-These files are not a live database connection. Before using real client data, the company must approve and create its own Supabase project, complete privacy/security review, configure staff accounts and MFA, apply the SQL migrations, and pass signed-out/admin/two-counsellor RLS tests. The static website must use only the public publishable key; never place a service-role/secret key in browser code. Actual client-record UI integration is still pending.
+These files are not a live database connection. Before using real client data, the company must approve and create its own Supabase project, complete privacy/security review, configure staff accounts and MFA, apply the SQL migrations, and pass signed-out/admin/two-counsellor RLS tests. The static website must use only the public publishable key; never place a service-role/secret key in browser code. A gated client-record workspace exists in the repository, but it has no configured company database and is not ready for real client data.
 
 ## Important accuracy limits
 - A page-text change is a detection signal, **not** proof that immigration law or policy changed. Layout, menus, timestamps and unrelated text may trigger it.
@@ -49,20 +51,7 @@ These files are not a live database connection. Before using real client data, t
 Opening `index.html` directly with a `file://` address may prevent JSON data from loading; use the local server steps above.
 
 ## Current deployment configuration
-- Static assets are configured in `wrangler.jsonc`; `.assetsignore` limits published assets to the dashboard and required JSON files.
-- GitHub Actions validates the repository and performs a live smoke test after relevant changes.
-- The daily monitor currently checks source availability and visible-page text fingerprints; it does **not** perform legal interpretation, approve rules, or replace counsellor review.
-
-## One-time Cloudflare GitHub deployment setup
-
-The repository deploys the Worker from GitHub Actions. Add these two repository Actions secrets once:
-
-1. In Cloudflare, create an API token scoped to the account that owns `visa-watch`, with **Account → Workers Scripts → Edit** and **Account → Account Settings → Read**. If restricting to one Worker is available, scope it to `visa-watch`. Do not use the Global API Key.
-2. In GitHub, open **Settings → Secrets and variables → Actions → New repository secret**.
-3. Add `CLOUDFLARE_API_TOKEN` with the token value.
-4. Add `CLOUDFLARE_ACCOUNT_ID` with the Cloudflare account ID (not the Worker ID).
-5. Do not paste either value into chat, source files, or workflow logs.
-
-After both secrets exist, each relevant push to `main` runs **VisaWatch Cloudflare Deploy**. The workflow deploys the Worker and then checks the live homepage, training page, official-source registry and monitoring JSON. The live smoke test runs only after a successful deployment.
-
-If a deployment fails, open **Actions → VisaWatch Cloudflare Deploy** and inspect the failed step. A missing-secret error means the one-time GitHub secret setup above is incomplete.
+- GitHub Pages is the primary public Version 1 hosting target.
+- GitHub Actions validates the repository and runs a live smoke test against the published GitHub Pages site after relevant changes.
+- The daily monitor checks source availability and visible-page text fingerprints; it does **not** perform legal interpretation, approve rules, or replace counsellor review.
+- Cloudflare Worker configuration may remain in the repository, but the GitHub Pages URL above is the verified primary link for this release.
