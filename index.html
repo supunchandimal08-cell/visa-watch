@@ -1309,10 +1309,13 @@ let sources=initialSources;
 let updates=initialUpdates;
 async function loadMonitoredData(){
  try{
-  const [sourceResponse,updateResponse]=await Promise.race([Promise.all([fetch('./data/sources.json',{cache:'no-store'}),fetch('./data/updates.json',{cache:'no-store'})]),new Promise((_,reject)=>setTimeout(()=>reject(new Error('Monitor data request timed out after 12 seconds')),12000))]);
-  if(!sourceResponse.ok||!updateResponse.ok) throw new Error('monitor data unavailable');
-  const monitoredSources=await sourceResponse.json();
-  const monitoredUpdates=await updateResponse.json();
+  const fetchWithTimeout=url=>Promise.race([fetch(url,{cache:'no-store'}),new Promise((_,reject)=>setTimeout(()=>reject(new Error('Timed out loading '+url)),15000))]);
+  const [sourceResult,updateResult]=await Promise.allSettled([fetchWithTimeout('./data/sources.json'),fetchWithTimeout('./data/updates.json')]);
+  let monitoredSources={sources:[]};
+  if(sourceResult.status==='fulfilled'&&sourceResult.value.ok){try{monitoredSources=await sourceResult.value.json();}catch(parseError){console.warn('Sources JSON could not be parsed',parseError);}}
+  let monitoredUpdates=null;
+  if(updateResult.status==='fulfilled'&&updateResult.value.ok){try{monitoredUpdates=await updateResult.value.json();}catch(parseError){console.warn('Updates JSON could not be parsed',parseError);}}
+  if(!monitoredUpdates||!Array.isArray(monitoredUpdates.items)) throw new Error('Live update data could not be loaded; source registry and update feed are checked independently.');
   if(Array.isArray(monitoredSources.sources)&&monitoredSources.sources.length){
   const mapped=monitoredSources.sources.map(s=>({id:s.id,country:s.country,title:s.name,category:s.category,url:s.url,note:s.note||s.name}));
    // Preserve UI source IDs used by the Rules Library. Append monitored sources by URL
@@ -1361,6 +1364,10 @@ async function loadMonitoredData(){
   if(monitorSub)monitorSub.textContent="Could not load data/updates.json or data/sources.json. Refresh the page and check the live data files.";
   const monitorNote=document.querySelector('.sidebar-bottom p');
   if(monitorNote)monitorNote.textContent="Live monitor data unavailable — refresh and verify the JSON assets.";
+  const updateRows=document.getElementById("updateRows");
+  if(updateRows)updateRows.innerHTML='<tr><td colspan="5" class="empty">Live monitoring data could not be loaded. This is a data-loading problem, not confirmation that no changes were detected. Check the official sources and retry.</td></tr>';
+  const queueItems=document.getElementById("queueItems");
+  if(queueItems)queueItems.innerHTML='<p class="empty">Live review queue unavailable because monitoring data did not load.</p>';
  }
  fillSelect('sourceCountry',countries.map(c=>c.name));
  renderSources();renderUpdates();renderRules();renderCourseTools();
