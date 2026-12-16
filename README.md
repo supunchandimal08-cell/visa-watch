@@ -1,8 +1,8 @@
 # VisaWatch — Counsellor dashboard and official-source monitor
 
 ## What this project does
-- Responsive dashboard covering UK, Canada, Australia, UAE/Dubai, New Zealand, Europe/Schengen and USA.
-- Rules Library, official-source registry, counsellor checklist and Sinhala/English interface controls.
+- Responsive dashboard covering the 12 selected destinations: UK, Canada, Australia, New Zealand, UAE/Dubai, USA, Malta, Finland, Ireland, Switzerland, Germany and Russia. Russia is treated separately from the Schengen/European routes.
+- Rules Library, official-source registry, counsellor checklist, Sinhala/English interface controls and a first-year budget calculator for the 12 selected destinations.
 - Python script checks visible text on listed official pages and records monitoring results.
 - GitHub Actions workflow is scheduled daily at **09:00 Sri Lanka time (03:30 UTC)**. You can also run it manually from the Actions tab.
 - The deployed Cloudflare Worker serves the dashboard and its JSON data files.
