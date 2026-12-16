@@ -2017,6 +2017,18 @@
       "source_type": "Official embassy consular service",
       "verification_mode": "Availability-only automated check; visa checklist requires manual confirmation",
       "last_verified": "2026-12-16"
+    },
+    {
+      "country": "Ireland",
+      "name": "Irish Immigration Service — Student FAQs (updated December 2026)",
+      "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/",
+      "note": "Current official ISD student FAQ identifies eligible full-time programmes, Stamp 2 work limits (20 hours during term and 40 hours during specified holiday periods), registration and general student pathway conditions. Use alongside the dedicated finance, visa application and ILEP/TrustEd pages; confirm the exact programme and the applicant's visa category.",
+      "source_owner": "Immigration Service Delivery, Department of Justice, Ireland",
+      "jurisdiction": "National — Ireland",
+      "category": "Student immigration permission, work and study pathway",
+      "source_type": "Official government immigration guidance",
+      "verification_mode": "Automated availability monitoring plus dated human review of substantive rules",
+      "last_verified": "2026-12-16"
     }
   ]
 }
