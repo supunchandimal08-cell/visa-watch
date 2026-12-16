@@ -136,12 +136,12 @@
       "country": "Germany",
       "name": "Make it in Germany — Visa for studying",
       "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying",
-      "note": "Official German government portal states EUR 11,904 (EUR 992/month) for study visa in 2026; EUR 1,091/month applies to seeking a university place. Alternative acceptable proofs and local embassy checklist must be checked for applicant-specific route.",
+      "note": "Rechecked 16 Dec 2026 against the Federal Government study-visa page and German Embassy Colombo student checklist. Admitted-student route: at least EUR 11,904 in a blocked account for 2026 (EUR 992/month); alternatives listed are scholarship/sponsorship by a German institution or a formal German-resident Declaration of Commitment. Do not substitute the separate higher-education-place-seeking amount of EUR 1,091/month. Federal page confirms eligible students may work up to 140 full days or 280 half days per year, or up to 20 hours/week; post-graduation job-search residence may be granted up to 18 months after successful graduation. Colombo checklist requires passport min. 6 months, national-visa form/declaration, 3 photos, passport copies, motivation/CV, authenticated O/L and A/L certificates (and Bachelor's degree for master's), admission/conditional acceptance, language evidence, two identical sets/original certificates, and EUR 75 fee payable in LKR. Processing takes at least several weeks; no approval guarantee. Recheck all figures, checklist and portal instructions on application date.",
       "source_owner": "Federal Government of Germany — Make it in Germany portal",
       "jurisdiction": "Federal — Germany",
       "category": "Study visa and residence pathway",
       "source_type": "Official federal government information portal",
-      "verification_mode": "Availability-only automated check; verify statutory amounts and permit-specific conditions",
+      "verification_mode": "Manual review against Federal Government and German Embassy Colombo pages; confirm live Consular Services Portal and filing-date funds/fees",
       "last_verified": "2026-12-16"
     },
     {
@@ -220,13 +220,13 @@
       "country": "Switzerland",
       "name": "Swiss representation — National visa documents for Sri Lanka",
       "url": "https://www.schweiz-srilanka.eda.admin.ch/en/documents-national-visa",
-      "note": "Official government or EU country-guidance source. Automated monitoring checks availability and may compare visible page text; any alert is only a prompt for human review, not confirmation of a legal or policy change. Verify the current route, nationality, institution, course, funds, work conditions and application location with the competent national authority before counselling.",
+      "note": "Manually reviewed 16 Dec 2026. Embassy's current national-visa documents page lists the student checklist (page listing dated 9 Jun 2026), forwards applications to the competent canton, and estimates total processing at approximately 8–12 weeks (varies by canton/case). Student checklist requires prior appointment and personal attendance, 3 D-visa forms, 4 photos, current/previous passport, academic documents/CV, motivation/future plan, admission and tuition-payment evidence, sponsor undertaking, 6 months' bank transactions and balance evidence, sponsor ID/relationship, language evidence and family-bond documents. Two A4 photocopy sets; official translations for Sinhala/Tamil/Dhivehi. It states visa processing fee free of charge. General Embassy national-visa fee schedule price list valid 1 Dec 2026 lists adult visa CHF 82/LKR 34,000 but does not clarify if that generic fee applies to student D visas; unresolved discrepancy — obtain written Embassy confirmation before quoting. No fixed long-stay student CHF funds amount is stated on the Colombo checklist; confirm the exact financial threshold with the competent canton. Work permission and post-study options are canton/qualification-specific; Geneva's published 6-month/15-hour rule is Geneva-only, not national.",
       "source_owner": "Federal Department of Foreign Affairs / Swiss Embassy",
       "jurisdiction": "National — Switzerland",
       "category": "National visa and student documentation",
       "source_type": "Official government guidance",
-      "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10"
+      "verification_mode": "Manual review of Colombo student checklist, national-visa process/fees pages and canton-specific authority page; confirm current canton requirements and student fee in writing",
+      "last_verified": "2026-12-16"
     },
     {
       "country": "Malta",
@@ -897,6 +897,18 @@
       "category": "Student work rights, arrival and living-cost planning",
       "source_type": "Official government education portal",
       "verification_mode": "Manual review of published official guidance; applicant-specific and consular details still require confirmation",
+      "last_verified": "2026-12-16"
+    },
+    {
+      "country": "Switzerland",
+      "name": "Geneva canton — Student permit for non-EU/EFTA nationals",
+      "url": "https://www.ge.ch/en/ask-student-permit/student-permit-nationals-non-eu-country",
+      "source_owner": "Geneva Cantonal Office for Population and Migration",
+      "jurisdiction": "Cantonal — Geneva only, Switzerland",
+      "category": "Student residence permit and ancillary work",
+      "source_type": "Official cantonal government guidance",
+      "note": "Manually reviewed 16 Dec 2026; page updated 2 Dec 2026. For Geneva only: sufficient funds required; permit duration/course-specific; work only for students registered at Swiss higher-education institutions, no earlier than 6 months after course start, max 15 hours/week and 40 hours/week during university holidays, with prior cantonal authorisation and school support letter. Do not generalise to other cantons or all private providers.",
+      "verification_mode": "Manual canton-specific review; check the actual canton before counselling",
       "last_verified": "2026-12-16"
     }
   ]
