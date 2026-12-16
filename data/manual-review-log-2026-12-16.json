@@ -79,6 +79,19 @@
         "ESL/FSL-only students, general-interest-course students and students taking only prerequisite courses for entry into a full-time programme are not eligible for off-campus work under the listed criteria; students cannot work before their programme begins."
       ],
       "counsellor_action": "Use CAD 23,448 only for applications filed on or after 1 September 2026 outside Quebec; calculate Quebec separately. Add tuition and travel, assess the source and availability of funds for the whole programme, verify the DLI and exact permit conditions, and never count anticipated part-time earnings as proof of funds."
+    },
+    {
+      "country": "Canada",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html",
+      "result": "reviewed_DLI_PAL_TAL_and_PGWP_criteria_on_current_IRCC_pages",
+      "verified_facts": [
+        "IRCC's live DLI list distinguishes all post-secondary DLIs from DLIs offering PGWP-eligible programmes; it explicitly warns that not all programmes at a listed DLI are PGWP-eligible.",
+        "The DLI list includes a separate list of public DLIs offering degree-granting master's and doctoral programmes that are PAL/TAL-exempt for study permit applications after 1 January 2026.",
+        "IRCC PAL/TAL guidance confirms public DLI master's/doctoral degree programmes are exempt from PAL/TAL from 1 January 2026; Quebec generally still requires a CAQ, subject to limited exceptions.",
+        "The current PGWP page states general criteria including an eligible programme at a PGWP-eligible DLI of at least 8 months, full-time status each semester subject to exceptions, applying within 180 days of completion confirmation, and a study permit valid at some point during the 180 days after completion.",
+        "Current language thresholds are CLB/NCLC 7 for bachelor's, master's, doctoral and other university-programme graduates; CLB/NCLC 5 for other college, polytechnic and non-university graduates. Field-of-study rules apply to certain non-degree programmes depending on the study permit application date; degree graduates have no field-of-study requirement."
+      ],
+      "counsellor_action": "Before recommending a Canadian course, verify the institution and campus on the live DLI list and the exact programme in the PGWP-eligible programme list. Check PAL/TAL or Quebec CAQ, study-permit application date, credential type, language test, full-time status and PGWP timing. Never promise a PGWP from DLI status alone."
     }
   ]
 }
