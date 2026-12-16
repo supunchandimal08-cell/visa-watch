@@ -419,6 +419,20 @@
         "The national long-stay student permit, work permission, residence formalities and any post-study job-search stay must be checked against the actual canton, institution, qualification and permit; no automatic work right or guaranteed job is implied."
       ],
       "counsellor_action": "For Sri Lankan applicants, use the Embassy's current D-visa checklist, book the required appointment, prepare two complete A4 copy sets and originals, arrange official translations, and document the sponsor's six-month financial history and relationship. Confirm the exact financial threshold, fee, permit and work rules with the competent canton and Embassy in writing. Do not use Geneva's work rule for other cantons and never count expected employment as initial funds."
+    },
+    {
+      "country": "Malta",
+      "source": "https://identita.gov.mt/frequently-asked-questions/expatriates/non-eu-non-employment/general-queries/ ; https://jobsplus.gov.mt/find-candidates/non-eu-nationals-tcns ; https://eltcouncil.gov.mt/wp-content/uploads/2025/12/Employment-Licences-Unit-TCN-Student-Workers.pdf",
+      "result": "manual_review_reconciles_financial_formula_and_flags_work_hours_conflict",
+      "verified_facts": [
+        "Identità General Queries Q52 says study residence permit applicants must provide the previous three months' bank statements or transfer receipts showing at least 60% of the national equivalised income threshold, calculated by household size, for the year or pro-rated for shorter courses; exact amount is assessed individually and cannot be confirmed in advance.",
+        "Identità General Queries Q48 states comprehensive health insurance covering medical treatment and hospitalisation in Malta and other European countries, minimum €100,000, valid for course duration or one year depending on course length; verify any exemption for the actual institution.",
+        "Identità Central Visa Unit currently says eligible full-time MQRIC-recognised MQF Level 5+ students may work up to 20 hours/week from first year after a residence permit is issued, with Jobsplus licence; other qualifying courses over 90 days may work up to 20 hours/week after three months, subject to Jobsplus conditions.",
+        "Form N.01 PDF still states max 15 hours/week with an employment licence. Employment Licences Unit December 2025 PDF distinguishes S.L.217.09 residence-card students (MQF 5+; 15-hour minimum wording) from Type D visa English/MQF 1–4 students (up to 20 hours/week after 12 weeks, labour-market test). This remains an official-source discrepancy; exact permit category and written Identità/Jobsplus confirmation are required.",
+        "Jobsplus confirms third-country national students need an Employment Licence before work; employer applies and registers employment after licence issuance.",
+        "Identità General Queries Q53 and Form N.03 describe a job-seeking/job-searching residence route after course completion; this is not itself work authorisation. Current study FAQ describes up to nine months for eligible MQF Level 5+ graduates; apply while student status is valid and check current Form N.03 requirements."
+      ],
+      "counsellor_action": "Do not quote one fixed Malta funds amount; use household-size adjusted 60% equivalised-income test and confirm current evidence requirements. Verify licensed provider and course MQF level. Never advise work before Jobsplus licence issuance; because official sources conflict on 15/20 hours and course categories, obtain written confirmation for the exact student's permit card and licence. Explain post-study job-search status separately from permission to work."
     }
   ]
 }
