@@ -510,13 +510,13 @@
       "country": "Estonia",
       "name": "Ministry of Foreign Affairs — Long-stay D visa",
       "url": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-long-stay-d-visa",
-      "note": "Official government or EU country-guidance source. Automated monitoring checks availability and may compare visible page text; any alert is only a prompt for human review, not confirmation of a legal or policy change. Verify the current route, nationality, institution, course, funds, work conditions and application location with the competent national authority before counselling.",
+      "note": "Manually rechecked 16 Dec 2026. Current MFA D-visa table states EUR 880/month for study and PhD; requires evidence of applicant income for the three months immediately before application, showing amount, regularity and source. Long-stay D visa may cover up to 365 days within 12 months; state fee EUR 120 (children 6–11 EUR 60; exemptions apply). New Delhi Embassy checklist still displays EUR 800/month, conflicting with current MFA page; use EUR 880/month for planning and confirm case-specific evidence with the Embassy.",
       "source_owner": "Estonian Ministry of Foreign Affairs",
       "jurisdiction": "National — Estonia",
       "category": "Long-stay study visa",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10"
+      "last_verified": "2026-12-16"
     },
     {
       "country": "Hungary",
@@ -1945,6 +1945,42 @@
       "verification_mode": "Manual review of official announcement; verify legislation and individual permit cohort",
       "last_verified": "2026-12-16",
       "note": "Manually reviewed 16 Dec 2026. Changes effective 22 May 2026: first- and second-year bachelor's students may work max 20 hours/week (holidays and institution-specified practical training excluded); third- and fourth-year bachelor's, master's, doctoral and medical residency students may work up to 40 hours/week. Study-based TRP total duration capped at 8 years for permits newly issued from 22 May 2026. Confirm exact permit issue date, level/year and statutory text."
+    },
+    {
+      "country": "Estonia",
+      "name": "Estonian Embassy New Delhi — Sri Lankan applicants and D-visa jurisdiction",
+      "url": "https://newdelhi.mfa.ee/for-bangladesh-nepal-sri-lanka-citizens/",
+      "source_owner": "Embassy of Estonia in New Delhi",
+      "jurisdiction": "Consular — Sri Lanka residents applying for Estonian long-stay D visa",
+      "category": "Student D visa submission location",
+      "source_type": "Official embassy guidance",
+      "verification_mode": "Manual review; appointment availability and submission requirements must be reconfirmed",
+      "last_verified": "2026-12-16",
+      "note": "Manually rechecked 16 Dec 2026. German Embassy in Colombo represents Estonia for Schengen C visas only and cannot accept Estonian D-visa applications. Sri Lankan residents may apply for Estonian long-stay D visas at the Estonian Embassy in New Delhi by personally booked appointment. Embassy page says VFS Global cannot accept D-visa applications; appointment comments must include pre-filled application number and purpose/study institution details."
+    },
+    {
+      "country": "Estonia",
+      "name": "Estonian Embassy New Delhi — D-visa checklist and student funds discrepancy",
+      "url": "https://newdelhi.mfa.ee/documents-to-apply-for-a-d-visa/",
+      "source_owner": "Embassy of Estonia in New Delhi",
+      "jurisdiction": "Consular — Estonia D visa",
+      "category": "D-visa documents and financial means",
+      "source_type": "Official embassy checklist",
+      "verification_mode": "Manual comparison against current Estonian MFA D-visa table",
+      "last_verified": "2026-12-16",
+      "note": "Manually rechecked 16 Dec 2026. Embassy checklist shows EUR 800/month for studies and PhD, but the current central MFA D-visa page shows EUR 880/month for both categories. Treat the embassy checklist amount as inconsistent/stale; plan with EUR 880/month and request written confirmation of evidence period and accepted proof for the individual application. Foreign public documents require apostille/legalisation and English or Estonian translation."
+    },
+    {
+      "country": "Estonia",
+      "name": "Estonian Academy of Arts — 2026 student legal-income guidance",
+      "url": "https://www.artun.ee/en/studies/for-international-students/",
+      "source_owner": "Estonian Academy of Arts",
+      "jurisdiction": "Institutional — Estonia student residence and visa support",
+      "category": "Student legal income and third-party support",
+      "source_type": "Official higher-education institution guidance",
+      "verification_mode": "Manual review; PBGB/Embassy confirmation required",
+      "last_verified": "2026-12-16",
+      "note": "Manually rechecked 16 Dec 2026. Academy states EUR 880/month in 2026 for student D-visa and TRP planning, and says student support may come from any third party (not only close relatives); bank statements and regular income documents may be used. Institutional guidance is not a binding PBGB decision; confirm accepted sponsor evidence and proof period with the authority."
     }
   ]
 }
