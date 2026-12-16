@@ -82,7 +82,11 @@ def check_source(source, previous):
     # respond slowly to automated requests. Give those hosts a bounded longer
     # window and one extra retry; never interpret a timeout as a policy change.
     url = source.get("url", "").lower()
-    slow_host = ("canada.ca" in url or "ipc.gov.cz" in url or "u.ae/" in url)
+    slow_host = (
+        "canada.ca" in url or "ipc.gov.cz" in url or "u.ae/" in url
+        or "fam.state.gov" in url or "identita.gov.mt" in url
+        or "education.gov.au" in url
+    )
     max_attempts = 3 if slow_host else 2
     for attempt in range(max_attempts):
         request = Request(source["url"], headers={
