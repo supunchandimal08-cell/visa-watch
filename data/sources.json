@@ -315,14 +315,14 @@
     {
       "country": "Finland",
       "name": "Finnish Immigration Service — Residence permit for studies",
-      "url": "https://migri.fi/en/residence-permit-application-for-studies",
-      "note": "Rechecked 12 Dec 2026 against Migri's current study-permit page. First permit requires at least €800/month and €9,600 for a study period of one year or longer, plus tuition if unpaid; first-time applicant cannot rely on future work. Verify six-month bank statement, own personal-use account, tuition payment, insurance and programme eligibility. Paid employment is generally limited to an average 30 hours/week; degree-required internship/diploma work is treated separately only when genuinely part of the programme. Confirm current fees and applicant-specific conditions in Enter Finland before filing.",
+      "url": "https://migri.fi/en/residence-permit-for-studies",
+      "note": "Manually rechecked 16 Dec 2026. First permit: EUR 800/month; EUR 9,600 for first year if course lasts at least one year, plus unpaid tuition separately. Current 2026 fee shown: EUR 600 online / EUR 750 paper. Applicant needs eligible study place, sufficient funds for entire permit, and compliant insurance. No future job earnings can secure first-permit funds. Recheck live fee in Enter Finland at filing.",
       "source_owner": "Finnish Immigration Service (Migri)",
       "jurisdiction": "National — Finland",
       "category": "Student residence permit",
       "source_type": "Official government guidance",
       "verification_mode": "Manual review against current Migri requirements; check fees, insurance and applicant-specific details at filing",
-      "last_verified": "2026-12-12"
+      "last_verified": "2026-12-16"
     },
     {
       "country": "Sweden",
@@ -1295,8 +1295,8 @@
       "category": "Student financial evidence and sponsor restrictions",
       "source_type": "Official government guidance",
       "verification_mode": "Manual review; first-permit and extension rules differ",
-      "last_verified": "2026-12-12",
-      "note": "Confirms €800/month and €9,600 for a first-year application lasting at least one year. Six-month bank statement; funds generally in applicant's own personal-use account. Private sponsorship promises from relatives/friends/employers are not accepted as proof by themselves; transferred funds may trigger source-of-funds evidence. Tuition is additional if unpaid. Free accommodation and meals can alter the required amount only with institutional evidence."
+      "last_verified": "2026-12-16",
+      "note": "Manually rechecked 16 Dec 2026. EUR 800/month and EUR 9,600 first-year minimum remain unchanged. Six-month bank statement; funds in applicant's own personal-use account. Private sponsor promises/monthly transfers are not sufficient by themselves; origin of transferred funds may be requested. Tuition unpaid is additional. Amendment effective 8 Dec 2026 strengthens the consequences of relying on Finnish social assistance: use after the effective date may lead more readily to withdrawal or refusal of extension; family member receipt may also affect case. This does not automatically cancel every permit; Migri assesses circumstances."
     },
     {
       "country": "Finland",
@@ -1307,8 +1307,8 @@
       "category": "Student work rights and study progress",
       "source_type": "Official government guidance",
       "verification_mode": "Manual review; individual permit conditions and internship status must be checked",
-      "last_verified": "2026-12-12",
-      "note": "Confirms paid work up to an average 30 hours/week (1,560 hours/year); some weeks may exceed if the annual average stays within the cap. Degree-required internship/diploma work is treated separately only when part of the degree. For first study permit, future work cannot secure the required initial funds. Check employer hours and study progress."
+      "last_verified": "2026-12-16",
+      "note": "Manually rechecked 16 Dec 2026. Paid employment any field averages max 30 hours/week over year (1,560 hours/year); some weeks may exceed if yearly average remains within cap. Degree-required practical training/diploma work is exempt only if genuinely part of degree and agreed in advance. Future work cannot secure initial funds. Students must maintain sufficient funds throughout permit validity; social assistance amendment effective 8 Dec 2026 may lead more readily to withdrawal/non-renewal."
     },
     {
       "country": "Sweden",
@@ -1981,6 +1981,30 @@
       "verification_mode": "Manual review; PBGB/Embassy confirmation required",
       "last_verified": "2026-12-16",
       "note": "Manually rechecked 16 Dec 2026. Academy states EUR 880/month in 2026 for student D-visa and TRP planning, and says student support may come from any third party (not only close relatives); bank statements and regular income documents may be used. Institutional guidance is not a binding PBGB decision; confirm accepted sponsor evidence and proof period with the authority."
+    },
+    {
+      "country": "Finland",
+      "name": "Finnish Immigration Service — Student insurance requirements",
+      "url": "https://migri.fi/en/insurance",
+      "source_owner": "Finnish Immigration Service (Migri)",
+      "jurisdiction": "National — Finland",
+      "category": "Student residence permit insurance",
+      "source_type": "Official government guidance",
+      "verification_mode": "Manual review; policy terms assessed individually by Migri",
+      "last_verified": "2026-12-16",
+      "note": "Manually rechecked 16 Dec 2026. Student insurance must be valid on arrival and for the required stay; excess max EUR 300. If studies last less than 2 years, medical expense cover at least EUR 120,000. If studies last at least 2 years, pharmaceutical expense cover at least EUR 40,000. Ordinary travel insurance limited to trips up to 90 days is not sufficient. Migri assesses policy terms individually."
+    },
+    {
+      "country": "Finland",
+      "name": "Finnish Immigration Service — 2026 study residence permit processing fees",
+      "url": "https://migri.fi/en/residence-permit-for-studies",
+      "source_owner": "Finnish Immigration Service (Migri)",
+      "jurisdiction": "National — Finland",
+      "category": "Study residence permit fees",
+      "source_type": "Official government application guidance",
+      "verification_mode": "Manual review; confirm fee in Enter Finland at submission",
+      "last_verified": "2026-12-16",
+      "note": "Current page displays first study residence permit fee EUR 600 for electronic application and EUR 750 for paper application. Fees may change; check Enter Finland before payment."
     }
   ]
 }
