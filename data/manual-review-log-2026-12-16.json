@@ -1,0 +1,71 @@
+{
+  "reviewed_at": "2026-12-16",
+  "purpose": "Human review of 16 December 2026 automated page-text change candidates. Automated text differences are review prompts, not proof of immigration policy changes.",
+  "items": [
+    {
+      "country": "Germany",
+      "source": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying",
+      "result": "reviewed_no_material_change_to_recorded_2026_student_route_figures",
+      "verified_facts": [
+        "The Federal Government study-visa page still states at least EUR 11,904 in a blocked account for 2026, with a scholarship or Declaration of Commitment as alternative evidence routes.",
+        "The same page still states up to 140 full days or 280 half days per year, or up to 20 hours per week, for eligible students.",
+        "The higher-education-place-seeking visa is a separate route with a different financial amount; do not apply that figure to an admitted-student case."
+      ],
+      "counsellor_action": "Keep the current 2026 admitted-student figures. Recheck the 2027 amount, programme admission, and German Embassy Colombo checklist at filing."
+    },
+    {
+      "country": "Belgium",
+      "source": "https://dofi.ibz.be/en/themes/ressortissants-dun-pays-tiers/etudes/favoris/sufficient-means-subsistence",
+      "result": "reviewed_core_2026_2027_amount_unchanged_authority_page_automated_access_blocked",
+      "verified_facts": [
+        "The Immigration Office page presented an automated anti-bot challenge, so its full text could not be reviewed directly.",
+        "The official Study in Flanders guidance continues to state EUR 1,062 per month for 2026-2027 and lists blocked university account, bank guarantee deposit, scholarship and Annex 32 sponsorship as proof routes.",
+        "University of Liège guidance also displays EUR 1,062 net per month for 2026-2027. A 12-month amount at that monthly figure is EUR 12,744; tuition, travel and actual costs remain separate."
+      ],
+      "counsellor_action": "Do not treat the bot-blocked Immigration Office page as a broken or changed rule. Before filing, verify the live IBZ figure and sponsor route for the competent community and institution."
+    },
+    {
+      "country": "Belgium",
+      "source": "https://www.enseignement.uliege.be/cms/c_18155259/en/blocked-account",
+      "result": "candidate_not_confirmed_as_a_material_change",
+      "verified_facts": [
+        "The search-indexed University of Liège page for the 2026-2027 blocked-account route states EUR 1,062 net per month.",
+        "The indexed page describes proof routes including an eligible scholarship/loan, formal undertaking and blocked account; the automated monitor text difference does not by itself establish a changed immigration rule."
+      ],
+      "counsellor_action": "Use the national Immigration Office rules as controlling authority and confirm accepted payment providers and deadlines with the chosen institution."
+    },
+    {
+      "country": "Bulgaria",
+      "source": "https://www.mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-bulgaria",
+      "result": "candidate_not_student_rule_confirmation",
+      "verified_facts": [
+        "The current Ministry of Foreign Affairs page is a general visa information page and explains Bulgaria's Schengen status and general visa application requirements.",
+        "It states Bulgaria issues uniform Schengen visas and describes the 90-days-in-any-180-days short-stay rule; this is not the student D-visa or student residence-permit financial test.",
+        "No change to student financial eligibility or student work rights is inferred from this general-page text difference."
+      ],
+      "counsellor_action": "Keep the student-specific route separate. Obtain the current D-visa and residence-permit checklist and exact funds evidence from the competent Bulgarian mission/Migration Directorate."
+    },
+    {
+      "country": "Poland",
+      "source": "https://study.gov.pl/visa-application",
+      "result": "reviewed_no_material_change_to_recorded_2026_MOS_transition",
+      "verified_facts": [
+        "The official Study.gov.pl page confirms study-purpose temporary residence applications have been electronic through the new MOS portal since 27 April 2026.",
+        "The university must complete and electronically sign its online annex before the student can submit; the student must electronically sign and download the UPO acknowledgement.",
+        "The first study permit is normally 15 months, with exceptions; the page lists PLN 340 stamp duty and PLN 100 residence-card fee, with a possible PLN 50 reduced card fee for eligible students."
+      ],
+      "counsellor_action": "The existing VisaWatch note already records the MOS transition. Check the current MOS guidance, student category, university annex, legal stay deadline and fee reduction before filing."
+    },
+    {
+      "country": "Austria",
+      "source": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/aufenthalt/3/1/Seite.120222",
+      "result": "reviewed_no_material_change_to_recorded_first_application_procedure",
+      "verified_facts": [
+        "The Austrian Government page continues to say that first applications are generally submitted abroad to the competent Austrian representative authority before entry.",
+        "Some categories, including third-country nationals applying for a Residence Permit – Student after lawful entry and stay, may apply in Austria, but an application does not extend the authorised stay.",
+        "The separate OeAD 2026 student checklist confirms EUR 722.58 per month for students under 24 and EUR 1,308.39 per month for students aged 24 or over, with funds generally shown for 12 months in advance."
+      ],
+      "counsellor_action": "Do not generalise the in-country application exception to all Sri Lankan applicants. Verify the exact lawful-entry basis, residence status and 2026 funds evidence for the individual case."
+    }
+  ]
+}
