@@ -415,9 +415,14 @@ jobs:
               raise SystemExit("International budget calculator must support UAE / Dubai and stay within the approved destination scope")
           if "Asia & Middle East" in html or "South Africa" in html or "Philippines" in html or "Singapore" in html:
               raise SystemExit("International budget calculator still lists out-of-scope destinations")
-          for required in ['value="Bulgaria"', 'Bulgaria:"EUR"']:
+          for required in [
+              'value="Malta"', 'value="Finland"', 'value="Ireland"',
+              'value="Switzerland"', 'value="Germany"', 'value="Russia"',
+              'Malta:"EUR"', 'Finland:"EUR"', 'Ireland:"EUR"',
+              'Switzerland:"CHF"', 'Germany:"EUR"', 'Russia:"RUB"',
+          ]:
               if required not in html:
-                  raise SystemExit("International budget calculator is missing verified country/currency handling: " + required)
+                  raise SystemExit("International budget calculator is missing an approved destination/currency: " + required)
           if "!country-budget.html" not in Path(".assetsignore").read_text(encoding="utf-8"):
               raise SystemExit("International budget calculator is not included in Cloudflare static assets")
           if "country-budget.html" not in Path("index.html").read_text(encoding="utf-8"):
