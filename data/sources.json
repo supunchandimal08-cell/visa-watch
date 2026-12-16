@@ -743,8 +743,8 @@
       "category": "Residence permit financial means",
       "source_type": "Official government subsistence table",
       "verification_mode": "Availability monitoring plus manual review of category and student-specific calculation",
-      "last_verified": "2026-12-10",
-      "note": "Official OCMA necessary-subsistence page opened and checked 10 Dec 2026; updated 16 Mar 2026. From 1 Apr 2026 it lists €780/month for cases not assigned a special category. OCMA's separate student-specific Studies page remains dated 22 Apr 2022 and says €500/month; this conflict means neither figure is confirmed as the universal student threshold. Obtain written OCMA/Embassy confirmation."
+      "last_verified": "2026-12-16",
+      "note": "Manually rechecked 16 Dec 2026. OCMA table updated 16 Mar 2026, effective 1 Apr 2026: €780/month is the default residence-permit subsistence amount where no specifically listed category applies; minor child €234/month. Older OCMA student-specific studies page (last updated 21 Feb 2023) still shows €620/month, while University of Latvia's current international-student guidance states €780/month. Use €780/month as prudent planning figure; obtain written OCMA/Embassy confirmation of the precise student category, proof period and evidence for each case."
     },
     {
       "country": "Latvia",
@@ -803,8 +803,8 @@
       "category": "Student residence permit documents",
       "source_type": "Official government guidance — stale page flagged",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10",
-      "note": "Official OCMA student residence page opened and checked 10 Dec 2026; last updated 21 Feb 2023. It lists required subsistence €620/month for the student and €150/month for an accompanying minor, alongside passport, application, photo, criminal-record certificate where relevant, state fee and study agreement. Because this page is older than the general subsistence table updated 16 Mar 2026, confirm the current student-specific figure in writing with OCMA/Embassy before quoting."
+      "last_verified": "2026-12-16",
+      "note": "Manually rechecked 16 Dec 2026. Page last updated 21 Feb 2023 and still displays €620/month (minor €150/month), which conflicts with OCMA's current subsistence table effective 1 Apr 2026 (€780 default; minor €234) and University of Latvia current student guidance (€780/month). Treat €620 as stale; plan using €780/month but obtain written OCMA/Embassy confirmation for the exact student application."
     },
     {
       "country": "Bulgaria",
