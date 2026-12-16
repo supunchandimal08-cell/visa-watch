@@ -472,6 +472,8 @@ jobs:
               "Schengen",
               "long-stay",
               "German Embassy Colombo",
+              "Russia · manual review required",
+              "more than 18 months",
               "not a universal all-in student budget",
               "No visa, job or work-rights guarantee"
           ]
@@ -482,7 +484,9 @@ jobs:
               "https://gdrfad.gov.ae/",
               "https://u.ae/",
               "https://education.ec.europa.eu/",
-              "https://colombo.diplo.de/"
+              "https://colombo.diplo.de/",
+              "https://studyinrussia.ru/en/online-admission/",
+              "https://colombo.kdmid.ru/queue-en/rules.aspx"
           ]:
               if url not in html:
                   raise SystemExit("Missing official authority reference: " + url)
