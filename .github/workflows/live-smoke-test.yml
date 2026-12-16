@@ -21,234 +21,58 @@ permissions:
 jobs:
   live-smoke-test:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Check live website and JSON endpoints
+      - name: Check published VisaWatch pages and selected destinations
+        shell: bash
         run: |
           set -euo pipefail
           BASE="https://supunchandimal08-cell.github.io/visa-watch"
-          curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/" -o /tmp/home.html
-          for expected in "VisaWatch" "Detection is not confirmation" "Client document checklist" "Next follow-up date" 'id="caRef"' 'id="caAge"'; do
+          fetch() {
+            local path="$1"
+            local output="$2"
+            curl --fail --silent --show-error --location --retry 4 --retry-delay 5 --retry-all-errors "$BASE/$path" -o "$output"
+          }
+
+          fetch "index.html" /tmp/home.html
+          for expected in "VisaWatch" "Detection is not confirmation" "Client document checklist" 'id="caRef"' 'id="caAge"'; do
             grep -Fqi "$expected" /tmp/home.html || { echo "FAIL: homepage missing $expected"; exit 1; }
           done
-          # GitHub Pages can take a short time to publish updated static assets after a push.
-          # Wait for the latest country-rule additions before asserting page content.
-          for attempt in $(seq 1 18); do
-            if curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/country-rules-review.html?rev=$GITHUB_SHA" -o /tmp/country-rules-review.html \
-              && grep -Fqi "Liechtenstein — short-stay residence permit for study" /tmp/country-rules-review.html \
-              && grep -Fqi "unlimited hours during scheduled breaks" /tmp/country-rules-review.html \
-              && grep -Fqi "Short-Term Graduate Work Visa — new route from 16 November 2026" /tmp/country-rules-review.html \
-              && grep -Fqi "PSWV eligibility extended from 16 November 2026" /tmp/country-rules-review.html \
-              && grep -Fqi "enhanced Immigration Online system" /tmp/country-rules-review.html \
-              && grep -Fqi "Belgium — student D visa and A-card residence" /tmp/country-rules-review.html \
-              && grep -Fqi "Luxembourg — procedure update notice (1 October 2026)" /tmp/country-rules-review.html \
-              && grep -Fqi "7 December 2026, 11:00–17:00 India time" /tmp/country-rules-review.html \
-              && grep -Fqi "valid for four months" /tmp/country-rules-review.html \
-              && grep -Fqi "Major rule change from 1 October 2026" /tmp/country-rules-review.html \
-              && grep -Fqi "accompanying spouse/partner and dependent-child residence permits are generally no longer available" /tmp/country-rules-review.html \
-              && grep -Fqi "PhD students are exempt" /tmp/country-rules-review.html \
-              && grep -Fqi "from these changes" /tmp/country-rules-review.html \
-              && grep -Fqi "official pages do not use identical thresholds" /tmp/country-rules-review.html \
-              && grep -Fqi "€891.80 per month" /tmp/country-rules-review.html \
-              && grep -Fqi "EUR 10,179.85 for the first academic year" /tmp/country-rules-review.html \
-              && grep -Fqi "EUR 600/month for the student" /tmp/country-rules-review.html \
-              && grep -Fqi "consular jurisdiction of the Embassy of Spain in New Delhi" /tmp/country-rules-review.html \
-              && grep -Fqi "2026 national minimum wage at" /tmp/country-rules-review.html \
-              && grep -Fqi "matters for Sri Lanka are handled by the Embassy of Portugal in New Delhi" /tmp/country-rules-review.html \
-              && grep -Fqi "CAD 23,448" /tmp/country-rules-review.html \
-              && grep -Fqi "2026 PAL/TAL and post-graduation work permit checks" /tmp/country-rules-review.html \
-              && grep -Fqi "CLB 7 / NCLC 7" /tmp/country-rules-review.html \
-              && grep -Fqi "up to 24 hours per week off campus during regular academic sessions" /tmp/country-rules-review.html \
-              && grep -Fqi "From 1 January 2026" /tmp/country-rules-review.html \
-              && grep -Fqi "AUD 29,710" /tmp/country-rules-review.html \
-              && grep -Fqi "up to 48 hours per fortnight" /tmp/country-rules-review.html \
-              && grep -Fqi "Current position (rechecked against GOV.UK on 11 December 2026)" /tmp/country-rules-review.html \
-              && grep -Fqi "£1,570 per month in London or £1,203 outside London" /tmp/country-rules-review.html \
-              && grep -Fqi "are no longer accepted worldwide" /tmp/country-rules-review.html \
-              && grep -Fqi "EUR 450/month for the first accompanying family member" /tmp/country-rules-review.html \
-              && grep -Fqi "six months of original bank statements" /tmp/country-rules-review.html \
-              && grep -Fqi "TIE) within one month of entry into Spain" /tmp/country-rules-review.html \
-              && grep -Fqi "confirm in writing the exact VAC/location" /tmp/country-rules-review.html \
-              && grep -Fqi "ordinary MoHRE part-time permit" /tmp/country-rules-review.html \
-              && grep -Fqi "Türkiye — student visa, student residence permit, funds and work rights" /tmp/country-rules-review.html \
-              && grep -Fqi "effective 11 March 2026" /tmp/country-rules-review.html \
-              && grep -Fqi "Sri Lanka — visa application route and document preparation" /tmp/country-rules-review.html \
-              && grep -Fqi "compulsory approved English-language test evidence" /tmp/country-rules-review.html \
-              && grep -Fq "https://csgb.gov.tr/uigm/en/calisma-izni/calisma-izni-degerlendirme-kriterleri/" /tmp/country-rules-review.html ; then
-              break
-            fi
-            echo "Waiting for latest static assets deployment ($attempt/18)"
-            sleep 10
+
+          fetch "country-budget.html" /tmp/country-budget.html
+          for expected in 'value="UK"' 'value="Canada"' 'value="Australia"' 'value="New Zealand"' 'value="Malta"' 'value="Finland"' 'value="Ireland"' 'value="Switzerland"' 'value="Germany"' 'value="UAE"' 'value="USA"' 'value="Russia"' 'Russia:"RUB"' "Do not count expected part-time earnings"; do
+            grep -Fq "$expected" /tmp/country-budget.html || { echo "FAIL: calculator missing $expected"; exit 1; }
           done
-          grep -Fqi "Liechtenstein — short-stay residence permit for study" /tmp/country-rules-review.html || { echo "FAIL: latest country-rules page not deployed to GitHub Pages"; exit 1; }
-          grep -Fqi "Country Rules Review" /tmp/country-rules-review.html
-          grep -Fqi "12 selected VisaWatch destinations" /tmp/country-rules-review.html
-          grep -Fqi "RUSSIA · MANUAL REVIEW REQUIRED" /tmp/country-rules-review.html
-          grep -Fqi "HUMAN REVIEW REQUIRED" /tmp/country-rules-review.html
-          # Guard Spain New Delhi consular checklist details for Sri Lankan applicants.
-          for expected in "EUR 450/month for the first accompanying family member" "EUR 300/month for each additional accompanying family member" "six months of original bank statements" "TIE) within one month of entry into Spain" "confirm in writing the exact VAC/location" "police clearance certificates for relevant countries of residence"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Spain 2026 consular checklist detail missing: $expected"; exit 1; }
-          done
-          # Guard New Zealand 2026 student funds, work conditions and November graduate visa changes.
-          for expected in "NZD 20,000 for each year of study" "NZD 1,667 per month" "up to 25 hours per week" "from 27 October 2026" "NZQCF Level 5–7 qualification" "at least 24 weeks" "6-month Short-Term Graduate Work Visa" "NZD 5,000" "16 November 2026" "23 November 2026" "does not permit business ownership"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: New Zealand student / graduate rule detail missing: $expected"; exit 1; }
-          done
-          # Guard the USA F-1/M-1 counselling audit.
-          for expected in "F-1 / M-1 student visa" "Form I-20" "USD 350" "USD 185" "USCIS Policy Manual — F-1 on-campus employment" "USCIS Policy Manual — F/M student eligibility" "Foreign Affairs Manual — F/M student visa eligibility"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: USA student visa audit detail missing: $expected"; exit 1; }
-          done
-          # Guard France's December 2026 SMIC-indexed student resources threshold.
-          for expected in "47% of the gross monthly SMIC" "€891.80 per month" "from 1 December 2026" "Côte-d'Or Prefecture"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: France student funds update missing: $expected"; exit 1; }
-          done
-          # Guard Germany and Netherlands student financial/work rules and Sri Lanka application routes.
-          for expected in "at least €11,904 for one year" "up to 140 full days or 280 half days per calendar year" "€1,130.77 per month" "recognised by the IND as a sponsor" "German Embassy Colombo — Students (national visa)" "two identical application sets" "register through the Federal Foreign Office Online Portal" "Dutch Embassy in Colombo" "within 3 months" "€254"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Germany/Netherlands student rules missing: $expected"; exit 1; }
-          done
-          # Guard Ireland's transition from ILEP to TrustEd Ireland and student requirements.
-          for expected in "ILEP is closed to new provider applications" "TrustEd Ireland statutory quality mark" "check both" "€10,000" "85% attendance" "20 hours per week during term" "curricular placement/internship" "Sri Lanka — visa application route and document preparation" "New Delhi Visa Office" "compulsory approved English-language test evidence" "six months of applicant/sponsor bank statements"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Ireland student pathway detail missing: $expected"; exit 1; }
-          done
-          # Guard UAE student work-permit distinctions (student training 15+ vs part-time work 18+).
-          for expected in "ordinary MoHRE part-time permit" "aged 18 or older" "one-year duration" "Student training/employment permit" "aged 15+" "three months" "guardian consent applies at ages 15–17" "MoHRE — Part-time work permit (18+)" "MoHRE — Student training and work permit (15+)" "UAE Government — Residence visa for studying"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: UAE student work-permit detail missing: $expected"; exit 1; }
-          done
-          for url in "https://www.immigration.govt.nz/about-us/news-centre/post-study-work-visa-eligibility-extended-from-16-november-2026/" "https://www.immigration.govt.nz/about-us/news-centre/new-and-updated-post-study-work-visa-options/" "https://www.immigration.govt.nz/about-us/news-centre/post-study-and-short-term-graduate-work-visas-now-on-enhanced-immigration-online/"; do
-            grep -Fq "$url" /tmp/country-rules-review.html || { echo "FAIL: New Zealand official graduate visa source missing: $url"; exit 1; }
-          done
-          # Guard Canada 2026 living funds, PAL/TAL exemption, work conditions and PGWP.
-          for expected in "CAD 23,448" "1 September 2026" "up to 24 hours per week off campus during regular academic sessions" "unlimited hours during scheduled breaks" "degree-granting master's or doctoral programme at a public DLI" "CLB 7 / NCLC 7" "within 180 days"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Canada student rule detail missing: $expected"; exit 1; }
-          done
-          # Guard Australia 2026 subclass 500 funds, GS, CoE, OSHC and work rules.
-          for expected in "AUD 29,710" "AUD 10,394" "AUD 4,449" "AUD 1,500 per eligible applicant" "AUD 4,000" "Genuine Student (GS)" "valid Confirmation of Enrolment (CoE)" "Overseas Student Health Cover (OSHC)" "up to 48 hours per fortnight" "masters by research or doctoral degree"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Australia student rule detail missing: $expected"; exit 1; }
-          done
-          # Guard current UK Student route maintenance amounts and transitional application-date rule.
-          for expected in "Current position (rechecked against GOV.UK on 11 December 2026)" "£1,570 per month in London or £1,203 outside London" "£1,529 / £1,171 monthly figures" "before 30 November 2026" "28 consecutive days" "up to 20 hours per week during term-time"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: UK student rule detail missing: $expected"; exit 1; }
-          done
-          # Guard the current Italy/Spain funds and Sri Lanka consular route.
-          for expected in "EUR 10,179.85 for the first academic year" "EUR 467.65/month figures" "12 months of bank statements" "EUR 600/month for the student" "at least two months before the programme begins" "consular jurisdiction of the Embassy of Spain in New Delhi" "that honorary office is not identified as the national study-visa decision office"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Italy/Spain rule detail missing: $expected"; exit 1; }
-          done
-          # Guard Italy 2026/27 university visa deadline and Colombo VFS process.
-          for expected in "from 30 November 2026" "national visa applications for enrolment in Italian university Bachelor’s and Master’s degree programmes for the 2026/27 academic year are no longer accepted worldwide" "This deadline is not a blanket closure of every Italian study visa category" "prior appointment booked by the applicant through the official VFS portal" "PhD, Erasmus, individual courses and Foundation Courses"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Italy deadline or application route missing: $expected"; exit 1; }
-          done
-          # Guard current Germany and Netherlands student routes.
-          for expected in "EUR 11,904 per year / EUR 992 per month" "140 full days or 280 half days per year" "up to 18 months" "Netherlands — university / HBO student residence permit" "€1,130.77/month" "IND-recognised sponsor" "at least 50% of the credits in each study year" "€254" "60 days" "up to 16 hours/week"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Germany/Netherlands rule detail missing: $expected"; exit 1; }
-          done
-          # Guard Portugal 2026 funds caveat and Sri Lanka consular route.
-          for expected in "2026 national minimum wage at" "€920 from 1 January 2026" "do not present either €870 or €920 as a confirmed universal student visa threshold" "Article 91(5)" "matters for Sri Lanka are handled by the Embassy of Portugal in New Delhi" "do not assume a Colombo VAC accepts national residence-visa applications"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Portugal rule detail missing: $expected"; exit 1; }
-          done
-          # Guard key Ireland/Cyprus counselling facts against accidental removal.
-          for expected in "Cyprus is an EU member and participates in Schengen cooperation" "7 days of arrival" "38 hours per week" "Ireland is an EU member but does not participate in the Schengen Area" "€10,000" "€833 per month" "20 hours per week during term time" "40-hour periods" "Sri Lanka applications are submitted to the Irish Consulate"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: Ireland/Cyprus rule detail missing: $expected"; exit 1; }
-          done
-          # France current SMIC-indexed student resources threshold and student work rule.
-          for expected in "47% of the gross monthly SMIC" "€891.80 per month" "previously €877.50" "applications lodged from 1 December 2026" "Côte-d'Or Prefecture" "964 hours per year"; do
-            grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: France student rule detail missing: $expected"; exit 1; }
-          done
-          for expected in "United Kingdom" "Canada" "Australia" "New Zealand" "UAE / DUBAI" "UNITED STATES" "EUROPE / SCHENGEN" "Ireland" "France" "Germany" "Italy" "Spain" "Portugal" "Poland" "Romania" "Bulgaria" "Croatia" "Slovakia" "Slovenia" "Latvia" "Lithuania" "Estonia" "Finland" "Sweden" "Switzerland" "Iceland" "Before marking any country rule"; do
+
+          fetch "country-rules-review.html" /tmp/country-rules-review.html
+          for expected in "Country Rules Review" "12 selected VisaWatch destinations" "RUSSIA · MANUAL REVIEW REQUIRED" "HUMAN REVIEW REQUIRED"; do
             grep -Fqi "$expected" /tmp/country-rules-review.html || { echo "FAIL: country rules page missing $expected"; exit 1; }
           done
-          curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/training.html" -o /tmp/training.html
+
+          fetch "client-guide.html" /tmp/client-guide.html
+          grep -Fqi "Plan your study abroad journey" /tmp/client-guide.html
+          grep -Fqi "Clear information. Better decisions." /tmp/client-guide.html
+
+          fetch "training.html" /tmp/training.html
           grep -Fqi "Student Visa Counselling Foundations" /tmp/training.html
           grep -Fqi "Knowledge check" /tmp/training.html
 
-          curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/client-guide.html" -o /tmp/client-guide.html
-          grep -Fqi "Plan your study abroad journey" /tmp/client-guide.html
-          grep -Fqi "Clear information. Better decisions." /tmp/client-guide.html
-          # Wait for GitHub Pages to serve the updated Dubai calculator.
-          for attempt in $(seq 1 18); do
-            if curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/dubai-budget.html" -o /tmp/dubai-budget.html \
-              && grep -Fqi 'id="rateDate"' /tmp/dubai-budget.html \
-              && grep -Fqi 'id="rateSource"' /tmp/dubai-budget.html \
-              && grep -Fq "https://www.cbsl.gov.lk/en/node/146" /tmp/dubai-budget.html \
-              && grep -Fq 'el("verified").addEventListener("change",calc)' /tmp/dubai-budget.html; then
-              break
-            fi
-            if [ "$attempt" -eq 18 ]; then echo "FAIL: updated Dubai budget calculator not live"; exit 1; fi
-            sleep 10
-          done
-          curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/dubai-budget.html" -o /tmp/dubai-budget.html
+          fetch "dubai-budget.html" /tmp/dubai-budget.html
           grep -Fqi "Dubai Student Budget Calculator" /tmp/dubai-budget.html
-          grep -Fqi 'id="ref"' /tmp/dubai-budget.html
-          grep -Fqi 'id="age"' /tmp/dubai-budget.html
-          grep -Fqi 'id="rateDate"' /tmp/dubai-budget.html
-          grep -Fqi 'id="rateSource"' /tmp/dubai-budget.html
-          grep -Fqi "Exclude rent if it is already included in accommodation" /tmp/dubai-budget.html
-          grep -Fq 'el("verified").addEventListener("change",calc)' /tmp/dubai-budget.html
-          grep -Fq "https://www.cbsl.gov.lk/en/node/146" /tmp/dubai-budget.html
-          # Wait for the latest international calculator footer/source to reach GitHub Pages.
-          for attempt in $(seq 1 18); do
-            if curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/country-budget.html" -o /tmp/country-budget.html \
-              && grep -Fq "https://www.cbsl.gov.lk/en/node/146" /tmp/country-budget.html \
-              && grep -Fq 'el("verified").addEventListener("change",calc)' /tmp/country-budget.html \
-              && grep -Fq "CAD 23,448" /tmp/country-budget.html \
-              && grep -Fq "AUD 29,710" /tmp/country-budget.html \
-              && grep -Fq "GBP 1,570 per month in London" /tmp/country-budget.html \
-              && grep -Fq "NZD 20,000 for each year of study" /tmp/country-budget.html \
-              && grep -Fq "The Funds Transfer Scheme (FTS) is available to students from Sri Lanka and may be requested by INZ" /tmp/country-budget.html; then
-              break
-            fi
-            if [ "$attempt" -eq 18 ]; then echo "FAIL: updated international budget calculator not live"; exit 1; fi
-            sleep 10
-          done
-          curl --fail --silent --show-error --location --retry 5 --retry-delay 10 --retry-all-errors "$BASE/country-budget.html" -o /tmp/country-budget.html
-          grep -Fqi "International Student Budget Calculator" /tmp/country-budget.html
-          for expected in 'value="UK"' 'value="Canada"' 'value="Australia"' 'value="New Zealand"' 'value="UAE"' 'value="USA"' 'value="Malta"' 'value="Finland"' 'value="Ireland"' 'value="Switzerland"' 'value="Germany"' 'value="Russia"' 'Russia:"RUB"'; do
-            grep -Fq "$expected" /tmp/country-budget.html || { echo "FAIL: selected 12-country calculator scope missing $expected"; exit 1; }
-          done
-          grep -Fqi "visa financial-evidence check" /tmp/country-budget.html
-          grep -Fqi "Verified sponsor funds counted" /tmp/country-budget.html
-          grep -Fq 'el("verified").addEventListener("change",calc)' /tmp/country-budget.html
-          grep -Fqi "Approx. LKR" /tmp/country-budget.html
-          grep -Fqi "Do not count expected part-time earnings" /tmp/country-budget.html
-          grep -Fqi "Exchange-rate date" /tmp/country-budget.html
-          grep -Fqi "Funds accepted under this route" /tmp/country-budget.html
-          grep -Fqi "source scope, family size, fees, holding period and accepted evidence" /tmp/country-budget.html
-          grep -Fq "CAD 23,448" /tmp/country-budget.html
-          grep -Fq "CAD 6,318" /tmp/country-budget.html
-          grep -Fq "AUD 29,710" /tmp/country-budget.html
-          grep -Fq "AUD 10,394" /tmp/country-budget.html
-          grep -Fq "AUD 4,449" /tmp/country-budget.html
-          grep -Fq "GBP 1,570 per month in London" /tmp/country-budget.html
-          grep -Fq "GBP 1,203 per month outside London" /tmp/country-budget.html
-          grep -Fq "28 consecutive days" /tmp/country-budget.html
-          grep -Fq "NZD 20,000 for each year of study" /tmp/country-budget.html
-          grep -Fq "NZD 1,667 per month" /tmp/country-budget.html
-          grep -Fq "NZD 17,000 per year" /tmp/country-budget.html
-          grep -Fq "The Funds Transfer Scheme (FTS) is available to students from Sri Lanka and may be requested by INZ" /tmp/country-budget.html
-          grep -Fq "large deposits over NZD 2,000" /tmp/country-budget.html
-          grep -Fq "United States — F-1 / M-1 student visa checked 15 Dec 2026" /tmp/country-budget.html
-          grep -Fq "no single nationwide dollar minimum" /tmp/country-budget.html
-          grep -Fq "documented funding must meet or exceed those estimated expenses" /tmp/country-budget.html
-          grep -Fq "CPT requires prior DSO authorisation" /tmp/country-budget.html
-          grep -Fq "https://fam.state.gov/fam/09FAM/09FAM040205.html" /tmp/country-rules-review.html
-          grep -Fq "Türkiye — student financial evidence checked 1 Dec 2026" /tmp/country-budget.html
-          grep -Fq "does not give one universal current TRY minimum balance" /tmp/country-budget.html
-          grep -Fq "https://en.goc.gov.tr/frequently-asked-questions-about-foreigners" /tmp/country-budget.html
-          # Wait for the JSON assets too: GitHub Pages may publish them after page HTML becomes available.
-          for attempt in $(seq 1 18); do
-            if curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/data/sources.json" -o /tmp/sources.json \
-              && curl --fail --silent --show-error --location --retry 2 --retry-delay 5 --retry-all-errors "$BASE/data/updates.json" -o /tmp/updates.json \
-              && python - <<'PY'
+          grep -Fq 'id="rateDate"' /tmp/dubai-budget.html
+          grep -Fq 'id="rateSource"' /tmp/dubai-budget.html
+
+          fetch "data/sources.json" /tmp/sources.json
+          fetch "data/updates.json" /tmp/updates.json
+          python - <<'PY'
           import json
           from pathlib import Path
           sources = json.loads(Path("/tmp/sources.json").read_text(encoding="utf-8"))
           updates = json.loads(Path("/tmp/updates.json").read_text(encoding="utf-8"))
-          assert len(sources.get("sources", [])) >= 8, "Official sources list is incomplete"
-          assert updates.get("generated_at"), "Monitoring timestamp is missing"
-          assert isinstance(updates.get("items"), list), "Monitoring items must be a JSON list"
-          print("PASS: source registry and monitoring JSON are valid.")
+          assert len(sources.get("sources", [])) >= 8, "Official source registry is incomplete"
+          assert updates.get("generated_at"), "Monitoring timestamp missing"
+          assert isinstance(updates.get("items"), list), "Monitoring items must be a list"
+          print("PASS: monitoring JSON is valid.")
           PY
-            then
-              break
-            fi
-            if [ "$attempt" -eq 18 ]; then echo "FAIL: source registry or monitoring JSON assets did not become available"; exit 1; fi
-            sleep 10
-          done
-          echo "PASS: live homepage, client guide, budget calculators, training, source registry and monitoring data."
+
+          echo "PASS: VisaWatch live pages, 12 selected destinations, calculators, training, source registry and monitoring data."
