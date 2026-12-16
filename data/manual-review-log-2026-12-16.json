@@ -375,6 +375,21 @@
         "Current student work permission, migration-registration deadlines, visa extension procedure, fees, and the Colombo-specific student visa checklist have not yet been sufficiently confirmed from the reviewed sources. Do not provide a definitive work-hours figure or promise employment until the Russian Embassy and admitting university confirm the applicant's route."
       ],
       "counsellor_action": "For Sri Lankan applicants, first confirm the university's recognition/status, programme, language of instruction, tuition, accommodation, admission conditions and written funding requirements. Obtain the university-issued invitation and follow the current Russian Embassy Colombo study-visa checklist and appointment process. Check passport validity (more than 18 months), HIV/medical evidence and Russian translations/notarisation with the university and consular section. Do not quote a universal financial threshold or work-hours allowance until officially confirmed; do not count expected part-time earnings as available funds and never promise a job."
+    },
+    {
+      "country": "Ireland",
+      "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/ ; https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-fee-paying-private-primary-or-secondary-school/information-on-student-finances/ ; https://www.irishimmigration.ie/registering-your-immigration-permission/information-on-registering/immigration-permission-Stamps/",
+      "result": "manual_review_reconfirmed_december_2026_official_ISD_student_FAQ_and_finance_requirements",
+      "verified_facts": [
+        "The official ISD student FAQ page states that the non-EEA student pathway guidance was updated in December 2026.",
+        "Eligible non-EEA students holding Stamp 2 may work up to 20 hours per week during term time and up to 40 hours per week during the specified holiday periods: June, July, August and September, and 15 December to 15 January. These limits apply to Stamp 2 conditions, not automatically to every course or permission.",
+        "For visa-required students on academic courses resulting in residence longer than eight months, ISD requires immediate access to at least EUR 10,000 for the first academic year, in addition to course fees, and ready access to the same level for each subsequent year. For stays shorter than eight months, the published amount is EUR 833 per month or EUR 6,665, whichever is lower.",
+        "ISD requires documentary evidence of funds; its finance guidance describes six months of bank statements and explanations for large or irregular deposits. Sponsor relationship and sponsor financial capacity must be documented. Credit cards are not accepted as proof of finances.",
+        "Non-EEA students staying more than 90 days must register immigration permission. ISD student FAQ currently lists a EUR 300 registration fee; recheck the live payment/registration instructions before filing.",
+        "Sri Lankan long-stay study visa applicants must follow the current AVATS instructions and the designated New Delhi Visa Office route for Sri Lanka, as shown by ISD overseas visa-office guidance and the Embassy of Ireland student checklist. Confirm VFS submission arrangements and current checklist version before directing a client.",
+        "The ordinary student route requires an eligible full-time programme and does not allow students to rely on casual employment to meet the required initial financial evidence. Check both the live ILEP and TrustEd Ireland eligible-programme lists for the exact programme, provider and intake."
+      ],
+      "counsellor_action": "Before counselling, save the exact programme eligibility result from ILEP and/or TrustEd Ireland with the check date; confirm full-time status, award level, campus and intake. Explain the EUR 10,000 plus fees rule (or the shorter-course formula) and obtain six months of applicant/sponsor bank evidence. Confirm Stamp 2 eligibility, holiday periods, registration fee and the current NDVO/VFS checklist. Never include expected part-time wages in funds or promise employment."
     }
   ]
 }
