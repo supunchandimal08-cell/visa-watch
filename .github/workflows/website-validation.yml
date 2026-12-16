@@ -88,8 +88,8 @@ jobs:
 
           import re
           html = Path("index.html").read_text(encoding="utf-8")
-          assert "fetch('./data/sources.json'" in html, "Website must load the deployed sources JSON"
-          assert "fetch('./data/updates.json'" in html, "Website must load the deployed updates JSON"
+          assert "fetchWithTimeout('./data/sources.json')" in html, "Website must load the deployed sources JSON"
+          assert "fetchWithTimeout('./data/updates.json')" in html, "Website must load the deployed updates JSON"
           assert "Detection is not confirmation" in html, "Required monitoring disclaimer is missing"
           assert "Pending human review" in html, "Human-review status language is missing"
           assert "raw.githubusercontent.com/supunchandimal08-cell/visa-watch/main/data/updates.json" not in html, "Website still depends on GitHub raw JSON"
