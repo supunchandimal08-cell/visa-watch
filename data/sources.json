@@ -338,15 +338,15 @@
     },
     {
       "country": "Switzerland",
-      "name": "Geneva Canton — Student permit for non-EU nationals",
+      "name": "Geneva canton — Student permit for non-EU/EFTA nationals",
       "url": "https://www.ge.ch/en/ask-student-permit/student-permit-nationals-non-eu-country",
-      "source_owner": "Canton of Geneva — Office cantonal de la population et des migrations",
-      "jurisdiction": "Cantonal — Geneva, Switzerland",
-      "category": "Student residence permit and funds",
+      "source_owner": "Geneva Cantonal Office for Population and Migration",
+      "jurisdiction": "Cantonal — Geneva only, Switzerland",
+      "category": "Student residence permit and ancillary work",
       "source_type": "Official cantonal government guidance",
-      "verification_mode": "Availability monitoring plus manual review; not transferable to other cantons",
-      "last_verified": "2026-12-08",
-      "note": "Geneva page updated 2 December 2026. Use only as a Geneva example; the competent canton determines funds, documents, residence and work authorisation."
+      "verification_mode": "Manual canton-specific review; check the actual canton before counselling",
+      "last_verified": "2026-12-16",
+      "note": "Manually reviewed 16 Dec 2026; page updated 2 Dec 2026. For Geneva only: sufficient funds required; permit duration/course-specific; work only for students registered at Swiss higher-education institutions, no earlier than 6 months after course start, max 15 hours/week and 40 hours during university holidays, with prior cantonal authorisation and school support letter. Do not generalise to other cantons or all private providers."
     },
     {
       "country": "Malta",
@@ -897,18 +897,6 @@
       "category": "Student work rights, arrival and living-cost planning",
       "source_type": "Official government education portal",
       "verification_mode": "Manual review of published official guidance; applicant-specific and consular details still require confirmation",
-      "last_verified": "2026-12-16"
-    },
-    {
-      "country": "Switzerland",
-      "name": "Geneva canton — Student permit for non-EU/EFTA nationals",
-      "url": "https://www.ge.ch/en/ask-student-permit/student-permit-nationals-non-eu-country",
-      "source_owner": "Geneva Cantonal Office for Population and Migration",
-      "jurisdiction": "Cantonal — Geneva only, Switzerland",
-      "category": "Student residence permit and ancillary work",
-      "source_type": "Official cantonal government guidance",
-      "note": "Manually reviewed 16 Dec 2026; page updated 2 Dec 2026. For Geneva only: sufficient funds required; permit duration/course-specific; work only for students registered at Swiss higher-education institutions, no earlier than 6 months after course start, max 15 hours/week and 40 hours/week during university holidays, with prior cantonal authorisation and school support letter. Do not generalise to other cantons or all private providers.",
-      "verification_mode": "Manual canton-specific review; check the actual canton before counselling",
       "last_verified": "2026-12-16"
     }
   ]
