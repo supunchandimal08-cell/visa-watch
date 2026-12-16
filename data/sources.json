@@ -154,7 +154,7 @@
       "category": "Study visa and residence pathway",
       "source_type": "Official federal government information portal",
       "verification_mode": "Availability-only automated check; verify statutory amounts and permit-specific conditions",
-      "last_verified": "2026-12-12"
+      "last_verified": "2026-12-16"
     },
     {
       "country": "Netherlands",
@@ -454,7 +454,7 @@
       "category": "Student national visa",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10"
+      "last_verified": "2026-12-16"
     },
     {
       "country": "Luxembourg",
@@ -660,7 +660,7 @@
       "source_type": "Official national education/internationalisation agency guidance",
       "note": "Manually rechecked 12 Dec 2026 against OeAD's live 2026 checklist. Monthly maintenance: under 24 €722.58; age 24+ €1,308.39; couple €2,064.12; each child €201.88. Funds generally shown for up to 12 months in advance in an account accessible from Austria; accommodation above €386.43/month requires additional funds, plus all-risk health insurance. Sponsor funds can be combined but source and availability evidence may be requested, including six-month bank statements and sponsor income/support declaration. OeAD lists application fee €218 and student insurance premium €78.84/month for eligible students after arrival/enrolment. Student work requires employer-applied AMS permit, up to 20 hours/week without labour-market test. Verify age/date, category, fee and requirements before filing; 2027 thresholds may change.",
       "verification_mode": "Manual review against live official OeAD checklist; recheck thresholds and applicant-specific documents before filing",
-      "last_verified": "2026-12-12"
+      "last_verified": "2026-12-16"
     },
     {
       "country": "Czechia",
@@ -839,7 +839,7 @@
       "category": "Study visa and temporary residence procedure",
       "source_type": "Official government guidance",
       "verification_mode": "Official MOS, Study.gov.pl and Embassy of Poland in India pages rechecked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-14",
+      "last_verified": "2026-12-16",
       "note": "14 Dec 2026 recheck: study temporary residence applications electronically through MOS from 27 Apr 2026; university digital annex, applicant e-signature and UPO required; later in-person passport/fingerprint attendance possible. PLN 340 stamp duty plus separate residence-card fee (PLN 100 standard; PLN 50 reduction may apply). Do not confuse MOS with initial D visa filing through e-Konsulat/VAC."
     },
     {
@@ -1235,7 +1235,7 @@
       "category": "Initial residence-permit application procedure",
       "source_type": "Official government guidance",
       "verification_mode": "Manual review; competent mission and individual application location must be checked",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "note": "Official first-application procedure: residence-permit applications are generally lodged in person at the competent Austrian representative authority abroad before entry; jurisdiction depends on applicant residence. A pending application does not extend authorised stay. Sri Lankan residents must also follow the Austrian Embassy New Delhi's current student-specific instructions."
     },
     {
@@ -1259,7 +1259,7 @@
       "category": "Student D visa, solvency evidence and arrival registration",
       "source_type": "Official regional higher-education guidance",
       "verification_mode": "Manual review; institution-specific requirements must be checked",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "note": "For 2026/27, publishes €1,062/month minimum proof of solvency. Lists four methods: blocked university account (12 months), bank guarantee deposit, scholarship, or Annex 32 sponsorship. For stays over 90 days, most non-EEA students need a national D visa before travel; do not enter on a tourist C visa intending to study long-term. Requires admission, passport with at least 12 months validity at application, solvency, good-conduct certificate, medical certificate and supplementary administrative-fee proof. Check the responsible mission and exact institution route."
     },
     {
