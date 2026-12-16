@@ -610,9 +610,9 @@
       "jurisdiction": "National — Malta",
       "category": "Student residence eligibility and financial evidence",
       "source_type": "Official government immigration guidance",
-      "note": "Official Identità Study FAQ opened 10 Dec 2026. Student residence proof: previous 3 months bank statements or transfer receipts; funds at least 60% of national equivalised income threshold by household size, pro-rated for shorter course; exact amount cannot be confirmed in advance and is assessed individually.",
+      "note": "Manually rechecked 16 Dec 2026. Identità FAQ: previous 3 months bank statements or transfer receipts; study-residence funds at least 60% of national equivalised income threshold calculated by household size, pro-rated for shorter courses; exact amount is assessed individually and cannot be quoted as one universal fixed amount. Also confirms €100,000 health insurance and accommodation evidence rules; check current case-specific checklist.",
       "verification_mode": "Availability/page-text monitoring; manual legal and case-specific verification required",
-      "last_verified": "2026-12-10"
+      "last_verified": "2026-12-16"
     },
     {
       "country": "Malta",
@@ -622,9 +622,9 @@
       "jurisdiction": "National — Malta",
       "category": "Student employment and work authorisation",
       "source_type": "Official government immigration guidance",
-      "note": "Official guidance on Jobsplus employment licence and student work limits. Compare with the current Form N.01 checklist because published official materials show differing 15/20-hour limits.",
+      "note": "Manually rechecked 16 Dec 2026. Current Identità Central Visa Unit page: full-time MQRIC-recognised MQF Level 5+ higher-education students may work up to 20h/week from first year after residence permit issuance and with Jobsplus licence; other courses >90 days may work up to 20h/week only after 3 months, subject to Jobsplus sectors/labour-market test. The linked Form N.01 Version 2.2 dated 20 Sep 2024 still states max 15h/week for study residence permit holders. Official-source conflict remains unresolved; do not give a universal limit. Confirm exact issued permit/licence condition in writing.",
       "verification_mode": "Availability/page-text monitoring; manual confirmation of permit condition and Jobsplus licence required",
-      "last_verified": "2026-12-09"
+      "last_verified": "2026-12-16"
     },
     {
       "country": "Malta",
@@ -646,9 +646,9 @@
       "jurisdiction": "National — Malta",
       "category": "Study residence permit documents and work conditions",
       "source_type": "Official government checklist (PDF)",
-      "note": "Official Identità Form N.01 opened 10 Dec 2026. Checklist indicates 15 hours/week student work condition, conflicting with current Identità FAQ and employment page stating 20 hours/week; retain Needs review and follow exact issued permit/licence until written confirmation.",
+      "note": "Manually re-opened 16 Dec 2026. Linked PDF is Form N.01 Version 2.2 dated 20 Sep 2024; it states study residence permit holders may work max 15h/week with an employment licence. Current Identità Central Visa Unit web guidance states up to 20h/week for eligible MQF Level 5+ higher-education students and for other courses >90 days after 3 months, subject to licence. Treat as official-source discrepancy and follow written Identità/Jobsplus confirmation and exact permit condition.",
       "verification_mode": "Availability-only automated check; manual PDF version and condition verification required",
-      "last_verified": "2026-12-10"
+      "last_verified": "2026-12-16"
     },
     {
       "country": "Austria",
