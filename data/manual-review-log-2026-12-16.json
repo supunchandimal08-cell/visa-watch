@@ -66,6 +66,19 @@
         "The separate OeAD 2026 student checklist confirms EUR 722.58 per month for students under 24 and EUR 1,308.39 per month for students aged 24 or over, with funds generally shown for 12 months in advance."
       ],
       "counsellor_action": "Do not generalise the in-country application exception to all Sri Lankan applicants. Verify the exact lawful-entry basis, residence status and 2026 funds evidence for the individual case."
+    },
+    {
+      "country": "Canada",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+      "result": "manual_browser_review_confirms_2026_2027_financial_and_work_core_figures",
+      "verified_facts": [
+        "IRCC states that applicants applying on or after 1 September 2026 need CAD 23,448 for one person outside Quebec for first-year living expenses; tuition and transportation are additional.",
+        "IRCC requires evidence of funds for tuition, living expenses and return transportation without relying on work in Canada. For programmes longer than one year, the applicant must explain how the full duration will be funded.",
+        "IRCC gives examples including six months of bank statements with source-of-funds evidence and sponsor support documents; the list is not exhaustive.",
+        "Eligible students may work up to 24 hours per week off campus during regular academic sessions and unlimited hours during scheduled breaks, subject to eligibility and study-permit conditions.",
+        "ESL/FSL-only students, general-interest-course students and students taking only prerequisite courses for entry into a full-time programme are not eligible for off-campus work under the listed criteria; students cannot work before their programme begins."
+      ],
+      "counsellor_action": "Use CAD 23,448 only for applications filed on or after 1 September 2026 outside Quebec; calculate Quebec separately. Add tuition and travel, assess the source and availability of funds for the whole programme, verify the DLI and exact permit conditions, and never count anticipated part-time earnings as proof of funds."
     }
   ]
 }
