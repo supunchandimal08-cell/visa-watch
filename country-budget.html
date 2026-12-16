@@ -117,7 +117,7 @@
 const ids=["ref","age","country","currency","rate","rateDate","rateSource","visaRequired","visaEligible","visaRuleDate","visaSource","budget","tuition","visa","health","housing","living","travel","other","sponsor","verified"];
 const el=id=>document.getElementById(id), n=id=>Math.max(0,Number(el(id).value)||0);
 const fmt=x=>new Intl.NumberFormat("en",{maximumFractionDigits:0}).format(Math.round(x));
-const currencyDefaults={UK:"GBP",USA:"USD",Canada:"CAD",Australia:"AUD","New Zealand":"NZD",Malta:"EUR",Finland:"EUR",Ireland:"EUR",Switzerland:"CHF",Germany:"EUR",Russia:"RUB","UAE / Dubai":"AED"};
+const currencyDefaults={UK:"GBP",USA:"USD",Canada:"CAD",Australia:"AUD","New Zealand":"NZD",Malta:"EUR",Finland:"EUR",Ireland:"EUR",Switzerland:"CHF",Germany:"EUR",Russia:"RUB",UAE:"AED"};
 let activeCountry=el("country").value;
 function setCurrency(countryChanged=false){const country=el("country").value;if(countryChanged&&country!==activeCountry){["rate","rateDate","rateSource","tuition","visa","health","housing","living","travel","other","sponsor","visaRequired","visaEligible","visaRuleDate","visaSource"].forEach(id=>el(id).value="");el("verified").checked=false;el("visaEvidenceVerified").checked=false;activeCountry=country;}el("currency").value=currencyDefaults[country]||"";el("outcountry").textContent=el("country").selectedOptions[0].text;document.querySelectorAll(".cur").forEach(x=>x.textContent=el("currency").value.trim().toUpperCase()||"local currency");calc();}
 function calc(){
