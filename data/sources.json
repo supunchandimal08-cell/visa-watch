@@ -185,13 +185,13 @@
       "country": "USA",
       "name": "U.S. Embassy Colombo — Nonimmigrant visa instructions",
       "url": "https://travel.state.gov/content/travel/en/us-visas/Supplements/Supplements_by_Post/CLM-Colombo.html",
-      "note": "Manual review required. Confirm current appointment, document-delivery registration, designated medical examination and 221(g) instructions for Sri Lankan applicants. Embassy page last updated 1 September 2026 when checked. Availability-only monitoring does not confirm current appointment slots or interpret individual instructions.",
+      "note": "Rechecked 18 Dec 2026; the Embassy page itself still displays Last Updated: 1 September 2026. It instructs applicants to register for document delivery, schedule the required medical examination with a designated physician, use the relevant pre-interview checklist, and follow interview/221(g) instructions. Important scope warning: the detailed medical and document checklist shown on this page is principally for immigrant-visa applicants; do not present it as the F-1 student/nonimmigrant checklist. For F-1 applicants, verify the current DS-160, appointment, fee, and any case-specific instructions through the official nonimmigrant appointment process and the Embassy's current Visa Navigator. Appointment availability is not confirmed by this page.",
       "source_owner": "U.S. Department of State — U.S. Embassy Colombo",
       "jurisdiction": "Sri Lanka — U.S. consular post",
-      "category": "Local interview and medical process",
+      "category": "Sri Lanka consular post process — page contains immigrant-visa-specific checklist",
       "source_type": "Official government post instructions",
       "verification_mode": "Availability-only automated check; manual review required",
-      "last_verified": "2026-11-25"
+      "last_verified": "2026-12-18"
     },
     {
       "country": "USA",
@@ -898,7 +898,8 @@
       "category": "Student work rights, arrival and living-cost planning",
       "source_type": "Official government education portal",
       "verification_mode": "Manual review of published official guidance; applicant-specific and consular details still require confirmation",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-18",
+      "note": "Rechecked 18 Dec 2026 against the current official Study in Russia education page. It confirms full-time students at state-accredited universities may work in free time without a work permit/patent if they provide the employer a university study certificate; part-time/evening or distance students need a permit/patent first. Its current 2026 budgeting panel shows a national minimum living-cost baseline of RUB 18,939/month and an illustrative estimate of about RUB 27,939/month with example extras; it separately displays indicative medical insurance RUB 5,000–15,000/year and medical examination RUB 9,000/exam. These are planning figures, not a universal immigration maintenance-funds threshold or guaranteed quote; region, housing, tuition and individual medical costs vary. The portal also says the education-in-russia.com quota portal is shut down; applicants should follow official Rossotrudnichestvo channels for application opening information. Confirm university-specific and Colombo consular requirements."
     },
     {
       "country": "Malta",
