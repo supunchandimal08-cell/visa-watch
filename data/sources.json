@@ -29,13 +29,13 @@
       "country": "Australia",
       "name": "Department of Home Affairs — Student visa subclass 500",
       "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
-      "note": "Official Home Affairs subclass 500 page rechecked 14 Dec 2026. Verify current CoE, CRICOS provider/course/campus, OSHC or exemption, Genuine Student requirement and applicant-specific Document Checklist Tool. Published 12-month living costs: AUD 29,710 student, AUD 10,394 partner, AUD 4,449 dependent child; school-age dependant schooling costs currently AUD 13,502/year. Add travel and first 12 months tuition/pro-rata. Parent/partner annual-income alternative currently AUD 87,856 without accompanying family or AUD 102,500 with family; confirm acceptable official government income evidence. Main applicant base VAC starts AUD 2,500. Separate AUD 1,500 onshore charge from 28 Nov 2026 applies only to certain onshore applications and has exemptions; do not apply to offshore applicants. General work cap 48 hours per fortnight while course in session; check research/doctoral and mandatory placement exceptions, visa grant and VEVO. Home Affairs may request evidence even if checklist does not require upload. Fees and thresholds must be rechecked on lodgement date. Detection is not legal interpretation.",
+      "note": "Official Home Affairs subclass 500 page rechecked 14 Dec 2026. Verify current CoE, CRICOS provider/course/campus, OSHC or exemption, Genuine Student requirement and applicant-specific Document Checklist Tool. Published 12-month living costs: AUD 29,710 student, AUD 10,394 partner, AUD 4,449 dependent child; school-age dependant schooling costs currently AUD 13,502/year. Add travel and first 12 months tuition/pro-rata. Parent/partner annual-income alternative currently AUD 87,856 without accompanying family or AUD 102,500 with family; confirm acceptable official government income evidence. Main applicant base VAC starts AUD 2,500. Separate AUD 1,500 onshore charge from 28 Nov 2026 applies only to certain onshore applications and has exemptions; do not apply to offshore applicants. General work cap 48 hours per fortnight while course in session; check research/doctoral and mandatory placement exceptions, visa grant and VEVO. Home Affairs may request evidence even if checklist does not require upload. Fees and thresholds must be rechecked on lodgement date. Detection is not legal interpretation. Rechecked 18 Dec 2026: Study Australia/Home Affairs confirms 48 hours per fortnight in session, no work before course starts unless other visa permits, and unlimited hours during scheduled breaks; check VEVO and current application/family rules effective 2 Oct 2026.",
       "source_owner": "Australian Department of Home Affairs",
       "jurisdiction": "Federal — Australia",
       "category": "Student visa subclass 500 — eligibility and evidence",
       "source_type": "Official government guidance",
       "verification_mode": "Official page reviewed; manual case-specific checklist, charge and visa-condition review required",
-      "last_verified": "2026-12-14"
+      "last_verified": "2026-12-18"
     },
     {
       "country": "New Zealand",
@@ -89,13 +89,13 @@
       "country": "Australia",
       "name": "Department of Home Affairs — Student visa work condition 8105",
       "url": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?cno=8105",
-      "note": "Official condition 8105 page rechecked 14 Dec 2026. General limit: no more than 48 hours per fortnight while course is in session; generally cannot work before course starts. Unlimited work may apply during scheduled breaks. A student in a master's by research or doctoral degree may work over the cap only after the course has started. Mandatory work placement is excluded only when it is a compulsory component specified in the CRICOS course registration, and only for the registered required period. Check individual grant notice and VEVO; family-member work rights differ. Detection is not legal interpretation.",
+      "note": "Official condition 8105 page rechecked 14 Dec 2026. General limit: no more than 48 hours per fortnight while course is in session; generally cannot work before course starts. Unlimited work may apply during scheduled breaks. A student in a master's by research or doctoral degree may work over the cap only after the course has started. Mandatory work placement is excluded only when it is a compulsory component specified in the CRICOS course registration, and only for the registered required period. Check individual grant notice and VEVO; family-member work rights differ. Detection is not legal interpretation. Rechecked 18 Dec 2026 against Home Affairs Student visa and Study Australia pages; 48 hours per fortnight in session, research/doctoral exception only after course starts, and scheduled breaks generally unlimited. Verify visa grant and VEVO.",
       "source_owner": "Australian Department of Home Affairs",
       "jurisdiction": "Federal — Australia",
       "category": "Student visa condition 8105 — work limitation",
       "source_type": "Official government visa-condition guidance",
       "verification_mode": "Availability-only automated check; verify current law and individual VEVO/grant conditions",
-      "last_verified": "2026-12-14"
+      "last_verified": "2026-12-18"
     },
     {
       "country": "Canada",
@@ -377,13 +377,13 @@
       "country": "Australia",
       "name": "Migration Amendment (Onshore Application Charge and Other Measures) Regulations 2026 — student visa charge",
       "url": "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/epub/OEBPS/document_1/document_1.html",
-      "note": "Federal Register instrument F2026L01607 and Home Affairs subclass 500 page rechecked 14 Dec 2026. A separate AUD 1,500 onshore application charge commenced 28 Nov 2026 for certain Student subclass 500 applications lodged in Australia, in addition to the base Visa Application Charge. Exemptions include specified Pacific Island/ASEAN citizens, eligible ELICOS/Non-Award applicants who meet onshore eligibility, and other nil-VAC categories listed by Home Affairs. Do not apply this onshore charge to offshore Sri Lankan applications. Check exact applicant, combined family members, exemption and live fee estimator at lodgement. Manual legal review required; detection is not legal interpretation.",
+      "note": "Federal Register instrument F2026L01607 and Home Affairs subclass 500 page rechecked 14 Dec 2026. A separate AUD 1,500 onshore application charge commenced 28 Nov 2026 for certain Student subclass 500 applications lodged in Australia, in addition to the base Visa Application Charge. Exemptions include specified Pacific Island/ASEAN citizens, eligible ELICOS/Non-Award applicants who meet onshore eligibility, and other nil-VAC categories listed by Home Affairs. Do not apply this onshore charge to offshore Sri Lankan applications. Check exact applicant, combined family members, exemption and live fee estimator at lodgement. Manual legal review required; detection is not legal interpretation. Manual recheck date updated to 18 Dec 2026; verify live applicant-specific rules and current instrument before advice.",
       "source_owner": "Australian Government — Federal Register of Legislation",
       "jurisdiction": "Federal — Australia",
       "category": "Student visa subclass 500 — onshore application charge",
       "source_type": "Official legislative instrument",
       "verification_mode": "Manual legal review required; automated monitoring does not interpret legislation",
-      "last_verified": "2026-12-14"
+      "last_verified": "2026-12-18"
     },
     {
       "country": "USA",
@@ -670,8 +670,8 @@
       "category": "Genuine Student criterion",
       "source_type": "Official government guidance",
       "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-14",
-      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation."
+      "last_verified": "2026-12-18",
+      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation. Manual recheck date updated to 18 Dec 2026; verify live applicant-specific rules and current instrument before advice."
     },
     {
       "country": "Australia",
@@ -682,8 +682,8 @@
       "category": "Applicant-specific financial and English evidence",
       "source_type": "Official government guidance",
       "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-14",
-      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation."
+      "last_verified": "2026-12-18",
+      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation. Manual recheck date updated to 18 Dec 2026; verify live applicant-specific rules and current instrument before advice."
     },
     {
       "country": "Australia",
@@ -694,8 +694,8 @@
       "category": "Provider and course registration",
       "source_type": "Official government guidance",
       "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-14",
-      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation."
+      "last_verified": "2026-12-18",
+      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation. Manual recheck date updated to 18 Dec 2026; verify live applicant-specific rules and current instrument before advice."
     },
     {
       "country": "Australia",
@@ -706,8 +706,8 @@
       "category": "Application location and family-member rule changes",
       "source_type": "Official government guidance",
       "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-14",
-      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation."
+      "last_verified": "2026-12-18",
+      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation. Manual recheck date updated to 18 Dec 2026; verify live applicant-specific rules and current instrument before advice."
     },
     {
       "country": "Australia",
@@ -718,8 +718,8 @@
       "category": "Current Visa Application Charge and fee estimator",
       "source_type": "Official government guidance",
       "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-14",
-      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation."
+      "last_verified": "2026-12-18",
+      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation. Manual recheck date updated to 18 Dec 2026; verify live applicant-specific rules and current instrument before advice."
     },
     {
       "country": "Australia",
@@ -730,8 +730,8 @@
       "category": "Post-study work pathway",
       "source_type": "Official government guidance",
       "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-14",
-      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation."
+      "last_verified": "2026-12-18",
+      "note": "Official Home Affairs Post-Higher Education Work stream rechecked 18 Dec 2026. Usually 2 years for Bachelor and coursework/extended Masters; 3 years for research Masters and doctoral degrees. General age limit 35 with specified under-50 exceptions; applicant must generally be in Australia, have held Student visa within 6 months, completed eligible course within 6 months, meet Australian study requirement, English, health insurance and AFP evidence. From 13 Nov 2026, family inclusion is restricted; from 28 Nov 2026 a new onshore charge may apply. Current published starting fee AUD 5,750 before any applicable onshore charge. Check live eligibility, exemptions, fees and individual case; no job or PR guarantee."
     },
     {
       "country": "Australia",
@@ -742,8 +742,8 @@
       "category": "Official practical student visa guidance",
       "source_type": "Official government guidance",
       "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-14",
-      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation."
+      "last_verified": "2026-12-18",
+      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation. Manual recheck date updated to 18 Dec 2026; verify live applicant-specific rules and current instrument before advice."
     },
     {
       "country": "New Zealand",
@@ -971,6 +971,18 @@
       "verification_mode": "Official page reviewed; programme-specific eligibility and passport validity require manual review",
       "last_verified": "2026-12-18",
       "note": "IRCC states PGWP length depends on programme level and duration and passport expiry. Eligible master's programmes of at least 8 months may qualify for up to 3 years; other eligible programmes of 8 months to under 2 years may receive up to the programme length; programmes of 2 years or more may qualify for up to 3 years. A DLI or admission offer alone does not establish PGWP eligibility. Verify the exact credential, programme, institution, application date, language/field requirements and current eligibility before counselling. No job or permit guarantee."
+    },
+    {
+      "country": "Australia",
+      "name": "Home Affairs — Temporary Graduate visa subclass 485, Post-Vocational Education Work stream",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-vocational-education-work",
+      "source_owner": "Australian Department of Home Affairs",
+      "jurisdiction": "Federal — Australia",
+      "category": "Post-study work pathway — vocational qualification",
+      "source_type": "Official government visa guidance",
+      "verification_mode": "Official page rechecked 18 Dec 2026; exact occupation and qualification eligibility requires manual review",
+      "last_verified": "2026-12-18",
+      "note": "For eligible associate degree, diploma or trade qualification graduates whose qualification is relevant to an occupation on the applicable skilled occupation list and who meet the Australian study and other requirements. Usual stay up to 18 months; age limit generally 35 or under subject to exceptions. Do not imply all vocational awards qualify. Check current list, course, study, timing, English, health and application requirements."
     }
   ]
 }
