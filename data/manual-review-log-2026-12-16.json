@@ -458,6 +458,18 @@
         "Graduate route application must be made in the UK before Student permission expires after successful completion is reported to Home Office by the education provider; eligibility includes qualifying course, Student permission and UK study period. It cannot be extended, is not a settlement route and does not guarantee employment."
       ],
       "counsellor_action": "For every UK budget, calculate course fees and maintenance separately using the actual application date and study location; evidence the 28-day holding period. Check sponsor/course-specific work conditions on eVisa. For graduates planning to apply around year-end 2026, explain the strict 31 Dec / 1 Jan application-date change and verify all Graduate route eligibility and dependant conditions before advising."
+    },
+    {
+      "country": "Canada",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html",
+      "result": "rechecked_PGWP_duration_by_credential_and_programme_length_on_18_December_2026",
+      "verified_facts": [
+        "IRCC states that PGWP duration depends on the credential level and programme length, and cannot exceed the passport validity period.",
+        "Eligible master's degree programmes of at least 8 months may qualify for a PGWP of up to 3 years, even if the programme is less than 2 years; this rule does not apply to certificates or diplomas.",
+        "For other eligible programmes of at least 8 months but less than 2 years, the PGWP may be valid for up to the same length as the programme; eligible programmes of 2 years or more may qualify for up to 3 years.",
+        "A PGWP is not automatic on graduation or from DLI status alone; the exact programme, credential, language, field-of-study, full-time study and application timing criteria must be met."
+      ],
+      "counsellor_action": "Before describing a Canadian post-study pathway, check the exact DLI and PGWP-eligible programme, credential type, programme duration, study-permit application date, language evidence, any field-of-study requirement and passport expiry. Explain the possible permit duration only as conditional eligibility, not a guarantee of work or employment."
     }
   ]
 }
