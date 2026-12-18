@@ -445,6 +445,19 @@
         "For visa-required academic students, the current finance page requires immediate access to €10,000 for a course resulting in residence over eight months, plus tuition and ready access to €10,000 for each subsequent year; courses under eight months use €833 per month or €6,665, whichever is lower. Six months of bank statements and sponsor evidence are required; casual work cannot be relied upon."
       ],
       "counsellor_action": "Update Ireland counselling notes to distinguish Level 8 12-month Stamp 1G from Level 9+ up to 24 months (second year requires renewal evidence). Recheck exact award, Stamp 2 status, application deadline, pathway cap, eligible programme and live ISD checklist before advising. Do not promise work or a post-study stay."
+    },
+    {
+      "country": "UK",
+      "source": "https://www.gov.uk/graduate-visa; https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-graduate; https://www.gov.uk/student-visa/money; https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student",
+      "result": "rechecked_student_finance_work_conditions_and_upcoming_graduate_route_reduction",
+      "verified_facts": [
+        "GOV.UK current Student visa money page states £1,570 per month for London and £1,203 outside London for up to 9 months, plus unpaid course fees on CAS; funds normally held 28 consecutive days with period ending within 31 days before application.",
+        "HC 584 APP ST8–ST10 applies the increased maintenance figures from 30 November 2026; applications before that date remain subject to previous figures under the transitional provision. Do not apply the new figures retrospectively.",
+        "Student work conditions depend on sponsor category and course level: qualifying full-time degree-level students at compliant higher education providers generally have a 20-hour term-time limit; qualifying below-degree full-time students at such providers generally have a 10-hour limit; other categories may have no work permission. Confirm the actual eVisa conditions.",
+        "GOV.UK Graduate visa overview and Appendix Graduate confirm that eligible non-doctoral graduates receive 2 years if they apply on or before 31 December 2026, but 18 months if they apply on or after 1 January 2027. Eligible doctoral graduates receive 3 years.",
+        "Graduate route application must be made in the UK before Student permission expires after successful completion is reported to Home Office by the education provider; eligibility includes qualifying course, Student permission and UK study period. It cannot be extended, is not a settlement route and does not guarantee employment."
+      ],
+      "counsellor_action": "For every UK budget, calculate course fees and maintenance separately using the actual application date and study location; evidence the 28-day holding period. Check sponsor/course-specific work conditions on eVisa. For graduates planning to apply around year-end 2026, explain the strict 31 Dec / 1 Jan application-date change and verify all Graduate route eligibility and dependant conditions before advising."
     }
   ]
 }
