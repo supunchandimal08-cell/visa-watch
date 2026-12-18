@@ -470,6 +470,22 @@
         "A PGWP is not automatic on graduation or from DLI status alone; the exact programme, credential, language, field-of-study, full-time study and application timing criteria must be met."
       ],
       "counsellor_action": "Before describing a Canadian post-study pathway, check the exact DLI and PGWP-eligible programme, credential type, programme duration, study-permit application date, language evidence, any field-of-study requirement and passport expiry. Explain the possible permit duration only as conditional eligibility, not a guarantee of work or employment."
+    },
+    {
+      "country": "Australia",
+      "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500; https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-vocational-education-work",
+      "result": "rechecked_student_visa_work_conditions_and_2026_temporary_graduate_visa_rules_on_18_December_2026",
+      "verified_facts": [
+        "Home Affairs and Study Australia confirm the general subclass 500 work limit is 48 hours per fortnight while the course is in session; students generally cannot work before the course starts unless another visa permits it. Scheduled course breaks generally permit unlimited hours. Master's by research and doctoral students may work without the cap after the course starts; individual grant conditions and VEVO control.",
+        "The existing financial evidence section retains Home Affairs' published 12-month living-cost amounts: AUD 29,710 for the student, AUD 10,394 for partner and AUD 4,449 per child, plus tuition, travel and school costs where applicable. The personalised document checklist determines whether financial evidence must be attached; Home Affairs may still request it.",
+        "The Post-Higher Education Work stream generally allows 2 years for Bachelor and coursework/extended Masters, and 3 years for research Masters and doctoral degrees. General age limit is 35 or under, with specified under-50 exceptions. Applicants must meet Student visa history, recent eligible degree, Australian study, timing, English, health insurance and AFP check requirements.",
+        "The Post-Vocational Education Work stream is for eligible associate degree, diploma or trade qualification graduates whose qualification is relevant to an occupation on the applicable skilled occupation list; usual stay is up to 18 months. Not every diploma or vocational course qualifies.",
+        "A Second Post-Higher Education Work stream may allow an additional 1–2 years for eligible graduates who meet designated regional study and residence requirements; it is not a general extension.",
+        "Home Affairs' current 485 guidance states family-member inclusion rules changed from 13 November 2026. New restrictions generally require family members to have been included on the previous Student visa or meet specified nationality, PhD or foreign-government-funded study criteria. Check current individual rules.",
+        "A new onshore application charge applies to 485 applications from 28 November 2026, subject to exemptions. The main Post-Higher Education Work stream page publishes a starting fee of AUD 5,750 before applicable onshore charge and other costs. Check the live fee estimator at lodgement.",
+        "Student visa application rules changed from 2 October 2026, including onshore eligibility and family-member inclusion. Reconfirm location, visa held, exemption and family eligibility for each application; do not rely on pre-October assumptions."
+      ],
+      "counsellor_action": "For every Australian applicant, check CRICOS provider and exact course, valid CoE, current Student visa document checklist, Genuine Student evidence, actual funds and source, OSHC, English and visa location/family rules. For post-study counselling, verify the exact qualification, CRICOS course, Australian study requirement, age/exception, Student visa history, completion date, English, health insurance, AFP check, application date/location and 485 stream. Explain possible stay periods only as conditional eligibility; do not promise a job, visa approval, extension or permanent residence."
     }
   ]
 }
