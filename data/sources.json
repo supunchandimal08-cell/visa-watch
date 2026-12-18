@@ -9,7 +9,8 @@
       "category": "Student immigration rules",
       "source_type": "Official immigration rules",
       "verification_mode": "Rules text and effective dates require manual review",
-      "last_verified": "2026-12-11"
+      "last_verified": "2026-12-18",
+      "note": "Rechecked 18 Dec 2026. Student route rules include ST 12 financial requirement and ST 26 work conditions. From 30 Nov 2026 maintenance amounts are £1,570/month London and £1,203/month outside London (up to 9 months), subject to transitional application-date rules in HC 584. Work rights depend on sponsor category and course level: eligible degree-level full-time students at compliant HEPs generally 20h/week in term; eligible below-degree full-time students at such HEPs 10h/week; other categories may have no work. Check actual eVisa condition, course and sponsor status."
     },
     {
       "country": "Canada",
@@ -548,9 +549,9 @@
       "jurisdiction": "National — United Kingdom",
       "category": "Student visa financial requirement",
       "source_type": "Official government guidance",
-      "note": "Official GOV.UK financial requirement page reviewed 12 Dec 2026. The page currently states maintenance funds of GBP 1,570 per month for study in London and GBP 1,203 per month outside London, for up to 9 months, in addition to unpaid first-year course fees (up to 9 months). Funds generally must be held for 28 consecutive days, with the 28-day period ending within 31 days before application. Check exemptions, dependants, CAS fees already paid and the exact application-date rule before calculating. Do not include expected part-time earnings as funds. Detection is not legal interpretation.",
+      "note": "Rechecked 18 Dec 2026. GOV.UK current maintenance amounts: GBP 1,570/month London or GBP 1,203/month outside London, up to 9 months, plus unpaid course fees shown on CAS. Normally hold funds for 28 consecutive days ending within 31 days before application. Transitional HC 584 rules: older amounts apply to applications before 30 Nov 2026; new amounts apply from 30 Nov 2026. Verify exemptions, CAS paid fees, accommodation offset and dependant eligibility; do not count anticipated work income.",
       "verification_mode": "Official page reviewed; verify current amount, exemptions and 28-day evidence rule at application",
-      "last_verified": "2026-12-12"
+      "last_verified": "2026-12-18"
     },
     {
       "country": "USA",
@@ -933,6 +934,30 @@
       "category": "Post-study graduate immigration permission",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Manual review of current graduate scheme conditions and required documents",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "country": "UK",
+      "name": "GOV.UK — Graduate visa overview",
+      "url": "https://www.gov.uk/graduate-visa",
+      "note": "Official GOV.UK page rechecked 18 Dec 2026. Eligible applicants must apply from inside the UK before Student permission expires, after provider notification of successful course completion. Period: 2 years for applications made on/before 31 Dec 2026; 18 months for applications on/after 1 Jan 2027; 3 years for doctoral graduates. Cannot extend; may switch if eligible. Verify course, UK-study period, Student permission, provider notification and dependant eligibility. No job or settlement guarantee.",
+      "source_owner": "UK Visas and Immigration (Home Office)",
+      "jurisdiction": "National — United Kingdom",
+      "category": "Graduate route application and duration",
+      "source_type": "Official government immigration guidance / Immigration Rules",
+      "verification_mode": "Manual review of current GOV.UK guidance and Appendix Graduate; confirm applicant's eligibility and application date",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "country": "UK",
+      "name": "GOV.UK Immigration Rules — Appendix Graduate",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-graduate",
+      "note": "Appendix Graduate reviewed 18 Dec 2026; page updated 10 Dec 2026. Unsponsored in-country route for qualifying Student-route graduates. Requires successful completion and sponsor notification by application date, eligible qualification and minimum UK study period. Grant duration is 2 years for qualifying applications before 1 Jan 2027 and 18 months from that date; doctoral graduates receive 3 years. Work generally permitted including self-employment except professional sportsperson; no public funds; not a settlement route. Check dependants and current rules.",
+      "source_owner": "UK Visas and Immigration (Home Office)",
+      "jurisdiction": "National — United Kingdom",
+      "category": "Graduate route eligibility and conditions",
+      "source_type": "Official government immigration guidance / Immigration Rules",
+      "verification_mode": "Manual review of current GOV.UK guidance and Appendix Graduate; confirm applicant's eligibility and application date",
       "last_verified": "2026-12-18"
     }
   ]
