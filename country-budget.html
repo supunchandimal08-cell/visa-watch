@@ -116,13 +116,14 @@
 <script>
 const ids=["ref","age","country","currency","rate","rateDate","rateSource","visaRequired","visaEligible","visaRuleDate","visaSource","budget","tuition","visa","health","housing","living","travel","other","sponsor","verified"];
 const el=id=>document.getElementById(id), n=id=>Math.max(0,Number(el(id).value)||0);
-const fmt=x=>new Intl.NumberFormat("en",{maximumFractionDigits:0}).format(Math.round(x));
+const fmt=x=>new Intl.NumberFormat("en",{maximumFractionDigits:2,minimumFractionDigits:0}).format(x);
 const currencyDefaults={UK:"GBP",USA:"USD",Canada:"CAD",Australia:"AUD","New Zealand":"NZD",Malta:"EUR",Finland:"EUR",Ireland:"EUR",Switzerland:"CHF",Germany:"EUR",Russia:"RUB",UAE:"AED"};
 let activeCountry=el("country").value;
 function setCurrency(countryChanged=false){const country=el("country").value;if(countryChanged&&country!==activeCountry){["rate","rateDate","rateSource","tuition","visa","health","housing","living","travel","other","sponsor","visaRequired","visaEligible","visaRuleDate","visaSource"].forEach(id=>el(id).value="");el("verified").checked=false;el("visaEvidenceVerified").checked=false;activeCountry=country;}el("currency").value=currencyDefaults[country]||"";el("outcountry").textContent=el("country").selectedOptions[0].text;document.querySelectorAll(".cur").forEach(x=>x.textContent=el("currency").value.trim().toUpperCase()||"local currency");calc();}
 function calc(){
  el("outref").textContent=el("ref").value.trim()||"—";el("outage").textContent=el("age").value.trim()||"—";el("outcountry").textContent=el("country").selectedOptions[0].text;
  const cur=el("currency").value.trim().toUpperCase()||"local currency";document.querySelectorAll(".cur").forEach(x=>x.textContent=cur);
+ if(!/^[A-Z]{3}$/.test(cur)){el("total").textContent="Enter a 3-letter currency code";el("converted").textContent="—";el("sponsorout").textContent="—";el("counted").textContent="—";el("gap").textContent="Not calculated";el("gaplkr").textContent="";el("monthly").textContent="—";el("status").textContent="Use a valid three-letter ISO currency code, such as GBP, CAD, AUD, NZD, AED, USD, EUR, CHF or RUB.";return;}
  const numericFields=["rate","budget","tuition","visa","health","housing","living","travel","other","sponsor","visaRequired","visaEligible"];
  const invalidNumbers=numericFields.filter(id=>el(id).value.trim()!==""&&(!Number.isFinite(Number(el(id).value))||Number(el(id).value)<0));
  if(invalidNumbers.length){
@@ -131,9 +132,12 @@ function calc(){
   return;
  }
  if(el("rate").value.trim()!==""&&Number(el("rate").value)<=0){el("total").textContent="Invalid exchange rate";el("converted").textContent="—";el("sponsorout").textContent="—";el("counted").textContent="—";el("gap").textContent="Not calculated";el("gaplkr").textContent="";el("monthly").textContent="—";el("status").textContent="Exchange rate must be greater than zero.";return;}
+ if(el("rateDate").value&&el("rateDate").value>new Date().toISOString().slice(0,10)){el("total").textContent="Check exchange-rate date";el("converted").textContent="—";el("sponsorout").textContent="—";el("counted").textContent="—";el("gap").textContent="Not calculated";el("gaplkr").textContent="";el("monthly").textContent="—";el("status").textContent="The exchange-rate date cannot be in the future.";return;}
+ const sourceValue=el("visaSource").value.trim();let sourceIsHttps=false;if(sourceValue){try{sourceIsHttps=new URL(sourceValue).protocol==="https:";}catch(e){sourceIsHttps=false;}}
  const evidenceFields=["visaRequired","visaEligible","visaRuleDate","visaSource"];
  const evidenceComplete=evidenceFields.every(id=>el(id).value.trim()!=="");
- if(evidenceComplete){
+ if(sourceValue&&!sourceIsHttps){el("visaRequiredOut").textContent="Not verified";el("visaEligibleOut").textContent="Not verified";el("visaGapOut").textContent="Invalid source URL";el("visaGapOut").className="big red";el("visaCheckOut").textContent="Use a complete HTTPS URL for the official immigration authority or relevant government source.";}
+ if(evidenceComplete&&sourceIsHttps){
   const requiredFunds=n("visaRequired"),eligibleFunds=n("visaEligible"),shortfall=Math.max(0,requiredFunds-eligibleFunds);
   el("visaRequiredOut").textContent=cur+" "+fmt(requiredFunds);
   el("visaEligibleOut").textContent=cur+" "+fmt(eligibleFunds);
