@@ -307,11 +307,11 @@
       "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-17/html/2026-14439.htm",
       "source_owner": "U.S. Department of Homeland Security / U.S. Immigration and Customs Enforcement",
       "jurisdiction": "Federal — United States",
-      "category": "F-1 admission period, transition, departure and OPT filing deadlines",
+      "category": "Historical vacated F/J/I fixed-admission rule — not operative",
       "source_type": "Final rule published in the Federal Register",
-      "note": "Official GovInfo Federal Register text for final rule 91 FR 44976, published 17 July 2026; states effective date 15 September 2026. Replaces D/S with fixed admission periods for F/J/I. For F-1, admission generally up to programme length capped at four years; departure period reduced from 60 to 30 days; introduces EOS requirements and complex OPT/STEM OPT transition provisions, including 18 March 2027 deadline for qualifying I-765 filings without separate I-539. Review complete regulatory text, transition clauses, travel and any subsequent DHS notices before case-specific advice.",
-      "verification_mode": "Availability/page-text monitoring; mandatory legal review for transition cases",
-      "last_verified": "2026-12-14"
+      "note": "Historical rule only — NOT IN FORCE. The July 17, 2026 Federal Register final rule 91 FR 44976 was vacated in its entirety by the U.S. District Court for the District of Massachusetts on 16 November 2026 in Presidents' Alliance on Higher Education and Immigration et al. v. DHS, No. 1:26-cv-13799. Do not apply its fixed admission dates, new extension-of-stay requirements, 30-day F-1 departure period or OPT filing changes. The court's judgment restored/left the longstanding duration-of-status framework in effect nationwide. Recheck the official court docket and any subsequent appeal/stay before case-specific advice.",
+      "verification_mode": "Historical rule status checked against federal court judgment; recheck for appeal, stay or later rule",
+      "last_verified": "2026-12-18"
     },
     {
       "country": "USA",
@@ -1006,6 +1006,18 @@
       "category": "Student residence sponsorship",
       "source_type": "Official emirate government guidance",
       "verification_mode": "Official overview reviewed; confirm exact institution/course sponsor eligibility with GDRFA and provider",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "country": "USA",
+      "name": "U.S. District Court, District of Massachusetts — final judgment vacating fixed admission rule (Presidents' Alliance v. DHS, No. 1:26-cv-13799)",
+      "url": "https://www.govinfo.gov/app/details/USCOURTS-mad-1_26-cv-13799/USCOURTS-mad-1_26-cv-13799-1/context",
+      "source_owner": "U.S. District Court for the District of Massachusetts / Administrative Office of the U.S. Courts",
+      "jurisdiction": "Federal — United States",
+      "category": "F/J/I student admission duration — court judgment and current legal status",
+      "source_type": "Official federal court opinion and judgment",
+      "note": "Court opinion filed 16 Nov 2026. The District Court granted plaintiffs' summary-judgment motion and vacated in its entirety DHS final rule 91 FR 44976 under the Administrative Procedure Act. Therefore the July 2026 fixed-admission period, new extension-of-stay process and related OPT/academic mobility restrictions must not be applied while the judgment remains in effect. The longstanding duration-of-status framework remains in effect nationwide as at 18 Dec 2026. Government may separately appeal or seek a stay; verify current docket and any later court order before advising.",
+      "verification_mode": "Official court judgment reviewed 18 Dec 2026; monitor appeal/stay and later agency action",
       "last_verified": "2026-12-18"
     }
   ]
