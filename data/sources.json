@@ -297,9 +297,9 @@
       "jurisdiction": "Federal — United Arab Emirates",
       "category": "Student training and employment permit",
       "source_type": "Official federal government service guidance",
-      "note": "Official MoHRE service page checked 12 Dec 2026. Employer-applied Training and Work Permit for Students can cover eligible students aged 15+, is issued for three months, and requires proof of student status; non-national students need a valid residence visa; ages 15–17 require guardian consent; training requires an institution no-objection certificate. Employer must apply and meet establishment/role conditions. This is distinct from the general part-time work permit route for eligible workers aged 18+. A student residence visa alone must not be represented as automatic permission to work. Confirm permit and employer jurisdiction before work begins.",
-      "verification_mode": "Official MoHRE service page reviewed; employer and permit-category confirmation required",
-      "last_verified": "2026-12-12"
+      "note": "Official MoHRE service reviewed 18 Dec 2026. Employer-applied student training/employment permit for students aged 15+; non-national student must hold valid UAE residence visa, provide proof of student status and (for training) institution no-objection certificate; guardian consent applies to ages 15–17; medical fitness evidence and approved contract are required. Permit duration shown as three months. Student residence alone is not work authorisation; verify employer and applicable authority conditions.",
+      "verification_mode": "Official service reviewed; employer and permit-category confirmation required",
+      "last_verified": "2026-12-18"
     },
     {
       "country": "USA",
@@ -437,13 +437,13 @@
       "country": "UAE / Dubai",
       "name": "MoHRE — Part-time Work Permit",
       "url": "https://www.mohre.gov.ae/en/services/part-time-work-permit-2022",
-      "note": "Official MoHRE service reviewed 12 Dec 2026. Part-time work permit is a separate employer-applied permit route for eligible workers aged 18+; it must not be confused with the student training/employment permit for students aged 15+. Check current residence status, employer jurisdiction, sponsor NOC and live permit requirements before advising. Do not promise student work rights or count expected wages as visa funds.",
+      "note": "Official MoHRE service reviewed 18 Dec 2026. Employer-applied part-time permit; employee must be 18+, hold a valid UAE residence visa, meet any profession licensing requirements, and employer must apply through MoHRE. Permit duration shown as one year. This is not a student-specific automatic work right; confirm MoHRE vs free-zone jurisdiction and any sponsor NOC/current conditions before work. Do not count expected wages as visa funds.",
       "source_owner": "UAE Ministry of Human Resources and Emiratisation (MoHRE)",
       "jurisdiction": "Federal — United Arab Emirates",
       "category": "Part-time work permit — separate from student permit",
       "source_type": "Official government service",
-      "verification_mode": "Manual review; employer and authority confirmation",
-      "last_verified": "2026-12-12"
+      "verification_mode": "Official service reviewed; employer, sponsor and jurisdiction-specific requirements must be confirmed",
+      "last_verified": "2026-12-18"
     },
     {
       "country": "Ireland",
@@ -983,6 +983,30 @@
       "verification_mode": "Official page rechecked 18 Dec 2026; exact occupation and qualification eligibility requires manual review",
       "last_verified": "2026-12-18",
       "note": "For eligible associate degree, diploma or trade qualification graduates whose qualification is relevant to an occupation on the applicable skilled occupation list and who meet the Australian study and other requirements. Usual stay up to 18 months; age limit generally 35 or under subject to exceptions. Do not imply all vocational awards qualify. Check current list, course, study, timing, English, health and application requirements."
+    },
+    {
+      "country": "UAE / Dubai",
+      "name": "Federal ICP — Issuing residency permit to a student",
+      "url": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64",
+      "note": "Official federal student-specific residence issuance page reviewed 18 Dec 2026. States student residence duration is determined by the study programme, passport validity at least 6 months, and 180 days' stay after completion of the study period. Also states residence issuance procedures should be completed within 60 days after entry. Do not conflate the 180-day post-study period with GDRFA Dubai's 60-day expiry/cancellation note; obtain written confirmation for the exact Dubai permit category and event.",
+      "source_owner": "Federal Authority for Identity, Citizenship, Customs and Port Security (ICP)",
+      "jurisdiction": "Federal — United Arab Emirates",
+      "category": "Student residence issuance and post-study stay",
+      "source_type": "Official federal government service page",
+      "verification_mode": "Official student-specific service page reviewed; reconcile with Dubai emirate authority for Dubai-sponsored cases",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "country": "UAE / Dubai",
+      "name": "Dubai Government — Student Residence Visa",
+      "url": "https://www.dubai.ae/living/residency/student-residence-visa",
+      "note": "Official Dubai Government overview reviewed 18 Dec 2026. States a foreign student enrolled in an accredited UAE university, college, educational institution or research institute is granted residence with the educational institution as host and guarantor. Use alongside GDRFA's detailed service page and obtain provider confirmation for the exact course/campus.",
+      "source_owner": "Dubai Government",
+      "jurisdiction": "Emirate — Dubai, United Arab Emirates",
+      "category": "Student residence sponsorship",
+      "source_type": "Official emirate government guidance",
+      "verification_mode": "Official overview reviewed; confirm exact institution/course sponsor eligibility with GDRFA and provider",
+      "last_verified": "2026-12-18"
     }
   ]
 }
