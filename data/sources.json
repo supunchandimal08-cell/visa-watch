@@ -880,13 +880,13 @@
       "country": "Ireland",
       "name": "Irish Immigration Service — Student FAQs (updated December 2026)",
       "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/",
-      "note": "Current official ISD student FAQ identifies eligible full-time programmes, Stamp 2 work limits (20 hours during term and 40 hours during specified holiday periods), registration and general student pathway conditions. Use alongside the dedicated finance, visa application and ILEP/TrustEd pages; confirm the exact programme and the applicant's visa category.",
+      "note": "Human recheck 18 Dec 2026 against the live ISD FAQ, marked updated December 2026. Confirms full-time eligible programme only; English language course up to three 8-month permissions (25 weeks minimum, 15 daytime hours/week, 85% attendance and recognised end exam); Stamp 2 work 20h/week term and 40h/week only June–September and 15 Dec–15 Jan; registration over 90 days €300; private medical insurance; ordinary students generally cannot bring family. Stamp 1G: Level 8 up to 12 months; Level 9+ up to 24 months total, second 12 months subject to renewal and evidence of job-search steps. Read alongside the dedicated graduate-programme page and current ILEP/TrustEd checker.",
       "source_owner": "Immigration Service Delivery, Department of Justice, Ireland",
       "jurisdiction": "National — Ireland",
       "category": "Student immigration permission, work and study pathway",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Automated availability monitoring plus dated human review of substantive rules",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-18"
     },
     {
       "country": "Russia",
@@ -922,6 +922,18 @@
       "note": "Manually reviewed 16 Dec 2026; PDF published December 2025. Distinguishes students with residence cards under S.L.217.09 (MQF Level 5+ recognised courses; employment licence required; 15-hour minimum wording) from English/MQF 1–4 students on Type D visas (up to 20 hours/week after 12 weeks; labour-market test; employment licence required). Reconcile with Identità Central Visa Unit 20-hour wording and Form N.01 15-hour wording against the exact permit category.",
       "verification_mode": "Manual review; conflicting official instructions flagged for written authority confirmation",
       "last_verified": "2026-12-16"
+    },
+    {
+      "country": "Ireland",
+      "name": "Irish Immigration Service — Third Level Graduate Programme (Stamp 1G)",
+      "url": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/",
+      "note": "Human recheck 18 Dec 2026. Eligible NFQ Level 8 graduates may receive up to 12 months; Level 9+ may receive up to 24 months total, normally 12 months initially and a further 12 months on renewal with evidence of steps to obtain suitable graduate-level employment. Conditions include current Stamp 2, application within six months of award notification, overall pathway limits, recognised Irish awarding body and required documents. Stamp 1G allows full-time employment but not self-employment. Case-specific eligibility must be checked.",
+      "source_owner": "Immigration Service Delivery, Department of Justice, Ireland",
+      "jurisdiction": "National — Ireland",
+      "category": "Post-study graduate immigration permission",
+      "source_type": "Official government immigration guidance",
+      "verification_mode": "Manual review of current graduate scheme conditions and required documents",
+      "last_verified": "2026-12-18"
     }
   ]
 }
