@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-16",
-  "purpose": "Human review of 16 December 2026 automated page-text change candidates. Automated text differences are review prompts, not proof of immigration policy changes.",
+  "reviewed_at": "2026-12-18",
+  "purpose": "Human review of official-source changes and substantive rule rechecks on 18 December 2026. Automated page-text differences are review prompts, not proof of immigration policy changes.",
   "items": [
     {
       "country": "Germany",
@@ -433,6 +433,18 @@
         "Identità General Queries Q53 and Form N.03 describe a job-seeking/job-searching residence route after course completion; this is not itself work authorisation. Current study FAQ describes up to nine months for eligible MQF Level 5+ graduates; apply while student status is valid and check current Form N.03 requirements."
       ],
       "counsellor_action": "Do not quote one fixed Malta funds amount; use household-size adjusted 60% equivalised-income test and confirm current evidence requirements. Verify licensed provider and course MQF level. Never advise work before Jobsplus licence issuance; because official sources conflict on 15/20 hours and course categories, obtain written confirmation for the exact student's permit card and licence. Explain post-study job-search status separately from permission to work."
+    },
+    {
+      "country": "Ireland",
+      "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/; https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/",
+      "result": "reviewed_current_student_pathway_and_clarified_stamp_1g_durations",
+      "verified_facts": [
+        "ISD student FAQ is marked updated December 2026. It confirms eligible full-time programmes, Stamp 2 work limits of 20 hours per week in term and 40 hours only in June–September and 15 December–15 January, registration for stays over 90 days with a €300 fee, private medical insurance and ordinary restrictions on accompanying family.",
+        "The dedicated Third Level Graduate Programme page confirms eligible NFQ Level 8 graduates may receive up to 12 months; Level 9 or higher graduates may receive up to 24 months total, with 12 months initially and a further 12 months subject to renewal and evidence of appropriate graduate-level job-search steps.",
+        "Graduate permission is not automatic: eligibility includes current Stamp 2, application within six months of award notification, a recognised Irish awarding body, required evidence and overall pathway limits. Stamp 1G permits full-time employment but not self-employment.",
+        "For visa-required academic students, the current finance page requires immediate access to €10,000 for a course resulting in residence over eight months, plus tuition and ready access to €10,000 for each subsequent year; courses under eight months use €833 per month or €6,665, whichever is lower. Six months of bank statements and sponsor evidence are required; casual work cannot be relied upon."
+      ],
+      "counsellor_action": "Update Ireland counselling notes to distinguish Level 8 12-month Stamp 1G from Level 9+ up to 24 months (second year requires renewal evidence). Recheck exact award, Stamp 2 status, application deadline, pathway cap, eligible programme and live ISD checklist before advising. Do not promise work or a post-study stay."
     }
   ]
 }
