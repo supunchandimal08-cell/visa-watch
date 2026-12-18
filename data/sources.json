@@ -101,25 +101,25 @@
       "country": "Canada",
       "name": "IRCC — Work off campus as an international student",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html",
-      "note": "Official IRCC work-off-campus guidance rechecked 14 Dec 2026. Eligible students may work up to 24 hours/week during regular academic sessions and unlimited hours during scheduled breaks. Verify full-time DLI enrolment (with limited final-semester exception), qualifying programme of at least six months leading to degree/diploma/certificate, studies started, valid study permit work condition and SIN. ESL/FSL-only, general-interest, prerequisite-only, authorised leave and not-currently-studying school-transfer situations are not covered by this authorisation. Check exact permit conditions; no job guarantee. Detection is not legal interpretation.",
+      "note": "Official IRCC work-off-campus guidance rechecked 18 Dec 2026. Eligible students may work up to 24 hours/week during regular academic sessions and unlimited hours during scheduled breaks. Verify full-time DLI enrolment (with limited final-semester exception), qualifying programme of at least six months leading to degree/diploma/certificate, studies started, valid study permit work condition and SIN. ESL/FSL-only, general-interest, prerequisite-only, authorised leave and not-currently-studying school-transfer situations are not covered by this authorisation. Check exact permit conditions; no job guarantee. Detection is not legal interpretation.",
       "source_owner": "Immigration, Refugees and Citizenship Canada (IRCC)",
       "jurisdiction": "Federal — Canada",
       "category": "Study permit work rights",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; verify current permit conditions and term/scheduled-break status",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-18"
     },
     {
       "country": "Canada",
       "name": "IRCC — Proof of financial support for study permit",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
-      "note": "Official IRCC financial-support page rechecked 14 Dec 2026. For applications on or after 1 Sep 2026, annual living funds outside Quebec are CAD 23,448 for one applicant; CAD 29,192 for two; CAD 35,888 for three; CAD 43,572 for four; CAD 49,419 for five; CAD 55,736 for six; CAD 62,054 for seven; +CAD 6,318 per additional person. Excludes tuition and transportation. Applicant must show first-year funds and plan for full programme if longer than one year; funds must be available without relying on Canadian work. Quebec uses separate provincial requirements. Verify family size, application date, source/access and local instructions. Detection is not legal interpretation.",
+      "note": "Official IRCC financial-support page rechecked 18 Dec 2026. For applications on or after 1 Sep 2026, annual living funds outside Quebec are CAD 23,448 for one applicant; CAD 29,192 for two; CAD 35,888 for three; CAD 43,572 for four; CAD 49,419 for five; CAD 55,736 for six; CAD 62,054 for seven; +CAD 6,318 per additional person. Excludes tuition and transportation. Applicant must show first-year funds and plan for full programme if longer than one year; funds must be available without relying on Canadian work. Quebec uses separate provincial requirements. Verify family size, application date, source/access and local instructions. Detection is not legal interpretation.",
       "source_owner": "Immigration, Refugees and Citizenship Canada (IRCC)",
       "jurisdiction": "Federal — Canada",
       "category": "Study permit financial evidence",
       "source_type": "Official government guidance",
       "verification_mode": "Official page reviewed; manually recheck application-date, family-size and Quebec rules",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-18"
     },
     {
       "country": "New Zealand",
@@ -658,7 +658,7 @@
       "category": "Post-graduation work permit eligibility",
       "source_type": "Official government guidance",
       "verification_mode": "Official page rechecked 14 Dec 2026; case-specific/manual rule review required",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-18",
       "note": "Official IRCC source rechecked 14 Dec 2026. Check exact applicant circumstances, programme, institution, application date and current permit conditions. This source is not a guarantee of study permit approval, work eligibility or PGWP. Detection is not legal interpretation."
     },
     {
@@ -959,6 +959,18 @@
       "source_type": "Official government immigration guidance / Immigration Rules",
       "verification_mode": "Manual review of current GOV.UK guidance and Appendix Graduate; confirm applicant's eligibility and application date",
       "last_verified": "2026-12-18"
+    },
+    {
+      "country": "Canada",
+      "name": "IRCC — About the Post-Graduation Work Permit (PGWP)",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html",
+      "source_owner": "Immigration, Refugees and Citizenship Canada (IRCC)",
+      "jurisdiction": "Federal — Canada",
+      "category": "Post-graduation work permit duration",
+      "source_type": "Official government guidance",
+      "verification_mode": "Official page reviewed; programme-specific eligibility and passport validity require manual review",
+      "last_verified": "2026-12-18",
+      "note": "IRCC states PGWP length depends on programme level and duration and passport expiry. Eligible master's programmes of at least 8 months may qualify for up to 3 years; other eligible programmes of 8 months to under 2 years may receive up to the programme length; programmes of 2 years or more may qualify for up to 3 years. A DLI or admission offer alone does not establish PGWP eligibility. Verify the exact credential, programme, institution, application date, language/field requirements and current eligibility before counselling. No job or permit guarantee."
     }
   ]
 }
