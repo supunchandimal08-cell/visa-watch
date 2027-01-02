@@ -653,6 +653,40 @@
         "Eligible NFQ Level 8 graduates may get up to 12 months Stamp 1G; Level 9+ up to 24 months total, 12 months initially and further 12 subject to renewal/job-search evidence. Current Stamp 2 and application within six months of award notification required."
       ],
       "counsellor_action": "Check exact course against current ILEP and TrustEd lists, current Stamp conditions and AVATS/NDVO instructions. Do not count casual earnings as initial funds. Verify NFQ level, Irish awarding body, current Stamp 2, award notification date and overall residence limit before advising Stamp 1G."
+    },
+    {
+      "country": "Switzerland",
+      "source": "https://www.sem.admin.ch/en/faq-working; https://www.schweiz-srilanka.eda.admin.ch/en/documents-national-visa; https://www.ge.ch/en/ask-student-permit/student-permit-nationals-non-eu-country",
+      "result": "rechecked_2027_cantonal_student_work_and_post_study_rules",
+      "verified_facts": [
+        "SEM FAQ Working published 1 Jan 2027 confirms third-country university/UAS students may be authorised to work no earlier than six months after course start, max 15h/week outside holidays, with university confirmation and employer application; canton approval required.",
+        "SEM FAQ confirms Swiss higher-education graduates may seek qualified work for up to six months, subject to financial means and accommodation; this is not automatic work authorisation.",
+        "Swiss Embassy Sri Lanka student D-visa checklist requires canton-level processing; no single national funds amount. Student checklist says visa free while generic fee schedule ambiguity remains; obtain written confirmation before quoting."
+      ],
+      "counsellor_action": "Identify competent canton and recognised institution first. Obtain written cantonal financial checklist, work authorisation, and Embassy student visa fee confirmation. Never generalise Geneva rules nationally or count expected work income as initial funds."
+    },
+    {
+      "country": "Germany",
+      "source": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying; https://colombo.diplo.de/lk-en/service/2702864-2702864; https://www.auswaertiges-amt.de/en/sperrkonto-388600",
+      "result": "rechecked_2027_student_visa_with_2026_financial_rate_caveat",
+      "verified_facts": [
+        "Federal study page and Colombo Embassy checklist still publish EUR11,904/year (EUR992/month) as the 2026 admitted-student blocked-account figure; no 2027 replacement amount found in current official pages checked 2 Jan 2027.",
+        "2026 student work rule: 140 full days or 280 half days/year or 20h/week. Separate university-place-seeking funds EUR1,091/month (2026).",
+        "Colombo checklist lists authenticated O/L and A/L, admission, language, passport min 6 months, two sets/originals, EUR75 fee and states processing at least several weeks; complete file does not guarantee approval."
+      ],
+      "counsellor_action": "Label EUR11,904 as 2026 figure only. Before any 2027 client quote/payment, recheck Consular Services Portal and Embassy Colombo. Keep tuition and living costs separate; verify blocked-account provider and current amount; do not promise approval."
+    },
+    {
+      "country": "Russia",
+      "source": "https://studyinrussia.ru/en/online-admission/; https://studyinrussia.ru/en/education/; https://studyinrussia.ru/en; https://colombo.kdmid.ru/queue-en/rules.aspx",
+      "result": "rechecked_2027_student_visa_medical_work_and_quota_process",
+      "verified_facts": [
+        "Visa-required student obtains university invitation and applies for study visa at Russian MFA consular office; passport validity must exceed 18 months on entry.",
+        "For stays over 90 days, medical examination within 30 calendar days after entry; fingerprint registration/photo within 90 calendar days. These are distinct deadlines.",
+        "Full-time students at state-accredited universities may work in free time without permit/patent with university study certificate; part-time/evening/distance students need permit/patent.",
+        "Portal says education-in-russia.com quota portal is shut; follow Rossotrudnichestvo channels. 2027/2028 Olympiad selection uses Sodruzhestvo platform. 2026 living-cost figures are planning estimates, not visa financial threshold."
+      ],
+      "counsellor_action": "Confirm invitation, university state accreditation and study form, passport, current Colombo checklist and visa-stage medical documents. Calendar the 30-day medical and 90-day fingerprint/photo deadlines separately. Confirm university's quota route via official Rossotrudnichestvo/Sodruzhestvo channels. Do not promise job, scholarship or post-study residence."
     }
   ]
 }
