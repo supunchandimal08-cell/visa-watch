@@ -137,13 +137,13 @@
       "country": "Germany",
       "name": "Make it in Germany — Visa for studying",
       "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying",
-      "note": "Rechecked 16 Dec 2026 against the Federal Government study-visa page and German Embassy Colombo student checklist. Admitted-student route: at least EUR 11,904 in a blocked account for 2026 (EUR 992/month); alternatives listed are scholarship/sponsorship by a German institution or a formal German-resident Declaration of Commitment. Do not substitute the separate higher-education-place-seeking amount of EUR 1,091/month. Federal page confirms eligible students may work up to 140 full days or 280 half days per year, or up to 20 hours/week; post-graduation job-search residence may be granted up to 18 months after successful graduation. Colombo checklist requires passport min. 6 months, national-visa form/declaration, 3 photos, passport copies, motivation/CV, authenticated O/L and A/L certificates (and Bachelor's degree for master's), admission/conditional acceptance, language evidence, two identical sets/original certificates, and EUR 75 fee payable in LKR. Processing takes at least several weeks; no approval guarantee. Recheck all figures, checklist and portal instructions on application date.",
+      "note": "Federal Government study-visa page rechecked 2 Jan 2027. It still explicitly labels the admitted-student blocked-account amount as EUR11,904 for 2026 (EUR992/month), with scholarship or formal Declaration of Commitment as alternatives. The separate university-place-seeking route is EUR1,091/month (2026). Student work: 140 full days or 280 half days/year, alternatively 20h/week. As of 2 Jan 2027, the official page has not yet published a 2027 funding figure; do not assume the 2026 amount automatically remains the 2027 filing requirement. Recheck Consular Services Portal and mission instructions on filing date. Eligible graduates may apply for up to 18 months to seek qualified work.",
       "source_owner": "Federal Government of Germany — Make it in Germany portal",
       "jurisdiction": "Federal — Germany",
       "category": "Study visa and residence pathway",
       "source_type": "Official federal government information portal",
       "verification_mode": "Manual review against Federal Government and German Embassy Colombo pages; confirm live Consular Services Portal and filing-date funds/fees",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Ireland",
@@ -221,13 +221,13 @@
       "country": "Switzerland",
       "name": "Swiss representation — National visa documents for Sri Lanka",
       "url": "https://www.schweiz-srilanka.eda.admin.ch/en/documents-national-visa",
-      "note": "Manually reviewed 16 Dec 2026. Embassy's current national-visa documents page lists the student checklist (page listing dated 9 Jun 2026), forwards applications to the competent canton, and estimates total processing at approximately 8–12 weeks (varies by canton/case). Student checklist requires prior appointment and personal attendance, 3 D-visa forms, 4 photos, current/previous passport, academic documents/CV, motivation/future plan, admission and tuition-payment evidence, sponsor undertaking, 6 months' bank transactions and balance evidence, sponsor ID/relationship, language evidence and family-bond documents. Two A4 photocopy sets; official translations for Sinhala/Tamil/Dhivehi. It states visa processing fee free of charge. General Embassy national-visa fee schedule price list valid 1 Dec 2026 lists adult visa CHF 82/LKR 34,000 but does not clarify if that generic fee applies to student D visas; unresolved discrepancy — obtain written Embassy confirmation before quoting. No fixed long-stay student CHF funds amount is stated on the Colombo checklist; confirm the exact financial threshold with the competent canton. Work permission and post-study options are canton/qualification-specific; Geneva's published 6-month/15-hour rule is Geneva-only, not national.",
+      "note": "Swiss Embassy Sri Lanka national-visa student checklist rechecked 2 Jan 2027. Student checklist requires prior appointment and personal attendance, admission and tuition evidence, study plan/CV/motivation, sponsor undertaking, six months bank transactions and balance evidence, academic/language documents and official translations. Checklist routes case to competent canton; estimates 8–12 weeks but varies. Checklist says student visa processing free; generic fee schedule may show adult national-visa fee CHF82/LKR34,000 without clarifying student category. Do not quote a fee until Embassy confirms in writing. No single nationwide CHF funds amount; canton decides.",
       "source_owner": "Federal Department of Foreign Affairs / Swiss Embassy",
       "jurisdiction": "National — Switzerland",
       "category": "National visa and student documentation",
       "source_type": "Official government guidance",
       "verification_mode": "Manual review of Colombo student checklist, national-visa process/fees pages and canton-specific authority page; confirm current canton requirements and student fee in writing",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Malta",
@@ -334,8 +334,8 @@
       "category": "Student employment authorisation",
       "source_type": "Official federal immigration guidance",
       "verification_mode": "Availability monitoring plus manual review of cantonal approval and case conditions",
-      "last_verified": "2026-12-10",
-      "note": "Official federal SEM FAQ opened and checked 10 Dec 2026. For third-country students at a university/UAS, cantonal authorities may approve work no earlier than six months after course start, max 15h/week outside holidays, subject to university confirmation of compatibility and employer application. This is discretionary, not an automatic work right."
+      "last_verified": "2027-01-02",
+      "note": "SEM FAQ Working page published 1 Jan 2027 and rechecked 2 Jan 2027. For third-country students at Swiss universities/UAS, competent canton may approve supplementary employment no earlier than 6 months after course start, max 15h/week outside holidays, with university confirmation of compatibility and employer application; approval is discretionary. Same FAQ says Swiss higher-education graduates may have up to six months to seek qualified work, subject to financial means and accommodation; any employment remains subject to permit conditions. Confirm actual canton and institution."
     },
     {
       "country": "Switzerland",
@@ -346,8 +346,8 @@
       "category": "Student residence permit and ancillary work",
       "source_type": "Official cantonal government guidance",
       "verification_mode": "Manual canton-specific review; check the actual canton before counselling",
-      "last_verified": "2026-12-16",
-      "note": "Manually reviewed 16 Dec 2026; page updated 2 Dec 2026. For Geneva only: sufficient funds required; permit duration/course-specific; work only for students registered at Swiss higher-education institutions, no earlier than 6 months after course start, max 15 hours/week and 40 hours during university holidays, with prior cantonal authorisation and school support letter. Do not generalise to other cantons or all private providers."
+      "last_verified": "2027-01-02",
+      "note": "Geneva-only official cantonal student-permit page rechecked 2 Jan 2027. Geneva students at higher-education institutions: work no earlier than six months after course start, max 15h/week (40h during holidays as Geneva guidance states), prior cantonal authorisation and school support. Do not generalise to other cantons or all private providers."
     },
     {
       "country": "Malta",
@@ -478,8 +478,8 @@
       "category": "Student visa checklist and local procedure",
       "source_type": "Official embassy checklist",
       "verification_mode": "Manual checklist review required before appointment",
-      "last_verified": "2026-12-12",
-      "note": "Checklist includes passport, application/declaration, photos, passport copies, motivation/CV, authenticated O/L/A/L, admission, language evidence, funds, two document sets, originals and EUR 75 fee. Fees/checklist may change."
+      "last_verified": "2027-01-02",
+      "note": "German Embassy Colombo student checklist rechecked 2 Jan 2027. Current page asks passport valid at least 6 months, national visa form/declaration, 3 biometric photos, passport copies, motivation/CV, authenticated O/L/A/L, admission, language evidence, and funds proof. It still displays EUR11,904/year or EUR992/month, or qualifying German institution sponsorship/scholarship or formal Declaration of Commitment; fee EUR75 payable in LKR. The page says processing takes at least several weeks and complete documents do not guarantee approval. As at 2 Jan 2027 it still states the 2026 funds figure; confirm any 2027 update before payment/filing."
     },
     {
       "country": "Germany",
@@ -490,8 +490,8 @@
       "category": "Application channel and processing",
       "source_type": "Official embassy guidance",
       "verification_mode": "Manual review of category-specific leaflet and appointment route",
-      "last_verified": "2026-12-12",
-      "note": "Student national visa applicants register via Federal Foreign Office Online Portal. Prior appointment required. General long-stay processing is approximately 3 months; not guaranteed."
+      "last_verified": "2027-01-02",
+      "note": "German Embassy Colombo national visa route rechecked 2 Jan 2027. Follow current Federal Foreign Office Consular Services Portal and category-specific instructions; processing time is case-specific and no approval guarantee. Verify appointment and current checklist immediately before filing."
     },
     {
       "country": "Ireland",
@@ -857,13 +857,13 @@
       "country": "Russia",
       "name": "Study in Russia — Official international student portal: visa and arrival",
       "url": "https://studyinrussia.ru/en/online-admission/",
-      "note": "The official Study in Russia portal explains that visa-required students need a university-issued invitation and apply for a study visa at a Russian MFA consular office in their country. It states that the passport must be valid for more than 18 months on entry; fingerprint registration and photography are due within 90 calendar days after entry; and, from 1 September 2026, the medical examination is due within 30 calendar days after entry. The portal states that foreign students studying full-time at a university with state accreditation may work in free time without a work permit or patent, provided they give the employer a university study certificate; part-time/evening or distance students need a work permit or patent. Budget amounts depend on region and needs; no single national maintenance amount is asserted. Confirm current visa-stage medical documents, translation/legalisation, applicant-specific financial evidence, and Colombo checklist directly with the Embassy and university.",
+      "note": "Official Study in Russia visa/admission guidance rechecked 2 Jan 2027. Visa-required students obtain university invitation and apply for a study visa at a Russian MFA consular office in their country. Passport must remain valid more than 18 months on entry. Confirm current Colombo checklist, visa-stage medical certificate requirements, translation/legalisation and invitation details directly with the university and Embassy.",
       "source_owner": "Russian Federation — official Study in Russia international student portal",
       "jurisdiction": "Federal — Russian Federation",
       "category": "International student admission and study visa",
       "source_type": "Official government education portal",
       "verification_mode": "Availability-only automated check; manual confirmation of current consular requirements required",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Russia",
@@ -875,7 +875,7 @@
       "category": "Student visa application and consular appointment",
       "source_type": "Official embassy consular service",
       "verification_mode": "Availability-only automated check; visa checklist requires manual confirmation",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Ireland",
@@ -898,8 +898,8 @@
       "category": "Student work rights, arrival and living-cost planning",
       "source_type": "Official government education portal",
       "verification_mode": "Manual review of published official guidance; applicant-specific and consular details still require confirmation",
-      "last_verified": "2026-12-18",
-      "note": "Rechecked 18 Dec 2026 against the current official Study in Russia education page. It confirms full-time students at state-accredited universities may work in free time without a work permit/patent if they provide the employer a university study certificate; part-time/evening or distance students need a permit/patent first. Its current 2026 budgeting panel shows a national minimum living-cost baseline of RUB 18,939/month and an illustrative estimate of about RUB 27,939/month with example extras; it separately displays indicative medical insurance RUB 5,000–15,000/year and medical examination RUB 9,000/exam. These are planning figures, not a universal immigration maintenance-funds threshold or guaranteed quote; region, housing, tuition and individual medical costs vary. The portal also says the education-in-russia.com quota portal is shut down; applicants should follow official Rossotrudnichestvo channels for application opening information. Confirm university-specific and Colombo consular requirements."
+      "last_verified": "2027-01-02",
+      "note": "Official Study in Russia education page rechecked 2 Jan 2027. Full-time students at state-accredited universities may work in free time without a work permit/patent if they give employer university study certificate; part-time/evening/distance students need permit/patent first. For stays over 90 days, medical examination due within 30 calendar days after entry (rule effective 1 Sep 2026); fingerprint registration/photo due within 90 days. Portal's displayed RUB18,939/month and RUB27,939 illustrative costs are 2026 budget planning, not immigration maintenance threshold. Education-in-Russia quota portal is shut; portal says check Rossotrudnichestvo official channels, and 2027/28 Olympiad process uses Sodruzhestvo resource. Confirm local consular requirements."
     },
     {
       "country": "Malta",
