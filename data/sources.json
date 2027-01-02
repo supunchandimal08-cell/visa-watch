@@ -149,37 +149,37 @@
       "country": "Ireland",
       "name": "Irish Immigration Service — Planning to study in Ireland",
       "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/planning-to-study-in-ireland/",
-      "note": "Rechecked 12 Dec 2026. Non-EEA students must select an eligible programme on the current ISD ILEP and/or TrustEd Ireland authorised programme list. English-language programme conditions include at least 25 weeks, 15 classroom hours/week and 85% attendance. Eligible Stamp 2 students may work 20 hours/week in term and 40 hours/week only during June–September and 15 Dec–15 Jan. Confirm the exact course, campus and intake on both live lists.",
+      "note": "Official ISD study planning page rechecked 2 Jan 2027. Check exact full-time course against current ILEP and/or TrustEd Ireland authorised programme lists. English-language course: at least 25 weeks, 15 classroom hours/week, 85% attendance and end exam. Valid Stamp 2 allows 20h/week in term and 40h/week only June–September and 15 Dec–15 Jan. Applicant must show funds without relying on casual work.",
       "source_owner": "Irish Immigration Service Delivery — Department of Justice",
       "jurisdiction": "National — Ireland",
       "category": "Study options and eligible programmes",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Availability-only automated check; verify current ILEP/TrustEd Ireland eligibility and programme duration",
-      "last_verified": "2026-12-12"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Ireland",
       "name": "Irish Immigration Service — Information on student finances",
       "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-fee-paying-private-primary-or-secondary-school/information-on-student-finances/",
-      "note": "Rechecked 12 Dec 2026. Visa-required students on courses resulting in residence over 8 months must show immediate access to at least EUR 10,000 for one academic year, plus tuition, and ready access to a further EUR 10,000 plus fees for each subsequent year. Courses under 8 months: EUR 833/month or EUR 6,665, whichever is lower. Six months of bank statements required; explain large/irregular deposits; sponsor relationship, income and funds evidence required; credit cards not accepted. Eligible degree students may use approved EUR 10,000 education bond subject to current conditions. Do not rely on casual work income.",
+      "note": "Official ISD student finance page rechecked 2 Jan 2027. Visa-required students on academic courses over 8 months must show immediate access to EUR 10,000 for one academic year, plus tuition and ready access to another EUR 10,000 for each subsequent year. Under 8 months: EUR 833/month or EUR 6,665 maximum. Six months bank statements, explain large/irregular deposits, sponsor relationship/income and access; credit cards not accepted. Degree-programme students may use approved EUR 10,000 education bond subject to conditions. Do not rely on casual work.",
       "source_owner": "Irish Immigration Service Delivery — Department of Justice",
       "jurisdiction": "National — Ireland",
       "category": "Student financial evidence",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Availability-only automated check; verify current amount, access to funds and tuition evidence",
-      "last_verified": "2026-12-12"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Ireland",
       "name": "Irish Immigration Service — Immigration permission stamps",
       "url": "https://www.irishimmigration.ie/registering-your-immigration-permission/information-on-registering/immigration-permission-stamps/",
-      "note": "Rechecked 12 Dec 2026. Stamp 2 work concession is up to 20 hours/week in term and 40 hours/week during June–September and 15 Dec–15 Jan, only where the student's permission and eligible course support Stamp 2. Verify the actual stamp and current conditions; do not count earnings as initial visa funds.",
+      "note": "Official ISD stamp conditions rechecked 2 Jan 2027. Stamp 2 permits up to 20h/week in term and 40h/week during specified holidays only. Stamp 1G graduate permission allows full-time employment but not self-employment/business. Check exact stamp, letter conditions and live Third Level Graduate Programme rules; not every student/course qualifies.",
       "source_owner": "Irish Immigration Service Delivery — Department of Justice",
       "jurisdiction": "National — Ireland",
       "category": "Immigration permission and student work conditions",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Availability-only automated check; verify actual stamp and current conditions",
-      "last_verified": "2026-12-12"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "USA",
@@ -209,13 +209,13 @@
       "country": "Finland",
       "name": "Finnish Immigration Service — Residence permit for studies",
       "url": "https://migri.fi/en/residence-permit-for-studies",
-      "note": "Manually rechecked 16 Dec 2026. First permit: EUR 800/month; EUR 9,600 for first year if course lasts at least one year, plus unpaid tuition separately. Current 2026 fee shown: EUR 600 online / EUR 750 paper. Applicant needs eligible study place, sufficient funds for entire permit, and compliant insurance. No future job earnings can secure first-permit funds. Recheck live fee in Enter Finland at filing. Separate fee review confirmed the same page displays EUR 600 for an electronic first-permit application and EUR 750 for paper; these are merged here to avoid duplicate monitor URLs. Confirm the amount in Enter Finland at payment.",
+      "note": "Official Migri studies residence page rechecked 2 Jan 2027. First permit application normally made from abroad; eligible degree/vocational study place and private insurance required. Funds: EUR 800/month, EUR 9,600 for first year; shorter course EUR 800/month; unpaid tuition must be available separately. Student work average 30h/week (1,560h/year), with degree-integrated internship/diploma work excluded only when agreed in advance as part of degree. Current fees on page: EUR 670 electronic / EUR 900 paper for adult first permit; minors EUR 500 / EUR 620. Check Enter Finland at payment. No future earnings for first permit.",
       "source_owner": "Finnish Immigration Service (Migri)",
       "jurisdiction": "National — Finland",
       "category": "Student residence permit",
       "source_type": "Official government guidance",
       "verification_mode": "Manual review against current Migri requirements; check fees, insurance and applicant-specific details at filing",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Switzerland",
@@ -239,7 +239,7 @@
       "category": "Student residence permit",
       "source_type": "Official government guidance",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Malta",
@@ -249,9 +249,9 @@
       "jurisdiction": "National — Malta",
       "category": "Student residence eligibility and financial evidence",
       "source_type": "Official government immigration guidance",
-      "note": "Manually rechecked 16 Dec 2026. Identità FAQ: previous 3 months bank statements or transfer receipts; study-residence funds at least 60% of national equivalised income threshold calculated by household size, pro-rated for shorter courses; exact amount is assessed individually and cannot be quoted as one universal fixed amount. Also confirms €100,000 health insurance and accommodation evidence rules; check current case-specific checklist.",
+      "note": "Official Identità Study FAQ rechecked 2 Jan 2027. Standard study residence route requires full-time eligible course, generally MQF Level 5+ at MFHEA-licensed institution with MQRIC-recognised award. Courses >90 days generally require study residence; visa-required nationals need a study Type D visa before travel, then apply for residence in Malta. Current FAQ says up to 20 hours/week after first 90 days for eligible MQF5+ students, with Jobsplus employment licence; other >90-day courses subject to separate restrictions. FAQ also describes 9-month post-study job-search residence for eligible MQF5+ graduates, requiring application before student permit expiry and proof of funds. Read together with Form N.01 and written Identità/Jobsplus confirmation because official published work-hour conditions conflict.",
       "verification_mode": "Availability/page-text monitoring; manual legal and case-specific verification required",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Malta",
@@ -261,9 +261,9 @@
       "jurisdiction": "National — Malta",
       "category": "Student employment and work authorisation",
       "source_type": "Official government immigration guidance",
-      "note": "Manually rechecked 16 Dec 2026. Current Identità Central Visa Unit page: full-time MQRIC-recognised MQF Level 5+ higher-education students may work up to 20h/week from first year after residence permit issuance and with Jobsplus licence; other courses >90 days may work up to 20h/week only after 3 months, subject to Jobsplus sectors/labour-market test. The linked Form N.01 Version 2.2 dated 20 Sep 2024 still states max 15h/week for study residence permit holders. Official-source conflict remains unresolved; do not give a universal limit. Confirm exact issued permit/licence condition in writing.",
+      "note": "Official Identità Central Visa Unit student employment page rechecked 2 Jan 2027. It states MQRIC-recognised full-time higher-education students may work up to 20h/week from first year after residence permit issuance and with Jobsplus licence; other courses >90 days may access work only after first 3 months subject to Jobsplus sector/labour-market conditions. Form N.01 PDF still says 15h/week for study-permit holders. Material official-source inconsistency: never promise 20h; obtain written Identità/Jobsplus clarification and follow issued permit/licence.",
       "verification_mode": "Availability/page-text monitoring; manual confirmation of permit condition and Jobsplus licence required",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Malta",
@@ -273,9 +273,9 @@
       "jurisdiction": "National — Malta",
       "category": "Student national visa documents and financial evidence",
       "source_type": "Official government checklist (PDF)",
-      "note": "Official Identità Central Visa Unit student D-visa checklist opened 10 Dec 2026. Lists passport validity 10 months, VFS appointment, 9-week lead time, previous 3 months bank statements and funds at least 75% national minimum wage for every study month, sponsor evidence and international bank card; insurance minimum €30,000 for visa travel insurance.",
+      "note": "Official Identità Central Visa Unit national D-visa checklist rechecked 2 Jan 2027. Separate entry-visa financial test requires three months statements and funds of at least 75% of national minimum wage for each study month, sponsor evidence where relevant, plus an international bank card. Do not confuse this with the residence-permit 60% equivalised-income test. Check latest PDF version and individual instructions.",
       "verification_mode": "Availability-only automated check; manual PDF version and checklist verification required",
-      "last_verified": "2026-12-10"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Malta",
@@ -285,9 +285,9 @@
       "jurisdiction": "National — Malta",
       "category": "Study residence permit documents and work conditions",
       "source_type": "Official government checklist (PDF)",
-      "note": "Manually re-opened 16 Dec 2026. Linked PDF is Form N.01 Version 2.2 dated 20 Sep 2024; it states study residence permit holders may work max 15h/week with an employment licence. Current Identità Central Visa Unit web guidance states up to 20h/week for eligible MQF Level 5+ higher-education students and for other courses >90 days after 3 months, subject to licence. Treat as official-source discrepancy and follow written Identità/Jobsplus confirmation and exact permit condition.",
+      "note": "Form N.01 linked PDF rechecked 2 Jan 2027; document version 2.2 dated 20 Sep 2024. It states max 15h/week with employment licence, while current Identità Central Visa Unit web guidance says eligible MQF5+ students can work 20h/week from first year and other >90-day students after 3 months. Preserve as official-source discrepancy; seek written authority confirmation and follow actual permit/licence condition.",
       "verification_mode": "Availability-only automated check; manual PDF version and condition verification required",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "UAE / Dubai",
@@ -358,7 +358,7 @@
       "category": "Student visa, residence and work conditions",
       "source_type": "Official government guidance or checklist",
       "verification_mode": "Automated availability/page-text detection; manual counsellor verification required",
-      "last_verified": "2026-12-10",
+      "last_verified": "2027-01-02",
       "note": "Official Identità Visa FAQ opened 10 Dec 2026. Non-EU nationals studying 105 days or more need study D visa before travel; application at least 8 weeks before course start and no earlier than 6 months. This differs from Student National Visa checklist's 9-week lead time and >90-day title; page flags discrepancy and recommends stricter 9-week planning buffer."
     },
     {
@@ -455,7 +455,7 @@
       "category": "Eligible programmes and TrustEd transition",
       "source_type": "Official immigration guidance",
       "verification_mode": "Manual review against live ILEP and TrustEd programme lists",
-      "last_verified": "2026-12-12"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Ireland",
@@ -467,7 +467,7 @@
       "category": "Eligible programme verification",
       "source_type": "Official eligibility register guidance",
       "verification_mode": "Check both live official lists for exact course and campus",
-      "last_verified": "2026-12-12"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Germany",
@@ -503,7 +503,7 @@
       "category": "Sri Lanka visa office jurisdiction",
       "source_type": "Official government visa-office directory",
       "verification_mode": "Manual check of current office allocation and applicant AVATS summary",
-      "last_verified": "2026-12-12"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Ireland",
@@ -515,7 +515,7 @@
       "category": "Long-stay student visa application process",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Manual review of current AVATS summary and NDVO submission instructions",
-      "last_verified": "2026-12-12"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Ireland",
@@ -527,7 +527,7 @@
       "category": "Sri Lanka student visa checklist",
       "source_type": "Official embassy checklist (PDF)",
       "verification_mode": "Use current version and personalised instructions; historic checklist requires current course-list cross-check",
-      "last_verified": "2026-12-12"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Ireland",
@@ -539,7 +539,7 @@
       "category": "Sri Lanka student visa application guidance",
       "source_type": "Official embassy information leaflet (PDF)",
       "verification_mode": "Manual review against current NDVO and ISD instructions",
-      "last_verified": "2026-12-12"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "UK",
@@ -574,8 +574,8 @@
       "category": "Student financial evidence and sponsor restrictions",
       "source_type": "Official government guidance",
       "verification_mode": "Manual review; first-permit and extension rules differ",
-      "last_verified": "2026-12-16",
-      "note": "Manually rechecked 16 Dec 2026. EUR 800/month and EUR 9,600 first-year minimum remain unchanged. Six-month bank statement; funds in applicant's own personal-use account. Private sponsor promises/monthly transfers are not sufficient by themselves; origin of transferred funds may be requested. Tuition unpaid is additional. Amendment effective 8 Dec 2026 strengthens the consequences of relying on Finnish social assistance: use after the effective date may lead more readily to withdrawal or refusal of extension; family member receipt may also affect case. This does not automatically cancel every permit; Migri assesses circumstances."
+      "last_verified": "2027-01-02",
+      "note": "Official Migri student income requirement rechecked 2 Jan 2027. Minimum EUR 800/month; EUR 9,600 for first year. Funds normally in applicant's own account, with six months bank statements and source-of-funds evidence; sponsor promise alone is not sufficient. Unpaid tuition must be funded separately. First permit and extension rules differ; do not count future work income toward first permit."
     },
     {
       "country": "Finland",
@@ -586,8 +586,8 @@
       "category": "Student work rights and study progress",
       "source_type": "Official government guidance",
       "verification_mode": "Manual review; individual permit conditions and internship status must be checked",
-      "last_verified": "2026-12-16",
-      "note": "Manually rechecked 16 Dec 2026. Paid employment any field averages max 30 hours/week over year (1,560 hours/year); some weeks may exceed if yearly average remains within cap. Degree-required practical training/diploma work is exempt only if genuinely part of degree and agreed in advance. Future work cannot secure initial funds. Students must maintain sufficient funds throughout permit validity; social assistance amendment effective 8 Dec 2026 may lead more readily to withdrawal/non-renewal."
+      "last_verified": "2027-01-02",
+      "note": "Official Migri student information rechecked 2 Jan 2027. Paid work average max 30h/week, 120h/month or 1,560h/year; degree-integrated internship/diploma work outside cap only if agreed in advance and earns credits. Students must progress in studies and maintain funds throughout permit validity. Future employment cannot secure first permit funds."
     },
     {
       "country": "Ireland",
@@ -598,7 +598,7 @@
       "category": "Visa fee payment process",
       "source_type": "Official government notice",
       "verification_mode": "Manual check of live AVATS payment availability required",
-      "last_verified": "2026-12-12",
+      "last_verified": "2027-01-02",
       "note": "Official November 2026 country-coverage PDF includes Sri Lanka among countries whose residents can pay Irish visa fees online as part of AVATS. This confirms payment availability only; it does not determine where physical documents/passport must be submitted. Follow the individual AVATS summary and current NDVO/Consulate instructions."
     },
     {
@@ -850,8 +850,8 @@
       "category": "Student residence permit insurance",
       "source_type": "Official government guidance",
       "verification_mode": "Manual review; policy terms assessed individually by Migri",
-      "last_verified": "2026-12-16",
-      "note": "Manually rechecked 16 Dec 2026. Student insurance must be valid on arrival and for the required stay; excess max EUR 300. If studies last less than 2 years, medical expense cover at least EUR 120,000. If studies last at least 2 years, pharmaceutical expense cover at least EUR 40,000. Ordinary travel insurance limited to trips up to 90 days is not sufficient. Migri assesses policy terms individually."
+      "last_verified": "2027-01-02",
+      "note": "Official Migri insurance requirements rechecked 2 Jan 2027. Insurance must be valid on arrival and for required stay; deductible max EUR 300. Studies under 2 years: medical expense cover at least EUR 120,000. Studies at least 2 years: pharmaceutical expense cover at least EUR 40,000. Check exact policy wording, validity and insurer; ordinary 90-day travel insurance is insufficient."
     },
     {
       "country": "Russia",
@@ -881,13 +881,13 @@
       "country": "Ireland",
       "name": "Irish Immigration Service — Student FAQs (updated December 2026)",
       "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/",
-      "note": "Human recheck 18 Dec 2026 against the live ISD FAQ, marked updated December 2026. Confirms full-time eligible programme only; English language course up to three 8-month permissions (25 weeks minimum, 15 daytime hours/week, 85% attendance and recognised end exam); Stamp 2 work 20h/week term and 40h/week only June–September and 15 Dec–15 Jan; registration over 90 days €300; private medical insurance; ordinary students generally cannot bring family. Stamp 1G: Level 8 up to 12 months; Level 9+ up to 24 months total, second 12 months subject to renewal and evidence of job-search steps. Read alongside the dedicated graduate-programme page and current ILEP/TrustEd checker.",
+      "note": "Official ISD student FAQ marked updated Dec 2026, rechecked 2 Jan 2027. Confirms eligible full-time programme, English-language course conditions (25 weeks, 15 hours, 85% attendance), Stamp 2 work hours 20 term/40 specified holidays, €300 registration fee and private medical insurance. Verify current ILEP/TrustEd programme status and actual Stamp. Do not promise family accompaniment or post-study permission.",
       "source_owner": "Immigration Service Delivery, Department of Justice, Ireland",
       "jurisdiction": "National — Ireland",
       "category": "Student immigration permission, work and study pathway",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Automated availability monitoring plus dated human review of substantive rules",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Russia",
@@ -911,7 +911,7 @@
       "source_type": "Official employment authority guidance",
       "note": "Manually reviewed 16 Dec 2026. Jobsplus confirms third-country national students need an Employment Licence before working; employer submits the application and employment must be registered after licence issuance. Exact hours and eligibility depend on the student's permit/course category; do not infer work permission from student status alone.",
       "verification_mode": "Manual review; check current Jobsplus checklist and issued licence",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Malta",
@@ -923,19 +923,19 @@
       "source_type": "Official government guidance PDF",
       "note": "Manually reviewed 16 Dec 2026; PDF published December 2025. Distinguishes students with residence cards under S.L.217.09 (MQF Level 5+ recognised courses; employment licence required; 15-hour minimum wording) from English/MQF 1–4 students on Type D visas (up to 20 hours/week after 12 weeks; labour-market test; employment licence required). Reconcile with Identità Central Visa Unit 20-hour wording and Form N.01 15-hour wording against the exact permit category.",
       "verification_mode": "Manual review; conflicting official instructions flagged for written authority confirmation",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Ireland",
       "name": "Irish Immigration Service — Third Level Graduate Programme (Stamp 1G)",
       "url": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/",
-      "note": "Human recheck 18 Dec 2026. Eligible NFQ Level 8 graduates may receive up to 12 months; Level 9+ may receive up to 24 months total, normally 12 months initially and a further 12 months on renewal with evidence of steps to obtain suitable graduate-level employment. Conditions include current Stamp 2, application within six months of award notification, overall pathway limits, recognised Irish awarding body and required documents. Stamp 1G allows full-time employment but not self-employment. Case-specific eligibility must be checked.",
+      "note": "Official ISD Third Level Graduate Programme rechecked 2 Jan 2027. Eligible NFQ Level 8 graduates: up to 12 months. Level 9+ graduates: up to 24 months total, normally 12 months initially and a further 12 months on renewal with evidence of graduate-level job-search steps. Must hold current Stamp 2 and apply within six months of award notification; overall residence limits apply. Full-time work allowed, no self-employment. Verify recognised Irish awarding body, award, permission and application deadline.",
       "source_owner": "Immigration Service Delivery, Department of Justice, Ireland",
       "jurisdiction": "National — Ireland",
       "category": "Post-study graduate immigration permission",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Manual review of current graduate scheme conditions and required documents",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "UK",
