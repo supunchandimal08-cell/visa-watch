@@ -65,25 +65,25 @@
       "country": "UAE / Dubai",
       "name": "GDRFA Dubai — Issuing a residency permit to a student",
       "url": "https://gdrfad.gov.ae/en/services/f52024e0-b812-11ed-5210-4cd98f768936",
-      "note": "Official GDRFA Dubai student residence service page reviewed 12 Dec 2026. An accredited educational institution acts as host/guarantor for this student residence route; this is not itself a work permit. Published documents include recent photo, passport copy, approved medical fitness examination, Emirates ID receipt and health insurance; institution must be licensed and have approval from the Ministry of Education or competent emirate authority. Published charges: AED 200 residence permit fee, AED 10 Knowledge Dirham, AED 10 Innovation Dirham, AED 500 inside-country fee if applicable and AED 20 delivery; confirm current payable amount and any annual surcharge directly before quoting. The service page lists expected completion as 48 hours (not guaranteed) and states 60 days after residence expiry/cancellation. Federal ICP guidance separately lists 180 days for students after completing studies and 60 days for permits issued with a guarantor/host; confirm the exact permit category and event with GDRFA/ICP before advising a grace period.",
+      "note": "Official GDRFA Dubai student residence service rechecked 2 Jan 2027. It says the accredited educational institution acts as host/guarantor; the permit is a residence route and does not itself authorise work. Listed documents: recent photo, passport copy, approved medical examination, Emirates ID receipt and health insurance; institution must be licensed and approved by the competent education authority. Displayed fees: AED 200 residence permit, AED 10 Knowledge Dirham, AED 10 Innovation Dirham, AED 500 inside-country fee where applicable, AED 20 delivery; AED 100 annual increment when residence exceeds two years. The page states a 60-day grace period after expiry/cancellation for this GDRFA service. Do not automatically apply the federal ICP post-study 180-day category to this Dubai service without written confirmation for the exact permit record.",
       "source_owner": "General Directorate of Residency and Foreigners Affairs — Dubai",
       "jurisdiction": "Emirate — Dubai, United Arab Emirates",
       "category": "Student residence permit issuance",
       "source_type": "Official government service page",
       "verification_mode": "Official GDRFA page reviewed; confirm permit category, live fees and grace-period interpretation with authority",
-      "last_verified": "2026-12-12"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "UAE / Dubai",
       "name": "Federal ICP — Renewal of residence permits (includes student and sponsor/host grace-period categories)",
       "url": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e66",
-      "note": "Official ICP service page checked 12 Dec 2026. It lists a 180-day grace period after expiry/cancellation for students after completing studies, and 60 days for residence permits issued with a guarantor or host. GDRFA Dubai's student service page separately states 60 days after residence expiry/cancellation. These may describe different permit categories/events; do not promise a grace period until the relevant emirate authority confirms the student's exact category and circumstances. ICP lists AED 50/day fines after the applicable grace period.",
+      "note": "Official ICP renewal service rechecked 2 Jan 2027. The ICP cancellation service now explicitly lists 180 days after expiry/cancellation for students after completing studies, and separately 60 days for residence permits issued with a guarantor or host. These labels may overlap for institution-sponsored students; the public page does not explain precedence for every Dubai permit record. Keep the category/trigger distinction visible and obtain written ICP/GDRFA/sponsor confirmation before advising an individual. ICP states AED 50/day overstay fines after the applicable grace period.",
       "source_owner": "Federal Authority for Identity, Citizenship, Customs and Port Security (ICP)",
       "jurisdiction": "Federal — United Arab Emirates",
       "category": "Residence renewal and grace periods",
       "source_type": "Official federal government service page",
       "verification_mode": "Official ICP page reviewed; category-specific reconciliation with GDRFA required",
-      "last_verified": "2026-12-12"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Australia",
@@ -297,9 +297,9 @@
       "jurisdiction": "Federal — United Arab Emirates",
       "category": "Student training and employment permit",
       "source_type": "Official federal government service guidance",
-      "note": "Official MoHRE service reviewed 18 Dec 2026. Employer-applied student training/employment permit for students aged 15+; non-national student must hold valid UAE residence visa, provide proof of student status and (for training) institution no-objection certificate; guardian consent applies to ages 15–17; medical fitness evidence and approved contract are required. Permit duration shown as three months. Student residence alone is not work authorisation; verify employer and applicable authority conditions.",
+      "note": "Official MoHRE student training/employment permit rechecked 2 Jan 2027. Employer-applied permit for eligible students aged 15+; non-national student must hold valid UAE residence visa, provide proof of student status and (for training) institution no-objection certificate; guardian consent applies to ages 15–17. Permit duration shown as three months. Student residence alone is not work authorisation; verify employer jurisdiction, permit category and current application conditions before work.",
       "verification_mode": "Official service reviewed; employer and permit-category confirmation required",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "USA",
@@ -425,25 +425,25 @@
       "country": "UAE / Dubai",
       "name": "UAE Government — Residence visa for studying in the UAE",
       "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae",
-      "note": "Official UAE Government page, updated 18 Feb 2026 and reviewed 12 Dec 2026. Student residence may be under sponsorship of a UAE-resident parent or the accredited university/college. The student must provide a study-duration certificate and meet general provisions. The page describes parent sponsorship conditions including male children up to age 25 and female children until marriage; verify the exact current rule and applicant facts before relying on it. Do not assume a parent residing in Sri Lanka qualifies as a UAE-resident sponsor.",
+      "note": "Official UAE Government student-residence overview rechecked 2 Jan 2027. It describes sponsorship by a UAE-resident parent or accredited university/college and a study-duration certificate. The page does not publish a universal student maintenance-funds amount. Verify current parent-sponsorship eligibility and the actual sponsor/host with the issuing authority; do not assume a Sri Lankan-resident parent qualifies as a UAE-resident sponsor.",
       "source_owner": "UAE Government",
       "jurisdiction": "Federal — United Arab Emirates",
       "category": "Student residence sponsor routes",
       "source_type": "Official government guidance",
       "verification_mode": "Manual review with relevant emirate authority",
-      "last_verified": "2026-12-12"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "UAE / Dubai",
       "name": "MoHRE — Part-time Work Permit",
       "url": "https://www.mohre.gov.ae/en/services/part-time-work-permit-2022",
-      "note": "Official MoHRE service reviewed 18 Dec 2026. Employer-applied part-time permit; employee must be 18+, hold a valid UAE residence visa, meet any profession licensing requirements, and employer must apply through MoHRE. Permit duration shown as one year. This is not a student-specific automatic work right; confirm MoHRE vs free-zone jurisdiction and any sponsor NOC/current conditions before work. Do not count expected wages as visa funds.",
+      "note": "Official MoHRE part-time work permit rechecked 2 Jan 2027. Employer-applied permit; employee generally must be 18+ and hold valid UAE residence; permit page lists one year. This is not an automatic student work entitlement. Confirm current-sponsor NOC requirements, employer jurisdiction (MoHRE/free zone), contract and approval in the live application before work. Do not count expected wages as visa funds.",
       "source_owner": "UAE Ministry of Human Resources and Emiratisation (MoHRE)",
       "jurisdiction": "Federal — United Arab Emirates",
       "category": "Part-time work permit — separate from student permit",
       "source_type": "Official government service",
       "verification_mode": "Official service reviewed; employer, sponsor and jurisdiction-specific requirements must be confirmed",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Ireland",
@@ -989,25 +989,25 @@
       "country": "UAE / Dubai",
       "name": "Federal ICP — Issuing residency permit to a student",
       "url": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64",
-      "note": "Official federal student-specific residence issuance page reviewed 18 Dec 2026. States student residence duration is determined by the study programme, passport validity at least 6 months, and 180 days' stay after completion of the study period. Also states residence issuance procedures should be completed within 60 days after entry. Do not conflate the 180-day post-study period with GDRFA Dubai's 60-day expiry/cancellation note; obtain written confirmation for the exact Dubai permit category and event.",
+      "note": "Official federal ICP student residence issuance service rechecked 2 Jan 2027. Passport must be valid at least six months; residence duration follows the study programme; the service states the student may remain for 180 days after completion of the study period. It also requires residence issuance procedures to be completed within 60 days after entry. This 60-day post-entry issuance deadline is not the same as a post-expiry grace period. The separate ICP cancellation service lists 180 days for students after completing studies and 60 days for permits issued with a guarantor/host; where these descriptions overlap, obtain written confirmation for the exact permit.",
       "source_owner": "Federal Authority for Identity, Citizenship, Customs and Port Security (ICP)",
       "jurisdiction": "Federal — United Arab Emirates",
       "category": "Student residence issuance and post-study stay",
       "source_type": "Official federal government service page",
       "verification_mode": "Official student-specific service page reviewed; reconcile with Dubai emirate authority for Dubai-sponsored cases",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "UAE / Dubai",
       "name": "Dubai Government — Student Residence Visa",
       "url": "https://www.dubai.ae/living/residency/student-residence-visa",
-      "note": "Official Dubai Government overview reviewed 18 Dec 2026. States a foreign student enrolled in an accredited UAE university, college, educational institution or research institute is granted residence with the educational institution as host and guarantor. Use alongside GDRFA's detailed service page and obtain provider confirmation for the exact course/campus.",
+      "note": "Official Dubai Government student-residence overview rechecked 2 Jan 2027; page last modified 3 Feb 2026. It states that an enrolled foreign student at an accredited UAE educational institution receives residence with the institution as host and guarantor. Use alongside the detailed GDRFA service and confirm the exact provider/campus and sponsor.",
       "source_owner": "Dubai Government",
       "jurisdiction": "Emirate — Dubai, United Arab Emirates",
       "category": "Student residence sponsorship",
       "source_type": "Official emirate government guidance",
       "verification_mode": "Official overview reviewed; confirm exact institution/course sponsor eligibility with GDRFA and provider",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "USA",
@@ -1020,6 +1020,18 @@
       "note": "Court opinion filed 16 Nov 2026. The District Court granted plaintiffs' summary-judgment motion and vacated in its entirety DHS final rule 91 FR 44976 under the Administrative Procedure Act. Therefore the July 2026 fixed-admission period, new extension-of-stay process and related OPT/academic mobility restrictions must not be applied while the judgment remains in effect. The longstanding duration-of-status framework remains in effect nationwide as at 18 Dec 2026. Government may separately appeal or seek a stay; verify current docket and any later court order before advising.",
       "verification_mode": "Official court judgment reviewed 18 Dec 2026; monitor appeal/stay and later agency action",
       "last_verified": "2026-12-18"
+    },
+    {
+      "country": "UAE / Dubai",
+      "name": "Federal ICP — Cancellation of residence permits (grace-period categories)",
+      "url": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e68",
+      "source_owner": "Federal Authority for Identity, Citizenship, Customs and Port Security (ICP)",
+      "jurisdiction": "Federal — United Arab Emirates",
+      "category": "Residence cancellation and grace periods",
+      "source_type": "Official federal immigration service",
+      "verification_mode": "Manual review of category wording and trigger events; individual permit confirmation required",
+      "last_verified": "2027-01-02",
+      "note": "Official ICP cancellation service rechecked 2 Jan 2027; page footer states last updated 2 Jan 2027. It lists 180 days after expiry/cancellation for students after completing studies, and separately 60 days for permits issued with a guarantor or host; other categories have 90 or 30 days. It also states AED 50/day overstay fine after the applicable grace period. Because an institution-sponsored student may appear to fit more than one description, do not infer precedence; get written confirmation from ICP/GDRFA for the exact permit category and trigger date."
     }
   ]
 }
