@@ -1,6 +1,6 @@
 {
   "reviewed_at": "2027-01-02",
-  "purpose": "Human review of official-source changes and substantive UAE student-residence rule recheck on 2 January 2027. Automated page-text differences are review prompts, not proof of immigration policy changes.",
+  "purpose": "Human review of official-source changes and substantive country-rule rechecks on 2 January 2027. Automated page-text differences are review prompts, not proof of immigration policy changes.",
   "items": [
     {
       "country": "Germany",
@@ -569,6 +569,31 @@
         "Dubai Government overview confirms institution-hosted student residence for students enrolled at accredited UAE institutions. No universal student maintenance-funds amount is published in the reviewed official service pages."
       ],
       "counsellor_action": "Do not promise 60 or 180 days or infer precedence. Before advising on completion, cancellation or expiry, obtain written ICP/GDRFA and sponsor confirmation for the exact permit category and trigger date; retain the response in the client file. Keep post-entry residence-issuance deadline separate from post-expiry grace period. Recheck live fee components, provider/campus approval and employer permit jurisdiction at application."
+    },
+    {
+      "country": "UK",
+      "source": "https://www.gov.uk/student-visa/money; https://www.gov.uk/graduate-visa; https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-graduate; https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026",
+      "result": "rechecked_2027_student_maintenance_graduate_route_and_HC791_effective_date",
+      "verified_facts": [
+        "GOV.UK student maintenance remains GBP 1,570/month London and GBP 1,203/month outside London, up to nine months, plus unpaid CAS tuition; funds normally held 28 consecutive days ending within 31 days before application.",
+        "Graduate route now gives 18 months for eligible applications made on or after 1 January 2027; eligible doctoral graduates receive three years. Applications made on or before 31 December 2026 had the previous two-year period.",
+        "HC 791 APP ST1 took effect 31 December 2026 and is now in force; it changes eligible Erasmus+ Student-route course/school scope. It is not a general expansion for all students.",
+        "Sri Lanka is not on the GOV.UK differential-evidence nationality list; applicants should normally prepare financial evidence unless a separate exemption applies."
+      ],
+      "counsellor_action": "Record actual Student and Graduate application dates. Use current 2027 figures and Appendix Graduate. Confirm CAS, sponsor/course level, evidence window and exact eVisa work condition. For Erasmus+ cases only, check APP ST1 nation, participating sponsor and qualification threshold. Do not promise employment or Graduate route eligibility."
+    },
+    {
+      "country": "Canada",
+      "source": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html; https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html; https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html; https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html",
+      "result": "rechecked_2027_study_permit_cap_financial_threshold_off_campus_work_and_PGWP_conditions",
+      "verified_facts": [
+        "IRCC's 1 December 2026 notice expects up to 403,000 study permits in 2027 (150,000 new arrivals, 253,000 extensions) and permits up to 309,670 PAL/TAL-required applications to be accepted for processing.",
+        "2027 PAL/TAL exemptions continue for master's and doctoral students at public DLIs, K–12 students, specified priority/vulnerable groups and existing permit holders extending at the same DLI and level; Quebec CAQ and other requirements remain separate.",
+        "Outside Quebec, living funds for applications on or after 1 September 2026 remain CAD 23,448 for one applicant, excluding tuition and transportation; higher amounts apply by family size.",
+        "Eligible students may work up to 24 hours/week during regular academic sessions and unlimited hours during qualifying scheduled breaks, only after studies begin and while meeting all permit, programme, DLI and SIN conditions.",
+        "PGWP remains programme-specific; bachelor's, master's and doctoral graduates are exempt from field-of-study requirement, while some non-degree graduates must meet current CIP code and language requirements. DLI status alone does not guarantee PGWP."
+      ],
+      "counsellor_action": "Use the 2027 IRCC allocation notice, not the historical 2026 table. Check the province's current allocation, DLI/campus and exact programme before taking fees. Confirm PAL/TAL or Quebec CAQ requirement and exemptions for the actual applicant. Calculate funds by family size and application date; do not count anticipated Canadian earnings. Verify PGWP eligibility against the exact credential, CIP code, language test and study permit application date."
     }
   ]
 }
