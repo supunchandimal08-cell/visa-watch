@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-18",
-  "purpose": "Human review of official-source changes and substantive rule rechecks on 18 December 2026. Automated page-text differences are review prompts, not proof of immigration policy changes.",
+  "reviewed_at": "2027-01-02",
+  "purpose": "Human review of official-source changes and substantive UAE student-residence rule recheck on 2 January 2027. Automated page-text differences are review prompts, not proof of immigration policy changes.",
   "items": [
     {
       "country": "Germany",
@@ -556,6 +556,19 @@
         "The portal states the education-in-russia.com quota portal has been shut down and directs applicants to official Rossotrudnichestvo channels for application-opening information."
       ],
       "counsellor_action": "Use the 2026 portal figures only for preliminary budgeting, not as visa-funds proof. Verify city, accommodation, tuition, university accreditation and current Colombo consular checklist for each applicant."
+    },
+    {
+      "country": "UAE / Dubai",
+      "source": "https://gdrfad.gov.ae/en/services/f52024e0-b812-11ed-5210-4cd98f768936; https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64; https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e66; https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e68; https://www.dubai.ae/living/residency/student-residence-visa",
+      "result": "rechecked_official_UAE_student_residence_pages_and_added_ICP_cancellation_category_detail_on_2_January_2027",
+      "verified_facts": [
+        "ICP cancellation service page, footer last updated 2 January 2027, lists 180 days after expiry/cancellation for students after completing studies and separately 60 days for residence permits issued with a guarantor or host; 90 and 30 day categories also appear.",
+        "ICP student residence issuance page states study-programme-based residence duration, passport validity of at least six months, 180 days after completion of study period and a separate 60-day deadline after entry to complete residence issuance.",
+        "GDRFA Dubai student residence service lists institution as host/guarantor, documents and itemised service fees, and states 60 days after expiry/cancellation for the Dubai service described.",
+        "The public sources do not explain precedence where an institution-sponsored student may appear to fit both the student-after-completion and guarantor/host descriptions. The 60-day post-entry issuance deadline is not the same as an expiry grace period.",
+        "Dubai Government overview confirms institution-hosted student residence for students enrolled at accredited UAE institutions. No universal student maintenance-funds amount is published in the reviewed official service pages."
+      ],
+      "counsellor_action": "Do not promise 60 or 180 days or infer precedence. Before advising on completion, cancellation or expiry, obtain written ICP/GDRFA and sponsor confirmation for the exact permit category and trigger date; retain the response in the client file. Keep post-entry residence-issuance deadline separate from post-expiry grace period. Recheck live fee components, provider/campus approval and employer permit jurisdiction at application."
     }
   ]
 }
