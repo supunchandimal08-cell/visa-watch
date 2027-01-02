@@ -618,6 +618,41 @@
         "PSWV durations depend on NZQCF qualification and full-time study time. Master's/doctoral generally need at least 30 weeks full-time study; funds NZD 5,000; deadlines 3, 6 or 12 months after student visa expiry depending on pathway. Indian PhD graduates may qualify for up to 4 years."
       ],
       "counsellor_action": "Check exact offer, provider Code signatory, qualification/NZQCF level, full-time duration, English-language work-rights criteria, source of funds and eVisa. Check PSWV qualification match, weeks of NZ study and exact deadline before describing a post-study pathway. Do not promise jobs or treat work as funding."
+    },
+    {
+      "country": "Malta",
+      "source": "https://identita.gov.mt/frequently-asked-questions/expatriates/non-eu-non-employment/study/; https://identita.gov.mt/frequently-asked-questions/expatriates/non-eu-non-employment/general-queries/; https://identita.gov.mt/central-visa-unit-student-visa-employment/; https://identita.gov.mt/wp-content/uploads/2025/09/FORM-N.01.pdf",
+      "result": "rechecked_2027_study_residence_funds_work_conflict_and_post_study",
+      "verified_facts": [
+        "Standard study residence route generally requires full-time MQF Level 5+ course at MFHEA-licensed institution with MQRIC-recognised award.",
+        "Residence permit funds: three months statements/transfer receipts, 60% of national equivalised income threshold by household size, pro-rated; exact amount not pre-confirmed. Separate D-visa checklist uses 75% national minimum wage per study month.",
+        "Current Identità CVU page says eligible MQF5+ full-time students may work up to 20h/week from first year after residence permit and Jobsplus licence; other courses >90 days after first three months under conditions. Form N.01 v2.2 still says 15h/week; discrepancy unresolved.",
+        "Identità FAQ describes one-time up to 9-month post-study job-search residence for eligible MQF5+ graduates, applied for before student permit expires; not automatic work permission."
+      ],
+      "counsellor_action": "Check exact course MQF level, MFHEA licence, MQRIC recognition, Type D trigger and live VFS instructions. Calculate 60% household equivalised threshold individually and keep D-visa financial test separate. Obtain written Identità/Jobsplus work-hour confirmation and follow actual permit/licence. Do not promise work or post-study job."
+    },
+    {
+      "country": "Finland",
+      "source": "https://migri.fi/en/residence-permit-for-studies; https://migri.fi/en/income-requirement-for-students; https://migri.fi/en/information-for-students; https://migri.fi/en/insurance",
+      "result": "rechecked_2027_student_permit_funds_fees_insurance_and_work",
+      "verified_facts": [
+        "Migri first-year living funds EUR 9,600 (EUR 800/month), shorter course EUR 800/month; unpaid tuition additional. Six months bank statements; money normally in applicant's own account.",
+        "Current adult first-permit fee shown on Migri study page: EUR 670 online / EUR 900 paper; minors EUR 500 / EUR 620.",
+        "Private insurance deductible max EUR 300; under 2-year studies EUR 120,000 medical expense cover; 2 years or more EUR 40,000 pharmaceutical expense cover.",
+        "Paid work average max 30h/week or 1,560h/year; degree-integrated internship/diploma work outside cap only when agreed in advance and earns credits."
+      ],
+      "counsellor_action": "Use current Enter Finland fee at payment, verify course/qualification and applicant-owned accessible funds, separate tuition, review six-month source trail and exact insurance wording. Explain 30-hour annual average; do not count future work toward first permit."
+    },
+    {
+      "country": "Ireland",
+      "source": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-fee-paying-private-primary-or-secondary-school/information-on-student-finances/; https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/planning-to-study-in-ireland/; https://www.irishimmigration.ie/registering-your-immigration-permission/information-on-registering/immigration-permission-stamps/; https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/",
+      "result": "rechecked_2027_student_funds_stamp2_and_stamp1g",
+      "verified_facts": [
+        "Visa-required academic students staying over 8 months need immediate access to EUR 10,000 for one academic year plus tuition and ready access to EUR 10,000 for each subsequent year; under 8 months EUR 833/month or EUR 6,665 maximum. Six months bank statements; no credit card evidence.",
+        "Stamp 2 work is 20h/week term and 40h/week only June-September and 15 Dec-15 Jan.",
+        "Eligible NFQ Level 8 graduates may get up to 12 months Stamp 1G; Level 9+ up to 24 months total, 12 months initially and further 12 subject to renewal/job-search evidence. Current Stamp 2 and application within six months of award notification required."
+      ],
+      "counsellor_action": "Check exact course against current ILEP and TrustEd lists, current Stamp conditions and AVATS/NDVO instructions. Do not count casual earnings as initial funds. Verify NFQ level, Irish awarding body, current Stamp 2, award notification date and overall residence limit before advising Stamp 1G."
     }
   ]
 }
