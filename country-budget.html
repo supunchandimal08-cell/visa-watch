@@ -139,7 +139,7 @@ function calc(){
  const evidenceComplete=evidenceFields.every(id=>el(id).value.trim()!=="");
  const ruleDateInFuture=!!el("visaRuleDate").value&&el("visaRuleDate").value>new Date().toISOString().slice(0,10);
  if(sourceValue&&!sourceIsHttps){el("visaRequiredOut").textContent="Not verified";el("visaEligibleOut").textContent="Not verified";el("visaGapOut").textContent="Invalid source URL";el("visaGapOut").className="big red";el("visaCheckOut").textContent="Use a complete HTTPS URL for the official immigration authority or relevant government source.";}
- if(ruleDateInFuture){el("visaRequiredOut").textContent="Not verified";el("visaEligibleOut").textContent="Not verified";el("visaGapOut").textContent="Future check date";el("visaGapOut").className="big red";el("visaCheckOut").textContent="The official rule-check date cannot be in the future. Enter the actual date you checked the source.";}else if(evidenceComplete&&sourceIsHttps){
+ else if(ruleDateInFuture){el("visaRequiredOut").textContent="Not verified";el("visaEligibleOut").textContent="Not verified";el("visaGapOut").textContent="Future check date";el("visaGapOut").className="big red";el("visaCheckOut").textContent="The official rule-check date cannot be in the future. Enter the actual date you checked the source.";}else if(evidenceComplete&&sourceIsHttps){
   const requiredFunds=n("visaRequired"),eligibleFunds=n("visaEligible"),shortfall=Math.max(0,requiredFunds-eligibleFunds);
   el("visaRequiredOut").textContent=cur+" "+fmt(requiredFunds);
   el("visaEligibleOut").textContent=cur+" "+fmt(eligibleFunds);
