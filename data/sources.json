@@ -29,13 +29,13 @@
       "country": "Australia",
       "name": "Department of Home Affairs — Student visa subclass 500",
       "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
-      "note": "Official Home Affairs subclass 500 page rechecked 14 Dec 2026. Verify current CoE, CRICOS provider/course/campus, OSHC or exemption, Genuine Student requirement and applicant-specific Document Checklist Tool. Published 12-month living costs: AUD 29,710 student, AUD 10,394 partner, AUD 4,449 dependent child; school-age dependant schooling costs currently AUD 13,502/year. Add travel and first 12 months tuition/pro-rata. Parent/partner annual-income alternative currently AUD 87,856 without accompanying family or AUD 102,500 with family; confirm acceptable official government income evidence. Main applicant base VAC starts AUD 2,500. Separate AUD 1,500 onshore charge from 28 Nov 2026 applies only to certain onshore applications and has exemptions; do not apply to offshore applicants. General work cap 48 hours per fortnight while course in session; check research/doctoral and mandatory placement exceptions, visa grant and VEVO. Home Affairs may request evidence even if checklist does not require upload. Fees and thresholds must be rechecked on lodgement date. Detection is not legal interpretation. Rechecked 18 Dec 2026: Study Australia/Home Affairs confirms 48 hours per fortnight in session, no work before course starts unless other visa permits, and unlimited hours during scheduled breaks; check VEVO and current application/family rules effective 2 Oct 2026.",
+      "note": "Official Home Affairs subclass 500 page rechecked 2 Jan 2027. Published 12-month living costs remain AUD 29,710 student, AUD 10,394 partner, AUD 4,449 dependent child; school-age dependent schooling costs AUD 13,502/year. Add first 12 months tuition and travel. Alternative parent/partner annual income threshold AUD 87,856 without accompanying family or AUD 102,500 with family, evidenced by official government income documents, not bank statements/employer letters. Work generally max 48 hours/fortnight in session; unlimited in scheduled breaks; research Masters/PhD exception only after course starts. Check current Document Checklist Tool, Genuine Student, CoE, OSHC, onshore application/family restrictions and current VAC on lodgement. Do not count anticipated earnings as funds.",
       "source_owner": "Australian Department of Home Affairs",
       "jurisdiction": "Federal — Australia",
       "category": "Student visa subclass 500 — eligibility and evidence",
       "source_type": "Official government guidance",
       "verification_mode": "Official page reviewed; manual case-specific checklist, charge and visa-condition review required",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "New Zealand",
@@ -47,7 +47,7 @@
       "category": "Fee Paying Student Visa — eligibility",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Official INZ page reviewed; verify exact eVisa conditions, sponsor eligibility and application-date rules",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "USA",
@@ -89,13 +89,13 @@
       "country": "Australia",
       "name": "Department of Home Affairs — Student visa work condition 8105",
       "url": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?cno=8105",
-      "note": "Official condition 8105 page rechecked 14 Dec 2026. General limit: no more than 48 hours per fortnight while course is in session; generally cannot work before course starts. Unlimited work may apply during scheduled breaks. A student in a master's by research or doctoral degree may work over the cap only after the course has started. Mandatory work placement is excluded only when it is a compulsory component specified in the CRICOS course registration, and only for the registered required period. Check individual grant notice and VEVO; family-member work rights differ. Detection is not legal interpretation. Rechecked 18 Dec 2026 against Home Affairs Student visa and Study Australia pages; 48 hours per fortnight in session, research/doctoral exception only after course starts, and scheduled breaks generally unlimited. Verify visa grant and VEVO.",
+      "note": "Home Affairs condition 8105 rechecked 2 Jan 2027. Cannot work before course starts unless a prior visa permitted work. Max 48 hours per fortnight while course is in session; fortnight starts Monday. Unlimited hours during scheduled course breaks. Over-cap permitted only for registered mandatory placement within its specified requirement or after a Masters by Research/doctoral course has commenced. Check grant notice and VEVO; multiple jobs count together.",
       "source_owner": "Australian Department of Home Affairs",
       "jurisdiction": "Federal — Australia",
       "category": "Student visa condition 8105 — work limitation",
       "source_type": "Official government visa-condition guidance",
       "verification_mode": "Availability-only automated check; verify current law and individual VEVO/grant conditions",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Canada",
@@ -125,13 +125,13 @@
       "country": "New Zealand",
       "name": "Immigration New Zealand — Working on a student visa",
       "url": "https://www.immigration.govt.nz/study/once-you-have-a-student-visa/working-on-a-student-visa/",
-      "note": "Official INZ work-rights page rechecked 18 Dec 2026. Eligible students may work up to 25 hours/week during study and full-time during qualifying scheduled breaks/Christmas-New Year only if eVisa allows. Tertiary eligibility depends on full-time course level/duration; English students have 14/24-week conditions; 16–17 year olds need written permission. From 27 Oct 2026 new Master's-by-research visa applications have 25-hour cap; PhD students retain no-hour-limit exception while continuing full-time study. No self-employment. Check eVisa.",
+      "note": "Official INZ work-rights page rechecked 2 Jan 2027. Eligible student visas may allow up to 25 hours/week during study and full-time work during qualifying scheduled breaks; check eVisa. Tertiary eligibility depends on full-time programme and NZQCF level/duration; English students have 14/24 teaching-week and provider/test conditions; Year 12/13 students aged 16+ need school and parent/guardian written permission. PhD students retain no-hour-limit exception while studying full-time; new master's-by-research visas applied for on/after 27 Oct 2026 have 25-hour cap. Students cannot be self-employed.",
       "source_owner": "Immigration New Zealand (INZ)",
       "jurisdiction": "National — New Zealand",
       "category": "Student visa work rights",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; verify exact eVisa conditions, eligible course and commencement date",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Germany",
@@ -370,8 +370,8 @@
       "category": "Student visa financial evidence",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; manually verify amount, evidence, sponsor eligibility and application-date rules",
-      "last_verified": "2026-12-18",
-      "note": "Official INZ fund page rechecked 18 Dec 2026. Living funds NZD 20,000/year or NZD 1,667/month tertiary/English/non-compulsory; NZD 17,000/year or NZD 1,417/month school Years 1–13. Prepaid accommodation may be deducted; tuition and outward travel are additional. Funds must be genuinely accessible and verifiable. Primary evidence includes 3 months bank transactions, 3-month term deposit, scholarship, qualifying loan or withdrawable provident funds. Deposits over NZD 2,000 may trigger source checks. FTS available to eligible citizens including Sri Lanka; it does not guarantee visa approval."
+      "last_verified": "2027-01-02",
+      "note": "Official INZ student funds page rechecked 2 Jan 2027. Tertiary/English/non-compulsory study requires NZD 20,000/year or NZD 1,667/month if under 1 year; school Years 1–13 requires NZD 17,000/year or NZD 1,417/month. Prepaid accommodation may be deducted if accepted; outward travel funds/ticket and tuition are additional. Funds must be genuinely accessible and source verifiable. Primary evidence includes 3 months bank history or 3-month term deposit, scholarship, qualifying loan or withdrawable provident fund. Large deposits over NZD 2,000 may trigger source checks. FTS includes Sri Lanka but does not guarantee approval."
     },
     {
       "country": "Australia",
@@ -383,7 +383,7 @@
       "category": "Student visa subclass 500 — onshore application charge",
       "source_type": "Official legislative instrument",
       "verification_mode": "Manual legal review required; automated monitoring does not interpret legislation",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "USA",
@@ -670,8 +670,8 @@
       "category": "Genuine Student criterion",
       "source_type": "Official government guidance",
       "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-18",
-      "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation. Manual recheck date updated to 18 Dec 2026; verify live applicant-specific rules and current instrument before advice."
+      "last_verified": "2027-01-02",
+      "note": "Official Home Affairs subclass 500 page rechecked 2 Jan 2027. Published 12-month living costs remain AUD 29,710 student, AUD 10,394 partner, AUD 4,449 dependent child; school-age dependent schooling costs AUD 13,502/year. Add first 12 months tuition and travel. Alternative parent/partner annual income threshold AUD 87,856 without accompanying family or AUD 102,500 with family, evidenced by official government income documents, not bank statements/employer letters. Work generally max 48 hours/fortnight in session; unlimited in scheduled breaks; research Masters/PhD exception only after course starts. Check current Document Checklist Tool, Genuine Student, CoE, OSHC, onshore application/family restrictions and current VAC on lodgement. Do not count anticipated earnings as funds."
     },
     {
       "country": "Australia",
@@ -682,7 +682,7 @@
       "category": "Applicant-specific financial and English evidence",
       "source_type": "Official government guidance",
       "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-18",
+      "last_verified": "2027-01-02",
       "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation. Manual recheck date updated to 18 Dec 2026; verify live applicant-specific rules and current instrument before advice."
     },
     {
@@ -694,7 +694,7 @@
       "category": "Provider and course registration",
       "source_type": "Official government guidance",
       "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-18",
+      "last_verified": "2027-01-02",
       "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation. Manual recheck date updated to 18 Dec 2026; verify live applicant-specific rules and current instrument before advice."
     },
     {
@@ -706,7 +706,7 @@
       "category": "Application location and family-member rule changes",
       "source_type": "Official government guidance",
       "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-18",
+      "last_verified": "2027-01-02",
       "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation. Manual recheck date updated to 18 Dec 2026; verify live applicant-specific rules and current instrument before advice."
     },
     {
@@ -718,7 +718,7 @@
       "category": "Current Visa Application Charge and fee estimator",
       "source_type": "Official government guidance",
       "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-18",
+      "last_verified": "2027-01-02",
       "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation. Manual recheck date updated to 18 Dec 2026; verify live applicant-specific rules and current instrument before advice."
     },
     {
@@ -730,8 +730,8 @@
       "category": "Post-study work pathway",
       "source_type": "Official government guidance",
       "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-18",
-      "note": "Official Home Affairs Post-Higher Education Work stream rechecked 18 Dec 2026. Usually 2 years for Bachelor and coursework/extended Masters; 3 years for research Masters and doctoral degrees. General age limit 35 with specified under-50 exceptions; applicant must generally be in Australia, have held Student visa within 6 months, completed eligible course within 6 months, meet Australian study requirement, English, health insurance and AFP evidence. From 13 Nov 2026, family inclusion is restricted; from 28 Nov 2026 a new onshore charge may apply. Current published starting fee AUD 5,750 before any applicable onshore charge. Check live eligibility, exemptions, fees and individual case; no job or PR guarantee."
+      "last_verified": "2027-01-02",
+      "note": "Official Home Affairs 485 Post-Higher Education Work stream rechecked 2 Jan 2027. Stay: Bachelor 2 years; coursework/extended Masters 2 years; research Masters and doctorate 3 years. General age limit 35 or under, with specified under-50 exceptions. Applicant generally must be in Australia, have held Student visa within last 6 months, recent eligible CRICOS degree, health insurance, AFP check and required English. From 13 Nov 2026 family inclusion restricted; from 28 Nov 2026 onshore application charge applies unless exempt. Base fee from AUD 5,750 before any applicable onshore charge. Check exact current eligibility and exceptions; no job or PR guarantee."
     },
     {
       "country": "Australia",
@@ -742,7 +742,7 @@
       "category": "Official practical student visa guidance",
       "source_type": "Official government guidance",
       "verification_mode": "Official source checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-18",
+      "last_verified": "2027-01-02",
       "note": "Official Australian Government source checked 14 Dec 2026. Confirm exact current legislation, application date, course/provider, applicant category and individual circumstances. No visa, work, processing-time or post-study outcome is guaranteed. Detection is not legal interpretation. Manual recheck date updated to 18 Dec 2026; verify live applicant-specific rules and current instrument before advice."
     },
     {
@@ -754,7 +754,7 @@
       "category": "Student visa rule changes",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Official INZ page checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-18",
+      "last_verified": "2027-01-02",
       "note": "Official INZ notice rechecked 18 Dec 2026. Changes effective 27 Oct 2026: new master's-by-research student visa applications lose unlimited in-study work rights and generally have 25-hour weekly cap; English ability expressly considered; broader suspension grounds for provider non-compliance; relevant course-end visa expiry extended from 1 month to 2 months. 31 March expiry date unchanged. Apply transition rules and actual eVisa conditions."
     },
     {
@@ -766,8 +766,8 @@
       "category": "Post-study work pathway",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Official INZ page checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-18",
-      "note": "Official INZ PSWV page rechecked 18 Dec 2026. Eligible Master's/doctoral degrees with at least 30 weeks full-time NZ study generally up to 3 years; Indian citizen with NZ PhD and at least 30 weeks may qualify up to 4 years from 16 Nov 2026. Other durations depend on NZQCF credential and exact study time. Funds NZD 5,000. Application deadlines usually 3 months after student visa expiry, 6 months for doctoral, and 12 months for specified consecutive qualification pathway. Check exact eligible course, completion, health/character, previous PSWV and current deadline."
+      "last_verified": "2027-01-02",
+      "note": "Official INZ Post-Study Work Visa page rechecked 2 Jan 2027. Up to 3 years for eligible qualifications; Indian PhD graduates with 30 weeks full-time NZ study may qualify up to 4 years. Master's/doctoral normally require at least 30 weeks full-time NZ study. Other durations depend on exact NZQCF credential; eligible Level 7 Graduate Diploma with bachelor's degree may receive up to study duration, maximum 1 year. Funds NZD 5,000. Apply within 3, 6 or 12 months after student visa expiry depending on pathway. Bachelor's+ graduates may work in any job; lower-level qualification holders are restricted to visa-specified related work. Only one PSWV. Check qualification, provider/course match and deadline."
     },
     {
       "country": "New Zealand",
@@ -778,7 +778,7 @@
       "category": "Post-study rule change",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Official INZ page checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-18",
+      "last_verified": "2027-01-02",
       "note": "Official INZ announcement rechecked 18 Dec 2026. From 16 Nov 2026 specified Level 7 Graduate Diploma graduates with a bachelor's degree may qualify for PSWV after full-duration full-time NZ study without cross-credit/RPL; Indian citizens completing NZ PhDs with at least 30 weeks may receive up to 4 years. Check exact qualification, transition criteria and live visa page."
     },
     {
@@ -790,7 +790,7 @@
       "category": "Graduate work pathway",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Official INZ page checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-18",
+      "last_verified": "2027-01-02",
       "note": "Official INZ Short-Term Graduate Work Visa page rechecked 18 Dec 2026. Up to 6 months for eligible NZQCF Level 5–7 non-degree qualification studied full-time at least 24 weeks in NZ, excluding English/foundation/bridging/micro-credentials and PSWV-eligible awards. Student visa for that qualification must have been held within 3 months before applying; apply no more than 3 months after student visa expiry; funds NZD 5,000; no previous PSWV or Short-Term Graduate Work Visa. Work any job for any employer; cannot include partner/dependent children or support their work/student visas. Check current visa page and individual eligibility."
     },
     {
@@ -802,7 +802,7 @@
       "category": "Processing time statistics",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Official INZ page checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-18",
+      "last_verified": "2027-01-02",
       "note": "Weekly updated recent processing statistics by provider type. Current snapshot on 14 Dec 2026: universities average 2 weeks / 80% within 4.5 weeks; polytechnics 4 / 10.5; PTEs 3 / 7; schools 1 / 2.5. Not an individual guarantee; INZ recommends applying 3 months ahead, especially South Asia. No visa, employment or processing-time guarantee; automated detection is not legal interpretation. Fee Paying Student Visa summary page currently displays 80% within 5 weeks overall; provider-type breakdown is updated weekly and may differ. Apply at least 3 months before travel. Rechecked 18 Dec 2026; verify exact current INZ instructions, passport-specific fees and applicant-specific conditions before advice."
     },
     {
@@ -814,7 +814,7 @@
       "category": "Visa fees and levies",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Official INZ page checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-18",
+      "last_verified": "2027-01-02",
       "note": "Official fee and levy guidance; costs vary by citizenship and application location. Use the live Fees, decision times and where to apply tool on application date; fee not refunded if declined. No visa, employment or processing-time guarantee; automated detection is not legal interpretation. Rechecked 18 Dec 2026; verify exact current INZ instructions, passport-specific fees and applicant-specific conditions before advice."
     },
     {
@@ -826,7 +826,7 @@
       "category": "Sri Lanka application process",
       "source_type": "Official government immigration guidance",
       "verification_mode": "Official INZ page checked 14 Dec 2026; manual applicant-specific review required",
-      "last_verified": "2026-12-18",
+      "last_verified": "2027-01-02",
       "note": "Official VAC directory for Colombo and appointment requirements for services requiring VAC attendance. Visa decisions remain with INZ; only attend or submit passport when instructed. No visa, employment or processing-time guarantee; automated detection is not legal interpretation. Rechecked 18 Dec 2026; verify exact current INZ instructions, passport-specific fees and applicant-specific conditions before advice."
     },
     {
@@ -982,7 +982,7 @@
       "category": "Post-study work pathway — vocational qualification",
       "source_type": "Official government visa guidance",
       "verification_mode": "Official page rechecked 18 Dec 2026; exact occupation and qualification eligibility requires manual review",
-      "last_verified": "2026-12-18",
+      "last_verified": "2027-01-02",
       "note": "For eligible associate degree, diploma or trade qualification graduates whose qualification is relevant to an occupation on the applicable skilled occupation list and who meet the Australian study and other requirements. Usual stay up to 18 months; age limit generally 35 or under subject to exceptions. Do not imply all vocational awards qualify. Check current list, course, study, timing, English, health and application requirements."
     },
     {
