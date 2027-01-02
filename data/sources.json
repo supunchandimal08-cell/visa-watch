@@ -101,25 +101,25 @@
       "country": "Canada",
       "name": "IRCC — Work off campus as an international student",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html",
-      "note": "Official IRCC work-off-campus guidance rechecked 18 Dec 2026. Eligible students may work up to 24 hours/week during regular academic sessions and unlimited hours during scheduled breaks. Verify full-time DLI enrolment (with limited final-semester exception), qualifying programme of at least six months leading to degree/diploma/certificate, studies started, valid study permit work condition and SIN. ESL/FSL-only, general-interest, prerequisite-only, authorised leave and not-currently-studying school-transfer situations are not covered by this authorisation. Check exact permit conditions; no job guarantee. Detection is not legal interpretation.",
+      "note": "Official IRCC off-campus work guidance rechecked 2 Jan 2027. Eligible students may work up to 24 hours/week during regular academic sessions and unlimited hours during qualifying scheduled breaks; cannot begin before studies start. Must meet DLI, full-time/programme duration, valid permit work-condition and SIN requirements; ESL/FSL-only, general-interest and prerequisite-only study do not qualify. A scheduled break is school-defined; statutory holiday alone is not enough. Verify current permit wording and eligibility; no job guarantee.",
       "source_owner": "Immigration, Refugees and Citizenship Canada (IRCC)",
       "jurisdiction": "Federal — Canada",
       "category": "Study permit work rights",
       "source_type": "Official government guidance",
       "verification_mode": "Availability-only automated check; verify current permit conditions and term/scheduled-break status",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Canada",
       "name": "IRCC — Proof of financial support for study permit",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
-      "note": "Official IRCC financial-support page rechecked 18 Dec 2026. For applications on or after 1 Sep 2026, annual living funds outside Quebec are CAD 23,448 for one applicant; CAD 29,192 for two; CAD 35,888 for three; CAD 43,572 for four; CAD 49,419 for five; CAD 55,736 for six; CAD 62,054 for seven; +CAD 6,318 per additional person. Excludes tuition and transportation. Applicant must show first-year funds and plan for full programme if longer than one year; funds must be available without relying on Canadian work. Quebec uses separate provincial requirements. Verify family size, application date, source/access and local instructions. Detection is not legal interpretation.",
+      "note": "Official IRCC financial-support page rechecked 2 Jan 2027. For applications on or after 1 Sep 2026, outside Quebec, annual living funds are CAD 23,448 for one applicant; CAD 29,192 for two; CAD 35,888 for three; CAD 43,572 for four; CAD 49,419 for five; CAD 55,736 for six; CAD 62,054 for seven; plus CAD 6,318 per additional person. Excludes tuition and transportation. Applicant must show first-year funds and credible plan for full programme; funds must be available without relying on work in Canada. Quebec uses separate provincial requirements. Verify family size, application date, source/access and current IRCC local instructions.",
       "source_owner": "Immigration, Refugees and Citizenship Canada (IRCC)",
       "jurisdiction": "Federal — Canada",
       "category": "Study permit financial evidence",
       "source_type": "Official government guidance",
       "verification_mode": "Official page reviewed; manually recheck application-date, family-size and Quebec rules",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "New Zealand",
@@ -549,9 +549,9 @@
       "jurisdiction": "National — United Kingdom",
       "category": "Student visa financial requirement",
       "source_type": "Official government guidance",
-      "note": "Rechecked 18 Dec 2026. GOV.UK current maintenance amounts: GBP 1,570/month London or GBP 1,203/month outside London, up to 9 months, plus unpaid course fees shown on CAS. Normally hold funds for 28 consecutive days ending within 31 days before application. Transitional HC 584 rules: older amounts apply to applications before 30 Nov 2026; new amounts apply from 30 Nov 2026. Verify exemptions, CAS paid fees, accommodation offset and dependant eligibility; do not count anticipated work income.",
+      "note": "Official GOV.UK money page rechecked 2 Jan 2027. Current published maintenance is GBP 1,570/month in London or GBP 1,203/month outside London, up to 9 months, plus unpaid course fees on CAS; funds normally held 28 consecutive days ending within 31 days before application. Sri Lanka is not listed in differential-evidence countries. Check exemptions, accommodation offset, dependant eligibility and application-date rules before use. No anticipated part-time earnings count as funds.",
       "verification_mode": "Official page reviewed; verify current amount, exemptions and 28-day evidence rule at application",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "USA",
@@ -607,11 +607,11 @@
       "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026",
       "source_owner": "UK Home Office / UK Visas and Immigration",
       "jurisdiction": "National — United Kingdom",
-      "category": "Statement of Changes — future Student route amendment",
+      "category": "Statement of Changes — Student route Erasmus+ amendment and other immigration changes",
       "source_type": "Official Statement of Changes to Immigration Rules",
       "verification_mode": "Manual review; distinguish published amendments from effective dates",
-      "last_verified": "2026-12-14",
-      "note": "Official GOV.UK publication for HC 791, published 10 Dec 2026 and updated 15 Dec 2026. The checker previously used an incorrect URL slug and received HTTP 404; this corrected URL was verified against the official GOV.UK publication listing on 16 Dec 2026. APP ST1 is scheduled to take effect on 31 Dec 2026 and changes Erasmus+ Student-route age/school scope; do not apply before commencement. APP V1 took effect 10 Dec 2026 but belongs to Appendix V: Visitor, not Appendix Student. Review the accessible rule text and effective dates before client advice. Detection is not legal interpretation."
+      "last_verified": "2027-01-02",
+      "note": "Official HC 791 publication rechecked 2 Jan 2027. APP ST1 took effect 31 Dec 2026 and is now in force; it expands eligible Erasmus+ Student-route course/school scope in England, Wales and Northern Ireland (with Scotland's separate SCQF threshold). Apply only to qualifying Erasmus+ participants at a participating sponsor and verify the relevant nation and qualification level. APP V1 is a Visitor-route change, not a Student-route change. Do not describe ST1 as a general student-visa eligibility expansion."
     },
     {
       "country": "Canada",
@@ -627,15 +627,15 @@
     },
     {
       "country": "Canada",
-      "name": "IRCC 2026 provincial and territorial allocations / PAL-TAL exemptions",
+      "name": "IRCC 2026 provincial and territorial allocations / PAL-TAL exemptions (historical reference)",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2026-provincial-territorial-allocations-under-international-student-cap.html",
       "source_owner": "Immigration, Refugees and Citizenship Canada (IRCC)",
       "jurisdiction": "Federal — Canada",
       "category": "Study permit — PAL/TAL exemptions",
       "source_type": "Official government guidance",
       "verification_mode": "Official page rechecked 14 Dec 2026; case-specific/manual rule review required",
-      "last_verified": "2026-12-16",
-      "note": "Official IRCC source rechecked 14 Dec 2026. Check exact applicant circumstances, programme, institution, application date and current permit conditions. This source is not a guarantee of study permit approval, work eligibility or PGWP. Detection is not legal interpretation."
+      "last_verified": "2027-01-02",
+      "note": "Historical 2026 allocation notice retained for application-date transition checks only. For applications and processing in 2027, use IRCC's separate 2027 provincial and territorial allocation notice. Do not use the 2026 province allocations to assess 2027 PAL/TAL availability."
     },
     {
       "country": "Canada",
@@ -658,8 +658,8 @@
       "category": "Post-graduation work permit eligibility",
       "source_type": "Official government guidance",
       "verification_mode": "Official page rechecked 14 Dec 2026; case-specific/manual rule review required",
-      "last_verified": "2026-12-18",
-      "note": "Official IRCC source rechecked 14 Dec 2026. Check exact applicant circumstances, programme, institution, application date and current permit conditions. This source is not a guarantee of study permit approval, work eligibility or PGWP. Detection is not legal interpretation."
+      "last_verified": "2027-01-02",
+      "note": "Official IRCC PGWP eligibility page rechecked 2 Jan 2027. Check general, programme, physical-location, language and (where applicable) field-of-study requirements. Bachelor's, master's and doctoral graduates are exempt from field-of-study requirement; other non-degree programmes may need an eligible CIP code depending on study permit application date. DLI status alone does not establish programme eligibility. Verify exact credential, CIP code, application dates, language test, study mode and current live IRCC rules; no PGWP guarantee."
     },
     {
       "country": "Australia",
@@ -941,25 +941,25 @@
       "country": "UK",
       "name": "GOV.UK — Graduate visa overview",
       "url": "https://www.gov.uk/graduate-visa",
-      "note": "Official GOV.UK page rechecked 18 Dec 2026. Eligible applicants must apply from inside the UK before Student permission expires, after provider notification of successful course completion. Period: 2 years for applications made on/before 31 Dec 2026; 18 months for applications on/after 1 Jan 2027; 3 years for doctoral graduates. Cannot extend; may switch if eligible. Verify course, UK-study period, Student permission, provider notification and dependant eligibility. No job or settlement guarantee.",
+      "note": "Official GOV.UK Graduate visa overview rechecked 2 Jan 2027. Applications made on or before 31 Dec 2026: 2 years for eligible non-doctoral graduates; applications made on or after 1 Jan 2027: 18 months; doctoral graduates: 3 years. Must apply from inside UK before Student permission expires and after provider notifies Home Office of successful completion. Fee shown GBP 937; IHS usually GBP 1,035/year. Cannot extend; route is not settlement and no job guarantee. Verify live Appendix Graduate, qualification and UK-study requirements.",
       "source_owner": "UK Visas and Immigration (Home Office)",
       "jurisdiction": "National — United Kingdom",
       "category": "Graduate route application and duration",
       "source_type": "Official government immigration guidance / Immigration Rules",
       "verification_mode": "Manual review of current GOV.UK guidance and Appendix Graduate; confirm applicant's eligibility and application date",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "UK",
       "name": "GOV.UK Immigration Rules — Appendix Graduate",
       "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-graduate",
-      "note": "Appendix Graduate reviewed 18 Dec 2026; page updated 10 Dec 2026. Unsponsored in-country route for qualifying Student-route graduates. Requires successful completion and sponsor notification by application date, eligible qualification and minimum UK study period. Grant duration is 2 years for qualifying applications before 1 Jan 2027 and 18 months from that date; doctoral graduates receive 3 years. Work generally permitted including self-employment except professional sportsperson; no public funds; not a settlement route. Check dependants and current rules.",
+      "note": "Appendix Graduate rechecked 2 Jan 2027; official page updated 31 Dec 2026. Grant: 2 years for eligible applications made before 1 Jan 2027; 18 months for applications on/after 1 Jan 2027; 3 years for PhD/doctoral graduates. Unsponsored in-country route; no public funds; work generally permitted except professional sportsperson; not a settlement route. Check eligibility and dependants under current rule text.",
       "source_owner": "UK Visas and Immigration (Home Office)",
       "jurisdiction": "National — United Kingdom",
       "category": "Graduate route eligibility and conditions",
       "source_type": "Official government immigration guidance / Immigration Rules",
       "verification_mode": "Manual review of current GOV.UK guidance and Appendix Graduate; confirm applicant's eligibility and application date",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "country": "Canada",
@@ -1032,6 +1032,18 @@
       "verification_mode": "Manual review of category wording and trigger events; individual permit confirmation required",
       "last_verified": "2027-01-02",
       "note": "Official ICP cancellation service rechecked 2 Jan 2027; page footer states last updated 2 Jan 2027. It lists 180 days after expiry/cancellation for students after completing studies, and separately 60 days for permits issued with a guarantor or host; other categories have 90 or 30 days. It also states AED 50/day overstay fine after the applicable grace period. Because an institution-sponsored student may appear to fit more than one description, do not infer precedence; get written confirmation from ICP/GDRFA for the exact permit category and trigger date."
+    },
+    {
+      "country": "Canada",
+      "name": "IRCC — 2027 provincial and territorial allocations / PAL-TAL exemptions",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html",
+      "source_owner": "Immigration, Refugees and Citizenship Canada (IRCC)",
+      "jurisdiction": "Federal — Canada",
+      "category": "2027 study permit cap, PAL/TAL allocations and exemptions",
+      "source_type": "Official government notice",
+      "verification_mode": "Manual review of current-year cap, exemptions and province/territory allocations",
+      "last_verified": "2027-01-02",
+      "note": "Official IRCC notice published 1 Dec 2026, rechecked 2 Jan 2027. For 2027 IRCC expects up to 403,000 study permits (150,000 new arrivals and 253,000 permit extensions). It may accept up to 309,670 PAL/TAL-required study permit applications for processing. Public-DLI master's and doctoral students remain PAL/TAL-exempt, as do K–12 students, certain government priority/vulnerable groups and existing permit holders extending at same DLI and level. Province/territory allocation is not a guarantee of a seat at a DLI or permit approval; check provincial distribution and current institution programme availability. Quebec CAQ and other requirements remain separately applicable."
     }
   ]
 }
