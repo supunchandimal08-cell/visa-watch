@@ -594,6 +594,30 @@
         "PGWP remains programme-specific; bachelor's, master's and doctoral graduates are exempt from field-of-study requirement, while some non-degree graduates must meet current CIP code and language requirements. DLI status alone does not guarantee PGWP."
       ],
       "counsellor_action": "Use the 2027 IRCC allocation notice, not the historical 2026 table. Check the province's current allocation, DLI/campus and exact programme before taking fees. Confirm PAL/TAL or Quebec CAQ requirement and exemptions for the actual applicant. Calculate funds by family size and application date; do not count anticipated Canadian earnings. Verify PGWP eligibility against the exact credential, CIP code, language test and study permit application date."
+    },
+    {
+      "country": "Australia",
+      "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500; https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?cno=8105; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work",
+      "result": "rechecked_2027_subclass_500_funds_work_and_485_post_study_route",
+      "verified_facts": [
+        "Subclass 500 living funds remain AUD 29,710 for student, AUD 10,394 partner and AUD 4,449 dependent child; add first 12 months tuition, travel and school-age child costs as applicable.",
+        "Alternative annual income evidence remains AUD 87,856 without accompanying family or AUD 102,500 with family; Home Affairs requires official government income documents, not ordinary bank statements/employer letters.",
+        "Condition 8105 generally limits work to 48 hours per fortnight while course in session; work cannot start before course commencement; research Masters/PhD exception applies only after course starts; scheduled breaks generally unrestricted.",
+        "485 Post-Higher Education Work stay: Bachelor and coursework/extended Masters 2 years; research Masters and doctorate 3 years; general age limit 35 with specified exceptions. Family rules changed 13 Nov 2026; onshore application charge applies from 28 Nov 2026 subject to exemptions."
+      ],
+      "counsellor_action": "Re-run personalised Home Affairs Document Checklist Tool and fee estimator at lodgement. Verify CoE, CRICOS course/campus, Genuine Student answers, OSHC, applicant location, family-member eligibility, fee exemptions and VEVO conditions. Do not count expected part-time income toward visa funds. For 485 verify age exception, Australian study, timing, English, health, AFP and family inclusion."
+    },
+    {
+      "country": "New Zealand",
+      "source": "https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/providing-evidence-and-documents-to-support-your-visa-application/student-fund-requirements/; https://www.immigration.govt.nz/study/once-you-have-a-student-visa/working-on-a-student-visa/; https://www.immigration.govt.nz/visas/post-study-work-visa/; https://www.immigration.govt.nz/about-us/news-centre/changes-to-student-visas/",
+      "result": "rechecked_2027_student_funds_work_conditions_and_post_study_eligibility",
+      "verified_facts": [
+        "Tertiary/English/non-compulsory student living funds remain NZD 20,000/year or NZD 1,667/month; school Years 1–13 NZD 17,000/year or NZD 1,417/month. Tuition and outward travel separate.",
+        "INZ accepts 3-month bank transaction history and other specified primary evidence; deposits over NZD 2,000 may trigger source checks. Funds must be accessible and genuine; FTS includes Sri Lanka but does not guarantee approval.",
+        "Eligible student work rights up to 25 hours/week depend on course and eVisa. New master's-by-research applications on/after 27 Oct 2026 have 25-hour cap; PhD students retain unlimited work hours while studying full-time; self-employment prohibited.",
+        "PSWV durations depend on NZQCF qualification and full-time study time. Master's/doctoral generally need at least 30 weeks full-time study; funds NZD 5,000; deadlines 3, 6 or 12 months after student visa expiry depending on pathway. Indian PhD graduates may qualify for up to 4 years."
+      ],
+      "counsellor_action": "Check exact offer, provider Code signatory, qualification/NZQCF level, full-time duration, English-language work-rights criteria, source of funds and eVisa. Check PSWV qualification match, weeks of NZ study and exact deadline before describing a post-study pathway. Do not promise jobs or treat work as funding."
     }
   ]
 }
